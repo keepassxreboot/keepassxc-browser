@@ -317,6 +317,7 @@ options.initGeneralSettings = async function() {
         if (temporarySettings) {
             options.settings = temporarySettings;
             options.saveSettings();
+            location.reload();
         }
     });
 
