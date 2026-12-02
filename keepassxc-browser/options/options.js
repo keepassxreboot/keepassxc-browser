@@ -317,6 +317,7 @@ options.initGeneralSettings = async function() {
         if (temporarySettings) {
             options.settings = temporarySettings;
             options.saveSettings();
+            location.reload();
         }
     });
 
@@ -486,9 +487,12 @@ options.initConnectedDatabases = function() {
                 return;
             }
 
-            for (const hash in hashList) {
-                const newHash = Object.keys(options.keyRing).find(h => h !== hash);
-                addHashToTable(newHash);
+            // Add new hash to the list
+            const keyRingSet = new Set(Object.keys(options.keyRing));
+            const hashListSet = new Set(Object.keys(hashList));
+            const newHash = keyRingSet.difference(hashListSet);
+            if (newHash.size > 0) {
+                addHashToTable(newHash.values().next().value);
             }
         }
     });
