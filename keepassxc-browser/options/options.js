@@ -26,6 +26,8 @@ options.initMenu = function() {
 
     $('div.tab').show();
 
+    $('#current-year').textContent = new Date().getFullYear();
+
     if (window.location.hash !== '') {
         document.querySelector(`a[href='${window.location.hash}']`)?.click();
     }
