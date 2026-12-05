@@ -66,8 +66,8 @@ keepass.updateCredentials = async function(tab, args = []) {
     try {
         const [ entryId, username, password, url, group, groupUuid ] = args;
 
-        if (containsPlaceholder(username) || containsPlaceholder(password)) {
-            logError('References are not allowed in username or password');
+        if (containsPlaceholder(username) || containsPlaceholder(password) || containsPlaceholder(url)) {
+            logError('References are not allowed in username, password or URL');
             return CreationError.REFERENCES;
         }
 
