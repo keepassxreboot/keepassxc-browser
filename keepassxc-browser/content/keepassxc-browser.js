@@ -767,7 +767,7 @@ kpxc.triggerActivatedTab = async function() {
     await kpxc.updateDatabaseState();
 
     if (kpxc.databaseState === DatabaseState.UNLOCKED && kpxc.credentials.length === 0) {
-        await kpxc.retrieveCredentials();
+        await kpxc.initCredentialFields();
     } else if (kpxc.credentials.length > 0) {
         kpxc.initLoginPopup();
     }
