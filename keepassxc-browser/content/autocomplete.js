@@ -50,11 +50,11 @@ class Autocomplete {
         this.showGroup = showGroup;
         this.useCompactMode = useCompactMode;
 
-        if (!this.autocompleteList.includes(input)) {
+        // Do not create menu for new-password fields
+        if (!this.autocompleteList.includes(input) && kpxcFields.isAutocompleteAppropriate(input)) {
             input.addEventListener('click', e => this.click(e));
             input.addEventListener('keydown', e => this.keyDown(e));
             input.addEventListener('keyup', e => this.keyUp(e));
-            input.setAttribute('autocomplete', 'off');
             this.autocompleteList.push(input);
         }
 
