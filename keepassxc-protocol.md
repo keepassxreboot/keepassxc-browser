@@ -16,7 +16,7 @@ Thus there are three key pairs involved in every communication:
 - `identification key` - A permanent key pair created by keepassxc-browser used to authenticate the browser in later sessions after it was successfully *associated* with a database. This one should be stored safely by the browser. Note that only the public key part is ever used which might be a tiny flaw in the protocol since that part is also stored in the database.
 
 Encrypted messages are built with these JSON parameters:
-- action - `test-associate`, `associate`, `get-logins`, `get-logins-count`, `set-login`...
+- action - `test-associate`, `associate`, `get-logins`, `set-login`...
 - message - Encrypted message, base64 encoded
 - nonce - 24 bytes long random data, base64 encoded. This is incremented to the response.
 - clientID - 24 bytes long random data, base64 encoded. This is used for a single session to identify different browsers if multiple are used with proxy application.
@@ -26,9 +26,11 @@ Currently these messages are implemented:
 - `associate`: Request for associating a new client with KeePassXC.
 - `change-public-keys`: Request for passing public keys from client to server and back.
 - `create-new-group`: Request for creating a new group to database.
+- `delete-entry`: Request for deleting an entry by UUID.
 - `database-locked`: A signal from KeePassXC, the current active database is locked.
 - `database-unlocked`: A signal from KeePassXC, the current active database is unlocked.
 - `generate-password`: Request for generating a password. KeePassXC's settings are used.
+- `get-database-entries`: Returns the title, UUID and URL of every entry in the active database (KeePassXC 2.8.0 and newer, disabled by default).
 - `get-database-groups`: Returns all groups from the active database.
 - `get-databasehash`: Request for receiving the database hash (SHA256) of the current active database.
 - `get-logins`: Requests for receiving credentials for the current URL match.
@@ -119,6 +121,35 @@ Response message data (success, decrypted):
 }
 ```
 
+### delete-entry
+Unencrypted message:
+```json
+{
+    "action": "delete-entry",
+    "uuid": "<entry UUID>"
+}
+```
+
+Request:
+```json
+{
+    "action": "delete-entry",
+    "message": "<encrypted message>",
+    "nonce": "tZvLrBzkQ9GxXq9PvKJj4iAnfPT0VZ3Q",
+    "clientID": "<clientID>"
+}
+```
+
+Response message data (success, decrypted):
+```json
+{
+    "success": "true",
+    "nonce": "tZvLrBzkQ9GxXq9PvKJj4iAnfPT0VZ3Q"
+}
+```
+
+`success` is `"false"` if the entry could not be deleted. An invalid UUID returns an error response.
+
 ### generate-password
 Request (no unencrypted message is needed):
 ```json
@@ -147,6 +178,41 @@ Response message data (success, decrypted, KeePassXC 2.7.0 and later):
     "password": "thePassword",
     "success": "true",
     "nonce": "tZvLrBzkQ9GxXq9PvKJj4iAnfPT0VZ3Q"
+}
+```
+
+### get-database-entries (KeePassXC 2.8.0 and newer)
+Returns only metadata, never passwords. KeePassXC refuses the request with an error ("access to all entries denied") unless "Allow limited access to all entries in connected databases (ignores site access restrictions)" is enabled in the Advanced tab of the browser integration settings (`Browser/AllowGetDatabaseEntriesRequest`, disabled by default). Entries in the recycle bin are not returned.
+
+Unencrypted message:
+```json
+{
+    "action": "get-database-entries"
+}
+```
+
+Request:
+```json
+{
+    "action": "get-database-entries",
+    "message": "<encrypted message>",
+    "nonce": "tZvLrBzkQ9GxXq9PvKJj4iAnfPT0VZ3Q",
+    "clientID": "<clientID>"
+}
+```
+
+Response message data (success, decrypted):
+```json
+{
+    "entries": [
+        {
+            "title": "<entry title>",
+            "uuid": "<entry UUID>",
+            "url": "<entry URL>"
+        }
+    ],
+    "nonce": "tZvLrBzkQ9GxXq9PvKJj4iAnfPT0VZ3Q",
+    "success": "true"
 }
 ```
 
@@ -285,12 +351,21 @@ Response message data (success, decrypted):
     {
         "login": "user1",
         "name": "user1",
-        "password": "passwd1"
+        "password": "passwd1",
+        "uuid": "<entry UUID>",
+        "group": "<name of the group of the entry>",
+        "totp": "<current TOTP, only if the entry has a valid TOTP>",
+        "skipAutoSubmit": "false",
+        "stringFields": [
+            { "KPH: field1": "value1" }
+        ]
     },
     {
         "login": "user2",
         "name": "user2",
         "password": "passwd2",
+        "uuid": "<entry UUID>",
+        "group": "<name of the group of the entry>",
         "expired": "true"
     }],
     "nonce": "tZvLrBzkQ9GxXq9PvKJj4iAnfPT0VZ3Q",
@@ -299,6 +374,12 @@ Response message data (success, decrypted):
     "version": "2.2.0"
 }
 ```
+
+Optional entry fields:
+- `totp` - present only if the entry has a valid TOTP.
+- `expired` - `"true"` if the entry has expired.
+- `skipAutoSubmit` - `"true"` or `"false"`, present if set on the entry or inherited from its group.
+- `stringFields` - the entry's attributes whose name starts with `KPH: `, with placeholders resolved. Present only if "Return advanced string fields which start with \"KPH: \"" is enabled in the KeePassXC browser settings (`Browser/SupportKphFields`, enabled by default).
 
 ### get-totp (KeePassXC 2.6.1 and newer)
 Request (no unencrypted message is needed):
