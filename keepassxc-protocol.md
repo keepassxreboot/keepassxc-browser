@@ -16,7 +16,7 @@ Thus there are three key pairs involved in every communication:
 - `identification key` - A permanent key pair created by keepassxc-browser used to authenticate the browser in later sessions after it was successfully *associated* with a database. This one should be stored safely by the browser. Note that only the public key part is ever used which might be a tiny flaw in the protocol since that part is also stored in the database.
 
 Encrypted messages are built with these JSON parameters:
-- action - `test-associate`, `associate`, `get-logins`, `get-logins-count`, `set-login`...
+- action - `test-associate`, `associate`, `get-logins`, `set-login`...
 - message - Encrypted message, base64 encoded
 - nonce - 24 bytes long random data, base64 encoded. This is incremented to the response.
 - clientID - 24 bytes long random data, base64 encoded. This is used for a single session to identify different browsers if multiple are used with proxy application.
@@ -28,7 +28,9 @@ Currently these messages are implemented:
 - `create-new-group`: Request for creating a new group to database.
 - `database-locked`: A signal from KeePassXC, the current active database is locked.
 - `database-unlocked`: A signal from KeePassXC, the current active database is unlocked.
+- `delete-entry`: Deletes an entry based by UUID.
 - `generate-password`: Request for generating a password. KeePassXC's settings are used.
+- `get-database-entries:` Returns all entries from database. Requires enabling a KeePassXC setting. Disabled by default.
 - `get-database-groups`: Returns all groups from the active database.
 - `get-databasehash`: Request for receiving the database hash (SHA256) of the current active database.
 - `get-logins`: Requests for receiving credentials for the current URL match.
@@ -119,6 +121,32 @@ Response message data (success, decrypted):
 }
 ```
 
+### delete-entry (KeePassXC 2.7.0 and newer)
+Unencrypted message:
+```json
+{
+    "action": "get-totp",
+    "uuid": "<entry UUID>"
+}
+```
+
+Request:
+```json
+{
+    "action": "delete-entry",
+    "message": "<encrypted message>",
+    "nonce": "tZvLrBzkQ9GxXq9PvKJj4iAnfPT0VZ3Q",
+    "clientID": "<clientID>"
+}
+```
+
+Response message data (success, decrypted):
+```json
+{
+    "success": "true",
+}
+```
+
 ### generate-password
 Request (no unencrypted message is needed):
 ```json
@@ -149,6 +177,39 @@ Response message data (success, decrypted, KeePassXC 2.7.0 and later):
     "nonce": "tZvLrBzkQ9GxXq9PvKJj4iAnfPT0VZ3Q"
 }
 ```
+
+### get-database-entries (KeePass 2.8.0 and newer)
+Unencrypted message:
+```json
+{
+    "action": "get-database-entries"
+}
+```
+
+Request:
+```json
+{
+    "action": "get-database-entries",
+    "message": "<encrypted message>",
+    "nonce": "tZvLrBzkQ9GxXq9PvKJj4iAnfPT0VZ3Q",
+    "clientID": "<clientID>"
+}
+```
+
+Response message data (success, decrypted):
+```json
+{
+    [
+        {
+            "title": <entry title>,
+            "url": <entry URL>,
+            "uuid": <entry UUID>
+        },
+        ...
+    ]
+}
+```
+
 
 ### get-database-groups
 Unencrypted message:
@@ -283,15 +344,37 @@ Response message data (success, decrypted):
     "count": "2",
     "entries" : [
     {
+        "expired": <boolean, or not returned>,
+        "group": "group",
         "login": "user1",
         "name": "user1",
-        "password": "passwd1"
+        "password": "passwd1",
+        "skipAutoSubmit": <boolean, or not returned>,
+        "stringFields": [
+            {
+                <attribute name>: <attribute value>
+            }
+        ],
+        "totp": <entry TOTP>,
+        "uuid": <entry UUID>
     },
     {
+        "expired": "true",
+        "group": "group2",
         "login": "user2",
         "name": "user2",
         "password": "passwd2",
-        "expired": "true"
+        "skipAutoSubmit": "true",
+        "stringFields": [
+            {
+                "KPH: first": "yes"
+            },
+            {
+                "KPH: second": "no"
+            }
+        ],
+        "totp": <entry TOTP>,
+        "uuid": <entry UUID>
     }],
     "nonce": "tZvLrBzkQ9GxXq9PvKJj4iAnfPT0VZ3Q",
     "success": "true",
