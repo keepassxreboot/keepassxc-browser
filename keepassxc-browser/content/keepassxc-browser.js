@@ -524,7 +524,7 @@ kpxc.prepareCredentials = async function() {
             const relevantCredential = kpxc.credentials.find(c => c.uuid === pageUuid);
             const combination = kpxc.combinations?.at(-1);
             if (relevantCredential && combination) {
-                kpxcFill.fillInCredentials(combination, relevantCredential.login, relevantCredential.uuid);
+                kpxcFill.fillInCredentials(combination, relevantCredential.login, relevantCredential.uuid, false, true);
             }
         }
     }
