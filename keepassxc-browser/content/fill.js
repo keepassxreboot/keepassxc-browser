@@ -86,7 +86,13 @@ kpxcFill.fillFromAutofill = async function() {
 
     const index = kpxc.combinations.length - 1;
     await sendMessage('page_set_login_id', kpxc.credentials[0].uuid);
-    kpxcFill.fillInCredentials(kpxc.combinations[index], kpxc.credentials[0].login, kpxc.credentials[0].uuid);
+    kpxcFill.fillInCredentials(
+        kpxc.combinations[index],
+        kpxc.credentials[0].login,
+        kpxc.credentials[0].uuid,
+        false,
+        true,
+    );
 
     // Generate popup-list of usernames + descriptions
     sendMessage('popup_login', [
@@ -212,10 +218,17 @@ kpxcFill.fillFromUsernameIcon = async function(combination) {
  * The main function for filling any credentials
  * @param {Array} combination Combination to be used
  * @param {String} predefinedUsername Predefined username. If set, there's no need to find it from combinations
- * @param {Boolean} passOnly If only password is filled
  * @param {String} uuid Identifier for the entry. There can be identical usernames with different password
+ * @param {Boolean} passOnly If only password is filled
+ * @param {Boolean} fromAutoFill If the request comes from auto-fill. Certain rules apply with these.
  */
-kpxcFill.fillInCredentials = async function(combination, predefinedUsername, uuid, passOnly = false) {
+kpxcFill.fillInCredentials = async function (
+    combination,
+    predefinedUsername,
+    uuid,
+    passOnly = false,
+    fromAutoFill = false,
+) {
     if (kpxc.credentials.length === 0) {
         showErrorNotification(`${tr('credentialsNoLoginsFound')} ${document.location.origin}`);
         return;
@@ -261,6 +274,15 @@ kpxcFill.fillInCredentials = async function(combination, predefinedUsername, uui
         // Prevent filling password to plain text input field
         if (passOnly && !passwordFillIsAllowed(combination.password)) {
             kpxcUI.createNotification('error', tr('fieldsPasswordFillNotAccepted'));
+            return;
+        }
+
+        // Do not fill the password if it's the only password field in combination with autocomplete=new-password.
+        // Applies only when auto-fill is used.
+        if (fromAutoFill &&
+            combination.passwordInputs?.length === 1 &&
+            combination.passwordInputs[0] === combination.password &&
+            !kpxcFields.isAutocompleteAppropriate(combination.password)) {
             return;
         }
 
