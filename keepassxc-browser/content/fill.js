@@ -279,15 +279,15 @@ kpxcFill.fillInCredentials = async function (
 
         // Do not fill the password if it's the only password field in combination with autocomplete=new-password.
         // Applies only when auto-fill is used.
-        const singleNewPasswordInput =
-            fromAutoFill &&
+        if (fromAutoFill &&
             combination.passwordInputs?.length === 1 &&
             combination.passwordInputs[0] === combination.password &&
-            !kpxcFields.isAutocompleteAppropriate(combination.password);
-        if (!singleNewPasswordInput) {
-            await kpxcFill.setValueWithChange(combination.password, selectedCredentials.password);
-            await kpxc.setPasswordFilled(true);
+            !kpxcFields.isAutocompleteAppropriate(combination.password)) {
+            return;
         }
+
+        await kpxcFill.setValueWithChange(combination.password, selectedCredentials.password);
+        await kpxc.setPasswordFilled(true);
     }
 
     // Fill username
