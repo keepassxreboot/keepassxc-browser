@@ -195,6 +195,7 @@ export default defineConfig([globalIgnores(["**/*.min.js"]), {
             "varsIgnorePattern": "[A-Z_]+|tr|[$]",
         }],
         "no-use-before-define": "off",
+        "no-useless-assignment": "off",
         "no-useless-escape": "off",
         "no-useless-return": "off",
         "no-var": "error",

@@ -4,10 +4,12 @@
   "description": "KeePassXC-Browser",
   "main": "build.js",
   "devDependencies": {
-    "@eslint/js": "^9.39.1",
+    "@eslint/js": "^10.0.1",
+    "@eslint/eslintrc": "^3.3.7",
     "@playwright/test": "^1.65.1",
-    "@types/node": "^20.14.10",
-    "eslint": "^9.39.1"
+    "@types/node": "^20.19.43",
+    "eslint": "^10.16.0",
+    "globals": "17.15.0"
   },
   "dependencies": {
     "@npmcli/fs": "^2.1.0"
