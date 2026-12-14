@@ -23,6 +23,15 @@ kpxcFields.getAllCombinations = async function(inputs) {
         }
 
         if (input.getLowerCaseAttribute('type') === 'password') {
+            // autocomplete=new-password inputs must be added to existing combination if found
+            if (!kpxcFields.isAutocompleteAppropriate(input)) {
+                const existingCombination = combinations?.find(c => c.form === input?.form);
+                if (existingCombination) {
+                    existingCombination.passwordInputs.push(input);
+                    continue;
+                }
+            }
+
             const combination = {
                 username: (!usernameField || usernameField.size < 1) ? null : usernameField,
                 password: input,
