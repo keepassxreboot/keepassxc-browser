@@ -164,11 +164,12 @@ options.initGeneralSettings = async function() {
     });
 
     $('#tab-general-settings input#clearCredentialTimeout').addEventListener('change', async function(e) {
-        if (e.target.valueAsNumber < 0 || e.target.valueAsNumber > 3600) {
+        const timeoutValue = e.target.valueAsNumber;
+        if (!Number.isInteger(timeoutValue) || timeoutValue < 0 || timeoutValue > 3600) {
             return;
         }
 
-        options.settings['clearCredentialsTimeout'] = e.target.valueAsNumber;
+        options.settings['clearCredentialsTimeout'] = timeoutValue;
         await options.saveSettings();
     });
 
@@ -246,12 +247,13 @@ options.initGeneralSettings = async function() {
     $('#tab-general-settings input#webSocketPort').value = options.settings['webSocketPort'];
     $('#tab-general-settings input#webSocketPort').addEventListener('change', async function(e) {
         $('#tab-general-settings #webSocketPortInvalidFeedback').hide();
-        if (e.target.valueAsNumber < 0 || e.target.valueAsNumber > 65535) {
+        const port = e.target.valueAsNumber;
+        if (!Number.isInteger(port) || port < 0 || port > 65535) {
             $('#tab-general-settings #webSocketPortInvalidFeedback').show();
             return;
         }
 
-        options.settings['webSocketPort'] = e.target.valueAsNumber;
+        options.settings['webSocketPort'] = port;
         await options.saveSettings();
     });
 

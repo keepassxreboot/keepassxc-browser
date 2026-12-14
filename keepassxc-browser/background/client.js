@@ -452,23 +452,28 @@ keepassClient.connectToWebSocket = async function() {
         try {
             const webSocketPort = page?.settings?.webSocketPort || WEBSOCKET_PORT;
             keepassClient.webSocket = new WebSocket(`ws://localhost:${webSocketPort}`);
+
             keepassClient.webSocket.addEventListener('close', (event) => {
                 logError('Close WebSocket:', event);
                 onDisconnected();
                 clearInterval(keepassClient.webSocketHeartBeat);
                 reject();
             });
+
             keepassClient.webSocket.addEventListener('error', (event) => {
                 logError('WebSocket error:', event);
                 onDisconnected();
                 reject();
             });
+
             keepassClient.webSocket.addEventListener('message', (event) => {
                 keepassClient.onNativeMessage(JSON.parse(event?.data));
             });
+
             keepassClient.webSocket.addEventListener('open', (event) => {
                 console.log(`${EXTENSION_NAME}: WebSocket connected`);
                 keepass.isConnected = true;
+                clearInterval(keepassClient.webSocketHeartBeat);
                 keepassClient.webSocketHeartBeat = setInterval(keepassClient.sendWebSocketHeartBeat, 25000);
                 resolve();
             });
