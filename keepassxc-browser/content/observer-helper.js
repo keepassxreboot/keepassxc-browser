@@ -187,13 +187,13 @@ kpxcObserverHelper.cacheStyle = function(mut, styleMutations, mutationCount) {
 };
 
 kpxcObserverHelper.inputTypeIsAccepted = function(elem) {
-    return kpxcObserverHelper.inputTypes.includes(elem?.getLowerCaseAttribute('type'));
+    return elem && kpxcObserverHelper.inputTypes.includes(elem?.getLowerCaseAttribute('type'));
 };
 
 // Gets input fields from the target
 kpxcObserverHelper.getInputs = function(target, ignoreVisibility = false) {
     // Basic check for input element
-    const inputAllowed = (elem) => !elem.disabled
+    const inputAllowed = (elem) => elem && !elem.disabled
         && kpxcObserverHelper.inputTypeIsAccepted(elem)
         && !hasIgnoredClassNames(elem)
         && !kpxcObserverHelper.alreadyIdentified(elem);
