@@ -58,6 +58,7 @@ kpxcObserverHelper.ignoredNodeTypes = [
 kpxcObserverHelper.inputTypes = [
     'text',
     'email',
+    'mail', // Note: Not a standard
     'password',
     'tel',
     'number',
