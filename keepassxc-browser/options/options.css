@@ -146,6 +146,54 @@ table td:last-of-type {
     width: 1px;
 }
 
+#tab-site-preferences .table-responsive {
+    container-type: inline-size;
+}
+
+#tab-site-preferences .field-label {
+    display: none;
+}
+
+@container (max-width: 40rem) {
+    /* Keep the table headers for screen readers and show the labels next to each field. */
+    #tab-site-preferences table:has(tr[url]) thead {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        overflow: hidden;
+        clip-path: inset(50%);
+    }
+
+    #tab-site-preferences tr[url] {
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+    #tab-site-preferences tr[url] td {
+        display: flex;
+        flex-direction: column-reverse;
+        width: auto;
+    }
+
+    #tab-site-preferences .field-label {
+        display: block;
+        font-weight: bold;
+    }
+
+    #tab-site-preferences tr[url] td:first-child {
+        flex-basis: 100%;
+    }
+
+    #tab-site-preferences tr[url] td:nth-of-type(3) {
+        flex: 1 1 200px;
+        min-width: 0;
+    }
+
+    #tab-site-preferences tr[url] select {
+        width: 100%;
+    }
+}
+
 .close {
     color: var(--kpxc-text-color);
 }
