@@ -851,7 +851,6 @@ options.initSitePreferences = function() {
         rowClone.classList.remove('clone', 'd-none');
 
         addNewRow(rowClone, newIndex, value, IGNORE_NOTHING, false, false, false);
-        $('#tab-site-preferences table tbody tr.empty').hide();
 
         options.settings['sitePreferences'].push({
             allowIframes: false,
