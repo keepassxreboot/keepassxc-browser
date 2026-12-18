@@ -175,14 +175,20 @@ kpxcFields.getSegmentedTOTPFields = function(inputs, combinations) {
 
             combinations.push(combination);
 
-            if (kpxcIcons.hasIcon(totpInputs.at(-1))) {
+            const field = totpInputs.at(-1);
+            const icon = kpxcTOTPIcons.icons.find(i => i.segmented && i.inputField === field);
+            if (icon) {
+                // Credentials may have become available since the first scan.
+                if (kpxc.credentials.length === 1 && totpInputs.every(input => !input.value)) {
+                    icon.autoFillSingleTotp(field);
+                }
                 return;
             }
 
             // Create an icon to the right side of the segmented fields
-            kpxcTOTPIcons.newIcon(totpInputs.at(-1), kpxc.databaseState, true);
+            kpxcTOTPIcons.newIcon(field, kpxc.databaseState, true);
             kpxcIcons.icons.push({
-                field: totpInputs.at(-1),
+                field: field,
                 iconType: kpxcIcons.iconTypes.TOTP,
                 segmented: true
             });

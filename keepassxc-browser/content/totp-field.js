@@ -115,14 +115,21 @@ class TOTPFieldIcon extends Icon {
 
 // Fill TOTP automatically if option is enabled
 TOTPFieldIcon.prototype.autoFillSingleTotp = async function(field) {
-    if (kpxc.settings.autoFillSingleTotp) {
+    if (!kpxc.settings.autoFillSingleTotp || this.autoFillPending) {
+        return;
+    }
+
+    this.autoFillPending = true;
+    try {
         if (kpxc.credentials.length === 0) {
             await kpxc.receiveCredentialsIfNecessary();
         }
 
         if (kpxc.credentials?.length === 1 && kpxc.entryHasTotp(kpxc.credentials[0])) {
-            kpxcFill.fillTOTPFromUuid(field, kpxc.credentials[0].uuid);
+            await kpxcFill.fillTOTPFromUuid(field, kpxc.credentials[0].uuid);
         }
+    } finally {
+        this.autoFillPending = false;
     }
 };
 
