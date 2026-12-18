@@ -175,6 +175,10 @@ kpxcFields.getSegmentedTOTPFields = function(inputs, combinations) {
 
             combinations.push(combination);
 
+            if (kpxcIcons.hasIcon(totpInputs.at(-1))) {
+                return;
+            }
+
             // Create an icon to the right side of the segmented fields
             kpxcTOTPIcons.newIcon(totpInputs.at(-1), kpxc.databaseState, true);
             kpxcIcons.icons.push({
