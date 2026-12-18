@@ -1,7 +1,7 @@
 body {
     background-color: var(--kpxc-background-color);
     color: var(--kpxc-text-color);
-    font-size: 14px;
+    font-size: 0.88rem;
     max-width: 1440px;
 }
 
@@ -29,6 +29,8 @@ pre {
 
 main {
     background: var(--kpxc-background-color);
+    min-width: 40rem;
+    overflow-x: auto;
 }
 
 input {
@@ -64,7 +66,6 @@ input:disabled {
 }
 
 footer {
-    display: none;
     bottom: 1rem;
 }
 
@@ -188,9 +189,9 @@ table td:last-of-type {
 
 .sidebar {
     background-color: var(--kpxc-sidebar-background-color) !important;
-    height: 50px;
     bottom: 0;
-    position: fixed;
+    height: 100vh !important;
+    min-width: fit-content;
     top: 0;
     z-index: 100;
 }
@@ -199,13 +200,9 @@ table td:last-of-type {
     border: 1px solid transparent;
 }
 
-#sidebar {
-    background-color: var(--kpxc-sidebar-background-color) !important;
-}
-
 .nav-item,
 .sidebar-heading {
-    font-size: .75rem;
+    font-size: 0.75rem;
 }
 
 .active > a {
@@ -229,6 +226,10 @@ table td:last-of-type {
 
 .non-clickable {
     pointer-events: none;
+}
+
+.row {
+    flex-wrap: nowrap;
 }
 
 .settings-dropdown {
@@ -282,22 +283,18 @@ button#sitePreferencesCancelEdit {
     filter: brightness(88%) !important;
 }
 
-@media (min-width: 768px) {
-    .sidebar {
-        height: auto;
-    }
-
+@media (max-width: 768px) {
     footer {
-        display: block;
+        display: none;
     }
-}
 
-@media (min-width: 1440px) {
+    main {
+        margin-left: 3rem;
+    }
+
     .sidebar {
-        width: 240px;
-    }
-
-    footer {
-        display: block;
+        background: transparent;
+        position: fixed !important;
+        width: 0;
     }
 }
