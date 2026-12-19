@@ -19,11 +19,11 @@
     <script src="options.js"></script>
     <script src="../common/translate.js" defer></script>
   </head>
-  <body class="pt-3 pb-5 no-transitions">
+  <body class="no-transitions">
     <div class="container-fluid">
       <div class="row">
-        <nav class="col-md-3 col-lg-2 sidebar">
-          <button class="navbar-dark navbar-toggler collapsed d-block d-md-none pt-2" type="button" data-bs-toggle="collapse" data-bs-target="#sidebar" aria-controls="sidebar">
+        <nav class="col col-md-auto position-sticky sidebar">
+          <button class="navbar-dark navbar-toggler collapsed d-block d-md-none pt-2 pb-2 border border-0" type="button" data-bs-toggle="collapse" data-bs-target="#sidebar" aria-controls="sidebar">
             <span class="navbar-toggler-icon"></span>
           </button>
           <div class="collapse d-none d-md-block" id="sidebar">
@@ -61,12 +61,12 @@
               </li>
             </ul>
           </div>
-          <footer class="px-3 mt-4 mb-1 text-uppercase position-absolute small text-muted">
+          <footer class="px-2 mt-4 mb-1 text-uppercase position-absolute small text-muted">
             © 2017-2026 - KeePassXC Team
           </footer>
         </nav>
 
-        <main class="col-md-9 col-lg-10 offset-md-3 offset-lg-2 px-4 mt-5 mt-md-0">
+        <main class="col px-4 mt-md-0 pt-3 pb-5">
           <div class="content" id="main-content">
 
             <!-- General Settings -->
@@ -553,16 +553,16 @@
                   </div>
 
                   <!-- Connection method -->
-                  <div class="row pb-1 py-2">
+                  <div class="form-group pb-1 py-2">
                     <label for="connectionMethod" class="form-label" data-i18n="optionsConnectionMethod"></label>
-                    <div class="col col-lg-3 pe-0">
-                      <select class="form-select form-select-sm" id="connectionMethod" data-i18n="[title]optionsConnectionMethodSelection">
-                        <option value="nativemessaging" data-i18n="optionsConnectionMethodNativeMessaging"></option>
-                        <option value="websocket" data-i18n="optionsConnectionMethodWebSocket"></option>
-                      </select>
-                    </div>
-                    <div class="col">
-                      <div>
+                    <div class="d-flex">
+                      <div class="w-25">
+                        <select class="form-select form-select-sm" id="connectionMethod" data-i18n="[title]optionsConnectionMethodSelection">
+                          <option value="nativemessaging" data-i18n="optionsConnectionMethodNativeMessaging"></option>
+                          <option value="websocket" data-i18n="optionsConnectionMethodWebSocket"></option>
+                        </select>
+                      </div>
+                      <div class="px-2">
                         <button class="btn btn-sm btn-primary" type="button" id="webSocketReconnectButton" data-i18n="[title]optionsButtonReconnect">
                           <i class="fa fa-repeat" aria-hidden="true"></i>
                           <span data-i18n="optionsButtonReconnect"></span>
@@ -570,7 +570,7 @@
                       </div>
                     </div>
                   </div>
-                  <div class="row">
+                  <div class="">
                     <span id="optionsConnectionError" class="invalid-feedback"></span>
                   </div>
 
