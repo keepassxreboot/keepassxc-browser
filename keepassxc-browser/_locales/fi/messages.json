@@ -236,15 +236,15 @@
         "description": "user.id does not match the required length."
     },
     "errorMessagePasskeysEvalByCredentialNotSupported": {
-        "message": "evalByCredential is not supported at registration.",
+        "message": "evalByCredential ei ole tuettu rekisteröinnissä.",
         "description": "evalByCredential is not supported at registration."
     },
     "errorMessagePasskeysEvalByCredentialNotEmpty": {
-        "message": "evalByCredential is not empty, but allowedCredentials is.",
+        "message": "evalByCredential ei ole tyhjä, mutta allowedCredentials on.",
         "description": "evalByCredential is not empty, but allowedCredentials is."
     },
     "errorMessagePasskeysEvalByCredentialNotFound": {
-        "message": "Credential ID provided in evalByCredential not found.",
+        "message": "evalByCredentialin antama käyttäjätunnistetta ei löydy.",
         "description": "Credential ID provided in evalByCredential not found."
     },
     "errorMessagePasskeysContextIsNotSecure": {
@@ -252,8 +252,8 @@
         "description": "Context is not secure."
     },
     "errorMessageCannotUseReferences": {
-        "message": "Käyttäjänimi tai salasana ei saa sisältää viittauksia",
-        "description": "Username or password cannot contain references."
+        "message": "Käyttäjänimi, salasana tai URL ei saa sisältää viittauksia.",
+        "description": "Username, password or URL cannot contain references."
     },
     "errorNotConnected": {
         "message": "Ei yhteyttä KeePassXC:hen.",
@@ -726,6 +726,18 @@
         "message": "Tallenna",
         "description": "Save button text."
     },
+    "optionsButtonReconnect": {
+        "message": "Yhdistä uudelleen",
+        "description": "Reconnect button text."
+    },
+    "optionsWebSocketError": {
+        "message": "Yhdistäminen WebSocket-porttiin ei onnistu.",
+        "description": "Cannot connect to WebSocket port text."
+    },
+    "optionsNativeMessagingError": {
+        "message": "Yhdistäminen keepassxc-proxy:yn native messaging -rajapinnan kautta ei onnistu.",
+        "description": "Cannot connect to keepassxc-proxy using native messaging text."
+    },
     "optionsButtonConnect": {
         "message": "Yhdistä",
         "description": "Connect button text."
@@ -990,6 +1002,14 @@
         "message": "Lisää ikonin kaksivaiheiseen tunnistautumiseen liittyvien kenttien viereen.",
         "description": "OTP field icon option help text."
     },
+    "optionsCheckboxHideTOTPIconsWithoutCredentials": {
+        "message": "Piilota TOTP-ikonit ilman tietueita",
+        "description": "Hide TOTP icons without credentials checkbox text."
+    },
+    "optionsHideTOTPIconsWithoutCredentialsHelpText": {
+        "message": "Jos tietueita joissa on TOTP ei löydy, ikoni on piilotettu. Ottamalla asetuksen pois päältä, TOTP-ikonit näytetään aina.",
+        "description": "Hide TOTP icons without credentials help text."
+    },
     "optionsHideIconsAlertText": {
         "message": "Voit myös piilottaa ikonit halutessasi hiiren klikkauksella shift pohjassa.",
         "description": "Hide icons alert text text."
@@ -1069,6 +1089,14 @@
     "optionsClearCredentialsTimeoutHelpText": {
         "message": "Tietueet tyhjennetään taustavälilehdiltä määritetyn ajan kuluttua ja välilehtien sivuille pyydetään käyttöoikeus uudelleen.",
         "description": "Clear credentials timeout help text."
+    },
+    "optionsWebSocketPort": {
+        "message": "WebSocket-portti (vakio: 7580)",
+        "description": "WebSocket port"
+    },
+    "optionsIncorrectWebSocketPort": {
+        "message": "Väärä WebSocket-portti",
+        "description": "Incorrect WebSocket port text."
     },
     "optionsVersionInfoText": {
         "message": "KeePassXC-Browser tarvitsee tietueiden noutoon KeePassXC:n.",
@@ -1441,6 +1469,14 @@
     "optionsPasskeysEnableHelpText": {
         "message": "Ota käyttöön turvallinen verkkotodennus.",
         "description": "Passkeys option help text."
+    },
+    "optionsPermissionsPolicyObjectWarning": {
+        "message": "Permissions Policy -rajapinta on pois päältä selaimessasi. Pääsyavaimet eivät välttämättä toimi joillakin nettisivuilla.",
+        "description": "Passkeys settings warning text. \"Permissions Policy object API\" probably better not to translate (for unambiguous identification)"
+    },
+    "optionsPermissionsPolicyObjectWarningLink": {
+        "message": "Lisäinformaatiota asetuksesta.",
+        "description": "\"Settings change information\" link to website"
     },
     "optionsPasskeysEnableFallback": {
         "message": "Tue Passkeyn perääntymistä",

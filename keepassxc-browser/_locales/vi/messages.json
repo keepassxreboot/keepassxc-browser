@@ -252,8 +252,8 @@
         "description": "Context is not secure."
     },
     "errorMessageCannotUseReferences": {
-        "message": "Tên người dùng hoặc mật khẩu không được chứa tham chiếu.",
-        "description": "Username or password cannot contain references."
+        "message": "Username, password or URL cannot contain references.",
+        "description": "Username, password or URL cannot contain references."
     },
     "errorNotConnected": {
         "message": "Chưa kết nối với KeePassXC.",
@@ -726,6 +726,18 @@
         "message": "Lưu",
         "description": "Save button text."
     },
+    "optionsButtonReconnect": {
+        "message": "Reconnect",
+        "description": "Reconnect button text."
+    },
+    "optionsWebSocketError": {
+        "message": "Cannot connect to WebSocket port.",
+        "description": "Cannot connect to WebSocket port text."
+    },
+    "optionsNativeMessagingError": {
+        "message": "Cannot connect to keepassxc-proxy using native messaging.",
+        "description": "Cannot connect to keepassxc-proxy using native messaging text."
+    },
     "optionsButtonConnect": {
         "message": "Kết nối",
         "description": "Connect button text."
@@ -990,6 +1002,14 @@
         "message": "Hiển thị biểu tượng trên trường OTP/2FA để điền TOTP.",
         "description": "OTP field icon option help text."
     },
+    "optionsCheckboxHideTOTPIconsWithoutCredentials": {
+        "message": "Hide TOTP icons without credentials",
+        "description": "Hide TOTP icons without credentials checkbox text."
+    },
+    "optionsHideTOTPIconsWithoutCredentialsHelpText": {
+        "message": "If no credentials with TOTP are found, the icon is hidden. Disabling the option will always show the icon.",
+        "description": "Hide TOTP icons without credentials help text."
+    },
     "optionsHideIconsAlertText": {
         "message": "Cảnh báo: Ẩn biểu tượng sẽ làm cho việc điền thông tin đăng nhập khó khăn hơn.",
         "description": "Hide icons alert text text."
@@ -1069,6 +1089,14 @@
     "optionsClearCredentialsTimeoutHelpText": {
         "message": "Tự động xóa thông tin đăng nhập đã điền sau số giây được chỉ định. Đặt 0 để tắt.",
         "description": "Clear credentials timeout help text."
+    },
+    "optionsWebSocketPort": {
+        "message": "WebSocket port (default: 7580)",
+        "description": "WebSocket port"
+    },
+    "optionsIncorrectWebSocketPort": {
+        "message": "Incorrect WebSocket port.",
+        "description": "Incorrect WebSocket port text."
     },
     "optionsVersionInfoText": {
         "message": "Thông tin phiên bản",
@@ -1441,6 +1469,14 @@
     "optionsPasskeysEnableHelpText": {
         "message": "Cho phép KeePassXC-Browser xử lý yêu cầu Passkeys từ các trang web.",
         "description": "Passkeys option help text."
+    },
+    "optionsPermissionsPolicyObjectWarning": {
+        "message": "Permissions Policy object API is disabled in your browser. Passkeys will not work on some websites.",
+        "description": "Passkeys settings warning text. \"Permissions Policy object API\" probably better not to translate (for unambiguous identification)"
+    },
+    "optionsPermissionsPolicyObjectWarningLink": {
+        "message": "Settings change information.",
+        "description": "\"Settings change information\" link to website"
     },
     "optionsPasskeysEnableFallback": {
         "message": "Bật fallback Passkeys",

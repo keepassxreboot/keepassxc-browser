@@ -252,8 +252,8 @@
         "description": "Context is not secure."
     },
     "errorMessageCannotUseReferences": {
-        "message": "Benutzername oder Passwort dürfen keine Verweise enthalten.",
-        "description": "Username or password cannot contain references."
+        "message": "Benutzername, Passwort oder URL dürfen keine Verweise enthalten.",
+        "description": "Username, password or URL cannot contain references."
     },
     "errorNotConnected": {
         "message": "Nicht mit KeePassXC verbunden.",
@@ -503,7 +503,7 @@
         "description": "Popup Getting Started Guide link text."
     },
     "popupAlertHide": {
-        "message": "Verstecken und nicht mehr anzeigen.",
+        "message": "Ausblenden und nicht mehr anzeigen.",
         "description": "Hide alert close button title."
     },
     "popupTroubleshootingText": {
@@ -725,6 +725,18 @@
     "optionsButtonSave": {
         "message": " Speichern",
         "description": "Save button text."
+    },
+    "optionsButtonReconnect": {
+        "message": "Neu verbinden",
+        "description": "Reconnect button text."
+    },
+    "optionsWebSocketError": {
+        "message": "Verbindung mit WebSocket-Port nicht möglich",
+        "description": "Cannot connect to WebSocket port text."
+    },
+    "optionsNativeMessagingError": {
+        "message": "Es kann keine Verbindung zu keepassxc-proxy mittels nativer Benachrichtigung hergestellt werden.",
+        "description": "Cannot connect to keepassxc-proxy using native messaging text."
     },
     "optionsButtonConnect": {
         "message": "Verbinden",
@@ -990,6 +1002,14 @@
         "message": "Fügt Eingabefeldern, die als OTP/2FA erkannt werden, ein Symbol hinzu.",
         "description": "OTP field icon option help text."
     },
+    "optionsCheckboxHideTOTPIconsWithoutCredentials": {
+        "message": "TOTP-Symbole ohne Anmeldedaten ausblenden",
+        "description": "Hide TOTP icons without credentials checkbox text."
+    },
+    "optionsHideTOTPIconsWithoutCredentialsHelpText": {
+        "message": "Wenn keine Anmeldedaten mit TOTP gefunden werden, wird das Symbol ausgeblendet. Durch Deaktivieren der Option wird das Symbol immer angezeigt.",
+        "description": "Hide TOTP icons without credentials help text."
+    },
     "optionsHideIconsAlertText": {
         "message": "Sie können die Symbole bei Bedarf auch manuell mit Umschalt+Klick ausblenden.",
         "description": "Hide icons alert text text."
@@ -1069,6 +1089,14 @@
     "optionsClearCredentialsTimeoutHelpText": {
         "message": "Anmeldedaten werden nach dem Timeout aus Hintergrund-Tabs entfernt. Für diese Seiten wird erneut um Erlaubnis gebeten.",
         "description": "Clear credentials timeout help text."
+    },
+    "optionsWebSocketPort": {
+        "message": "WebSocket-Port (Voreinstellung: 7580)",
+        "description": "WebSocket port"
+    },
+    "optionsIncorrectWebSocketPort": {
+        "message": "Falscher WebSocket-Port.",
+        "description": "Incorrect WebSocket port text."
     },
     "optionsVersionInfoText": {
         "message": "KeePassXC-Browser benötigt KeePassXC, um Anmeldedaten abzurufen.",
@@ -1441,6 +1469,14 @@
     "optionsPasskeysEnableHelpText": {
         "message": "Unterstützung für Web-Authentifizierung aktivieren",
         "description": "Passkeys option help text."
+    },
+    "optionsPermissionsPolicyObjectWarning": {
+        "message": "Die API für Berechtigungsrichtlinien ist in Ihrem Browser deaktiviert. Passkeys funktionieren auf einigen Websites nicht.",
+        "description": "Passkeys settings warning text. \"Permissions Policy object API\" probably better not to translate (for unambiguous identification)"
+    },
+    "optionsPermissionsPolicyObjectWarningLink": {
+        "message": "Informationen über Einstellungsänderungen",
+        "description": "\"Settings change information\" link to website"
     },
     "optionsPasskeysEnableFallback": {
         "message": "Passkeys-Fallback aktivieren",

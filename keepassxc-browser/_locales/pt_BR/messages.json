@@ -252,8 +252,8 @@
         "description": "Context is not secure."
     },
     "errorMessageCannotUseReferences": {
-        "message": "O nome de usuário ou a senha não podem conter referências.",
-        "description": "Username or password cannot contain references."
+        "message": "Nome de usuário, senha ou URL não podem conter referências.",
+        "description": "Username, password or URL cannot contain references."
     },
     "errorNotConnected": {
         "message": "Não está conectado ao KeePassXC.",
@@ -726,6 +726,18 @@
         "message": "Salvar",
         "description": "Save button text."
     },
+    "optionsButtonReconnect": {
+        "message": "Reconectar",
+        "description": "Reconnect button text."
+    },
+    "optionsWebSocketError": {
+        "message": "Não foi possível conectar à porta WebSocket.",
+        "description": "Cannot connect to WebSocket port text."
+    },
+    "optionsNativeMessagingError": {
+        "message": "Não foi possível conectar ao keepassxc-proxy usando mensagens nativas.",
+        "description": "Cannot connect to keepassxc-proxy using native messaging text."
+    },
     "optionsButtonConnect": {
         "message": "Conectar",
         "description": "Connect button text."
@@ -990,6 +1002,14 @@
         "message": "Adicionar um ícone para campos de entrada que são reconhecidos como OTP/2FA.",
         "description": "OTP field icon option help text."
     },
+    "optionsCheckboxHideTOTPIconsWithoutCredentials": {
+        "message": "Ocultar ícones TOTP sem credenciais",
+        "description": "Hide TOTP icons without credentials checkbox text."
+    },
+    "optionsHideTOTPIconsWithoutCredentialsHelpText": {
+        "message": "Se nenhuma credencial com TOTP for encontrada, o ícone ficará oculto. Desativar a opção sempre mostrará o ícone.",
+        "description": "Hide TOTP icons without credentials help text."
+    },
     "optionsHideIconsAlertText": {
         "message": "Você também pode ocultar ícones manualmente quando necessário com shift+clique.",
         "description": "Hide icons alert text text."
@@ -1069,6 +1089,14 @@
     "optionsClearCredentialsTimeoutHelpText": {
         "message": "As credenciais são apagadas das abas em segundo plano após o tempo limite e as permissões para essas páginas serão solicitadas novamente.",
         "description": "Clear credentials timeout help text."
+    },
+    "optionsWebSocketPort": {
+        "message": "Porta WebSocket (padrão: 7580)",
+        "description": "WebSocket port"
+    },
+    "optionsIncorrectWebSocketPort": {
+        "message": "Porta WebSocket incorreta.",
+        "description": "Incorrect WebSocket port text."
     },
     "optionsVersionInfoText": {
         "message": "O KeePassXC-Browser precisa do KeePassXC para buscar as credenciais.",
@@ -1441,6 +1469,14 @@
     "optionsPasskeysEnableHelpText": {
         "message": "Ative o suporte para autenticação na web.",
         "description": "Passkeys option help text."
+    },
+    "optionsPermissionsPolicyObjectWarning": {
+        "message": "A API do objeto de política de permissões está desativada em seu navegador. As chaves de acesso não funcionarão em alguns sites.",
+        "description": "Passkeys settings warning text. \"Permissions Policy object API\" probably better not to translate (for unambiguous identification)"
+    },
+    "optionsPermissionsPolicyObjectWarningLink": {
+        "message": "Informações sobre alterações de configurações.",
+        "description": "\"Settings change information\" link to website"
     },
     "optionsPasskeysEnableFallback": {
         "message": "Habilitar substituto de chaves de acesso",

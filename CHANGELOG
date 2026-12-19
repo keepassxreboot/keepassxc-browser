@@ -1,3 +1,22 @@
+1.10.5 (2026-12-19)
+=========================
+- Add site exceptions for gmx.net and web.de [#3118]
+- Add site exception for Microsoft TOTP input field [#3163]
+- Add option for showing TOTP icons only with credentials [#3140]
+- Changes to WebSocket support [#3128]
+- Fix performance issues with MutationObserver [#3112]
+- Fix overriding CSS pointer-events [#3157]
+- Fix dynamic scaling with settings page [#3229]
+- Fix allowing refereces in URL when creating entries [#3194]
+- Fix reloading settings page after import [#3196]
+- Fix redetecting fields after tab re-activation [#3206]
+- Fix setting password values to new-password fields [#3207]
+- Fix transforming unknown attributes to text [#3219]
+- Passkeys: Increase limit of allowed Related Origins labels [#3144]
+- Passkeys: Notify users about enabling Permission Policy API (thanks a2kolbasov) [#3175]
+- Passkeys: Fix PRF callback [#3178]
+- Passkeys: Use rpId for Related Origin Requests when getting a passkey [#3209]
+
 1.10.4.1 (2026-10-02)
 =========================
 - Add restrictions to cross-origin iframe handling (CVE-PENDING; Credits: NATO Cyber Security Centre (NCSC), Pedro Paniago NCIA/NCSC, @router0mail) [#3103]
