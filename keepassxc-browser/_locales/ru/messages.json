@@ -4,15 +4,15 @@
         "description": "Name of the extension."
     },
     "addSitePreferenceButtonTitle": {
-        "message": "Добавить настройки сайта для этого URL-адреса.",
+        "message": "Добавить параметры сайта для этого URL-адреса.",
         "description": "Add button title text on Site Preferences tab."
     },
     "editSitePreferenceButtonTitle": {
-        "message": "Изменить URL-адрес для этих настроек сайта.",
+        "message": "Изменить URL-адрес для этих параметров сайта.",
         "description": "Edit button title text on Site Preferences tab."
     },
     "allowIframeButtonTitle": {
-        "message": "Разрешает Cross-Origin iframes для текущей страницы.",
+        "message": "Разрешает Cross-Origin iframe для текущей страницы.",
         "description": "Allow Cross-Origin iframes button title text."
     },
     "connectButtonTitle": {
@@ -32,7 +32,7 @@
         "description": "Reconnect button title text."
     },
     "redetectButtonTitle": {
-        "message": "Повторное обнаружение всех полей ввода на странице.",
+        "message": "Повторно обнаруживает все поля ввода на странице.",
         "description": "Redetect login fields button title text."
     },
     "reloadButtonTitle": {
@@ -40,7 +40,7 @@
         "description": "Reload button title text."
     },
     "removeConnectedDatabaseButtonTitle": {
-        "message": "Удалить подключенную базу данных из KeePassXC-Browser.",
+        "message": "Удалить подключённую базу данных из KeePassXC-Browser.",
         "description": "Remove button title on Connected Databases tab."
     },
     "removeCustomLoginFieldsButtonTitle": {
@@ -48,7 +48,7 @@
         "description": "Remove button title on Custom Login Fields tab."
     },
     "removeSitePreferencesButtonTitle": {
-        "message": "Удалить настройки сайта для этого URL.",
+        "message": "Удалить параметры сайта для этого URL.",
         "description": "Remove button title on Site Preferences tab."
     },
     "reopenDatabaseButtonTitle": {
@@ -56,11 +56,11 @@
         "description": "Reopen database button title text."
     },
     "usernameButtonTitle": {
-        "message": "Добавить обнаружение \"Только логин\" на текущую страницу.",
+        "message": "Добавляет определение только по имени пользователя на текущей странице.",
         "description": "Add Username-only detection button title text."
     },
     "contextMenuFillUsernameAndPassword": {
-        "message": "Заполнить логин и пароль",
+        "message": "Заполнить имя пользователя и пароль",
         "description": "Context menu item for filling both username and password."
     },
     "contextMenuFillPassword": {
@@ -84,11 +84,11 @@
         "description": "Show password generator text."
     },
     "contextMenuFillAttribute": {
-        "message": "Заполнить атрибут...",
+        "message": "Заполнить атрибут…",
         "description": "Context menu parent item for filling a custom attribute."
     },
     "contextMenuRequestGlobalAutoType": {
-        "message": "Запросить глобальное автозаполнение",
+        "message": "Запросить глобальный автоввод",
         "description": "Global Auto-Type shortcut text."
     },
     "multipleCredentialsDetected": {
@@ -156,7 +156,7 @@
         "description": "No URL provided."
     },
     "errorMessageNoLogins": {
-        "message": "Нет логинов.",
+        "message": "Учётные данные не найдены.",
         "description": "No logins found."
     },
     "errorMessagePaswordLengthExceeded": {
@@ -200,7 +200,7 @@
         "description": "Empty public key."
     },
     "errorMessagePasskeysInvalidUrlProvided": {
-        "message": "Указан неверный URL",
+        "message": "Указан неверный URL.",
         "description": "Invalid URL provided."
     },
     "errorMessagePasskeysOriginNotAllowed": {
@@ -252,8 +252,8 @@
         "description": "Context is not secure."
     },
     "errorMessageCannotUseReferences": {
-        "message": "Логин или пароль не могут содержать ссылок.",
-        "description": "Username or password cannot contain references."
+        "message": "Имя пользователя, пароль и URL не могут содержать ссылки.",
+        "description": "Username, password or URL cannot contain references."
     },
     "errorNotConnected": {
         "message": "Не подключён к KeePassXC.",
@@ -280,10 +280,10 @@
         "description": "Password icon title text."
     },
     "passwordGeneratorNotSupported": {
-        "message": "Запуск генератора паролей не поддерживается в этой версии KeePassXC. Пожалуйста, обновите KeePassXC до более новой версии."
+        "message": "Запуск генератора паролей не поддерживается в этой версии KeePassXC. Обновите KeePassXC до более новой версии."
     },
     "usernameFieldText": {
-        "message": "Заполнить учётные данные из KeePassXC",
+        "message": "Заполнить учётные данные из KeePassXC.",
         "description": "Username field icon hover text."
     },
     "usernameFieldTextNoCredentials": {
@@ -291,11 +291,11 @@
         "description": "Username field icon hover text when no credentials are."
     },
     "usernameLockedFieldText": {
-        "message": "База данных заблокирована",
+        "message": "База данных заблокирована.",
         "description": "Username field icon hover text when database is locked."
     },
     "usernameDisconnectedFieldText": {
-        "message": "KeePassXC отключён",
+        "message": "KeePassXC отключён.",
         "description": "Username field icon hover text when KeePassXC is disconnected."
     },
     "totp": {
@@ -319,7 +319,7 @@
         "description": "More button text when choosing Custom Login Fields."
     },
     "defineReset": {
-        "message": "Сброс",
+        "message": "Сбросить",
         "description": "Reset button text when choosing Custom Login Fields."
     },
     "defineConfirm": {
@@ -343,7 +343,7 @@
         "description": "Text for Submit Button."
     },
     "defineChooseUsername": {
-        "message": "Выберите поле логина",
+        "message": "Выберите поле имени пользователя",
         "description": "Choosing a username field text when choosing Custom Login Fields."
     },
     "defineChoosePassword": {
@@ -363,7 +363,7 @@
         "description": "Choose submit button selection text when choosing Custom Login Fields."
     },
     "defineHelpText": {
-        "message": "Пожалуйста, подтвердите свой выбор или выберите больше строковых полей.",
+        "message": "Подтвердите выбор или выберите дополнительные строковые поля.",
         "description": "Confirm a selection text when choosing Custom Login Fields which contains String Fields."
     },
     "defineKeyboardText": {
@@ -371,11 +371,11 @@
         "description": "Help text when choosing Custom Login Fields."
     },
     "defineChooseCustomLoginFieldText": {
-        "message": "Выбрать пользовательское поле входа",
+        "message": "Выберите пользовательское поле входа",
         "description": "Help text for Custom Login Field banner."
     },
     "username": {
-        "message": "Логин",
+        "message": "Имя пользователя",
         "description": "General text for username."
     },
     "password": {
@@ -391,11 +391,11 @@
         "description": "Custom Submit Button text."
     },
     "credentialsNoUsername": {
-        "message": "- нет логина -",
+        "message": "— нет имени пользователя —",
         "description": "Shown when no username is set in the credentials."
     },
     "credentialsNoLoginsFound": {
-        "message": "Не найдены логины.",
+        "message": "Учётные данные не найдены.",
         "description": "Shown when no credentials are found for the current page."
     },
     "credentialsBlockedInIframe": {
@@ -403,15 +403,15 @@
         "description": "Alert message when filling credentials is blocked due to iframe restrictions."
     },
     "credentialsMultipleFound": {
-        "message": "В KeePassXC обнаружено более одного логина!",
+        "message": "В KeePassXC найдено больше одной записи для входа!",
         "description": "Alert message when trying to fill username and/or password when multiple credentials are found."
     },
     "credentialsMultipleFoundSecondLine": {
-        "message": "Нажмите на значок KeePassXC-Browser для получения дополнительных параметров.",
+        "message": "Щёлкните по значку KeePassXC-Browser, чтобы увидеть другие варианты.",
         "description": "Alert message when trying to fill username and/or password when multiple credentials are found."
     },
     "credentialsNoUsernameFound": {
-        "message": "Для указанного логина нет учётных данных.",
+        "message": "Для указанного имени пользователя нет учётных данных.",
         "description": "Alert message when no credentials are found for the given username."
     },
     "credentialsNoTOTPFound": {
@@ -427,11 +427,11 @@
         "description": "Manual retrieve credentials button text."
     },
     "fieldsFill": {
-        "message": "ОШИБКА: нет полей для заполнения.",
+        "message": "Ошибка: не найдены поля для заполнения.",
         "description": "Alert message when no fields are found to fill in."
     },
     "fieldsNoPasswordField": {
-        "message": "ОШИБКА: не найдено поле пароля.",
+        "message": "Ошибка: не найдено поле пароля.",
         "description": "Message shown when no password fields are found."
     },
     "fieldsPasswordFillNotAccepted": {
@@ -447,7 +447,7 @@
         "description": "Popup window title."
     },
     "popupSettingsText": {
-        "message": "Настройки",
+        "message": "Параметры",
         "description": "Popup Settings button text."
     },
     "popupChooseCredentialsText": {
@@ -463,7 +463,7 @@
         "description": "Popup Reconnect button text."
     },
     "popupRedetectButton": {
-        "message": "Переопределить поля логина",
+        "message": "Повторно обнаружить поля входа",
         "description": "Popup Redetect login fields button text."
     },
     "popupReloadButton": {
@@ -475,7 +475,7 @@
         "description": "Popup reopen database button text."
     },
     "popupUsernameButton": {
-        "message": "Добавить опцию \"Только логин\" для этого сайта",
+        "message": "Добавить для сайта определение только по имени пользователя",
         "description": "Button text for adding Username-only option."
     },
     "popupAllowIframeButton": {
@@ -491,15 +491,15 @@
         "description": "Popup warning message about old version of KeePassXC."
     },
     "popupDownloadNewVersion": {
-        "message": "Пожалуйста, загрузите последнюю версию с сайта keepassxc.org",
+        "message": "Загрузите последнюю версию с сайта keepassxc.org",
         "description": "Popup warning message link when KeePassXC version is not up-to-date."
     },
     "popupGettingStartedText": {
-        "message": "Используете впервые? Пожалуйста, ознакомьтесь с «Руководством по началу работы».",
+        "message": "Используете впервые? Ознакомьтесь с «Руководством по началу работы».",
         "description": "Popup information message about Getting Started Guide."
     },
     "popupGettingStartedLinkText": {
-        "message": "«Руководство по началу работы» — Настройка интеграции с браузером",
+        "message": "Руководство по началу работы — настройка интеграции с браузером",
         "description": "Popup Getting Started Guide link text."
     },
     "popupAlertHide": {
@@ -515,7 +515,7 @@
         "description": "Popup Troubleshooting Guide link text."
     },
     "popupCheckingStatus": {
-        "message": "Проверка состояния...",
+        "message": "Проверка состояния…",
         "description": "Checking status message in popup."
     },
     "popupNotConfigured": {
@@ -523,7 +523,7 @@
         "description": "A popup message shown when the extension has not been connected to KeePassXC."
     },
     "popupNeedReconfigure": {
-        "message": "KeePassXC-Browser отключен от KeePassXC.",
+        "message": "KeePassXC-Browser отключён от KeePassXC.",
         "description": "A popup message shown when the extension has been disconnected from KeePassXC."
     },
     "popupNeedReconfigureMessage": {
@@ -539,15 +539,15 @@
         "description": "A popup message when a connection to KeePassXC is successful."
     },
     "popupUsernameFieldDetected": {
-        "message": "Обнаружено только одно поле Логин. Добавить URL в настройки сайта с включенной опцией \"Только логин\"?",
+        "message": "Обнаружено только одно поле имени пользователя. Добавить URL в параметры сайта с определением только по имени пользователя?",
         "description": "Text shown when page can be added to Site Preferences with Username-only option enabled."
     },
     "popupIframeDetected": {
-        "message": "Обнаружен Cross-Origin iframe. Добавить URL-адрес в настройки сайта с включенной опцией Разрешить Cross-Origin iframes?",
+        "message": "Обнаружен Cross-Origin iframe. Добавить URL-адрес в параметры сайта с разрешением Cross-Origin iframe?",
         "description": "Text shown when page can be added to Site Preferences with Allow Cross-Origin iframes option enabled."
     },
     "rememberInfoText": {
-        "message": "Логин или пароль изменены! Сохранить?",
+        "message": "Имя пользователя или пароль изменены! Сохранить?",
         "description": "Message when username or password has changed."
     },
     "rememberSaving": {
@@ -555,19 +555,19 @@
         "description": "A message when saving or updating credentials."
     },
     "rememberNewUsername": {
-        "message": "Этот логин в данное время не сохранён: $1",
+        "message": "Это имя пользователя пока не сохранено: $1",
         "description": "A message shown when a new username is detected when saving credentials."
     },
     "rememberUsernameExists": {
-        "message": "Учётные данные с использумым логином выделены жирным шрифтом: $1",
+        "message": "Учётные данные с используемым именем пользователя выделены жирным шрифтом: $1",
         "description": "A message shown when an existing username is detected when saving credentials."
     },
     "rememberChooseCredentials": {
-        "message": "Пожалуйста, выберите учётные данные, которые вы хотите обновить.",
+        "message": "Выберите учётные данные, которые нужно обновить.",
         "description": "A message shown choosing what credentials user wants to update."
     },
     "rememberChooseGroup": {
-        "message": "Пожалуйста, выберите группу для хранения новых учётных данных.",
+        "message": "Выберите группу для хранения новых учётных данных.",
         "description": "A message shown choosing what group user wants to use for new credentials."
     },
     "rememberInfoDefaultGroupNotFound": {
@@ -595,11 +595,11 @@
         "description": "Message shown when saving operation was cancelled."
     },
     "rememberCredentialsSaved": {
-        "message": "Новые учётные данные для логина $1 сохранены.",
+        "message": "Новые учётные данные для имени пользователя $1 сохранены.",
         "description": "Message shown when new credentials are saved."
     },
     "rememberCredentialsUpdated": {
-        "message": "Учётные данные для логина $1 обновлены.",
+        "message": "Учётные данные для имени пользователя $1 обновлены.",
         "description": "Message shown when new credentials are successfully updated."
     },
     "rememberCredentialsExists": {
@@ -611,7 +611,7 @@
         "description": "Means an empty username."
     },
     "rememberNoPassword": {
-        "message": "Пожалуйста, заполните поле пароля перед сохранением учётных данных.",
+        "message": "Заполните поле пароля перед сохранением учётных данных.",
         "description": "Message shown when no password is set when saving credentials."
     },
     "popupLoginText": {
@@ -623,15 +623,15 @@
         "description": "Text for login credentials quick filter."
     },
     "popupAuthText": {
-        "message": "Выберите информацию для входа, которую вы использовали.",
+        "message": "Выберите данные, с которыми нужно войти.",
         "description": "A popup message shown when doing HTTP Authentication with multiple credentials present."
     },
     "popupMultiplePasswordFields": {
-        "message": "На этой странице более одного поля для ввода пароля. Щёлкните правой кнопкой мыши по одному из полей и выберите один из:",
+        "message": "На этой странице несколько полей пароля. Щёлкните правой кнопкой мыши по одному из них и выберите один из вариантов:",
         "description": "A popup message shown when web page has multiple password fields."
     },
     "popupUsername": {
-        "message": "Логин:",
+        "message": "Имя пользователя:",
         "description": "A username field name shown on credential update."
     },
     "popupButtonNew": {
@@ -663,7 +663,7 @@
         "description": "Dismiss button text when in HTTP Authentication popup."
     },
     "optionsDefaultSettingsTitle": {
-        "message": "Настройки по умолчанию",
+        "message": "Параметры по умолчанию",
         "description": "Default settings title for Getting Started page."
     },
     "optionsWelcomeTitle": {
@@ -671,11 +671,11 @@
         "description": "Main card title for Getting Started page."
     },
     "optionsTitle": {
-        "message": "Настройки | KeePassXC-Browser",
+        "message": "Параметры | KeePassXC-Browser",
         "description": "Options page title."
     },
     "optionsGeneralSettingsTab": {
-        "message": "Общие настройки",
+        "message": "Общие параметры",
         "description": "General Settings tab text."
     },
     "optionsConnectedDatabasesTab": {
@@ -687,11 +687,11 @@
         "description": "Saved Custom Login Fields tab text."
     },
     "optionsSitePreferencesTab": {
-        "message": "Настройки сайта",
+        "message": "Параметры сайта",
         "description": "Site Preferences fields tab text."
     },
     "optionsAboutTab": {
-        "message": "Сведения",
+        "message": "О расширении",
         "description": "About tab text."
     },
     "optionsMenuGeneral": {
@@ -707,24 +707,36 @@
         "description": "Custom Login Fields page header."
     },
     "optionsMenuSitePreferences": {
-        "message": "Настройки сайта",
+        "message": "Параметры сайта",
         "description": "Site Preferences page header."
     },
     "optionsSitePreferencesSettings": {
-        "message": "Настройки",
+        "message": "Параметры",
         "description": "Site Preferences settings button text."
     },
     "optionsMenuAbout": {
-        "message": "Сведения",
+        "message": "О расширении",
         "description": "About page header."
     },
     "optionsConfigureShortcuts": {
-        "message": "Настроить горячие клавиши",
+        "message": " Настроить комбинации клавиш",
         "description": "Keyboard shortcut button and title text."
     },
     "optionsButtonSave": {
         "message": "Сохранить",
         "description": "Save button text."
+    },
+    "optionsButtonReconnect": {
+        "message": "Переподключиться",
+        "description": "Reconnect button text."
+    },
+    "optionsWebSocketError": {
+        "message": "Не удаётся подключиться к порту WebSocket.",
+        "description": "Cannot connect to WebSocket port text."
+    },
+    "optionsNativeMessagingError": {
+        "message": "Не удаётся подключиться к keepassxc-proxy через native messaging.",
+        "description": "Cannot connect to keepassxc-proxy using native messaging text."
     },
     "optionsButtonConnect": {
         "message": "Подключить",
@@ -755,19 +767,19 @@
         "description": "Cancel button text when removing database key or Custom Login Fields."
     },
     "optionsButtonReset": {
-        "message": "Сброс",
+        "message": "Сбросить",
         "description": "Reset button text for keyboard shortcuts."
     },
     "optionsButtonImport": {
-        "message": "Импорт настроек",
+        "message": "Импорт параметров",
         "description": "Import settings button text."
     },
     "optionsButtonExport": {
-        "message": "Экспорт настроек",
+        "message": "Экспорт параметров",
         "description": "Export settings button text."
     },
     "optionsButtonResetSettings": {
-        "message": "Сбросить все настройки",
+        "message": "Сбросить все параметры",
         "description": "Reset all settings button text."
     },
     "optionsLabelDefaultGroup": {
@@ -787,15 +799,15 @@
         "description": "Default group checkbox help text."
     },
     "optionsLabelDefaultGroupCheckboxHelpText": {
-        "message": "Когда включено, всплывающее окошко показывает список групп.",
+        "message": "Если включено, во всплывающем окне показывается список групп.",
         "description": "Default checkbox explanation help text."
     },
     "optionsCheckboxUsePasswordGenerator": {
-        "message": "Включить значки генератора паролей",
+        "message": "Показывать значки генератора паролей",
         "description": "Activate password generator icons checkbox text."
     },
     "optionsCheckboxUsernameIcons": {
-        "message": "Включить значки полей логина",
+        "message": "Показывать значки в полях имени пользователя",
         "description": "Activate username field icons textbox text."
     },
     "optionsUseObserver": {
@@ -803,11 +815,11 @@
         "description": "Use dynamic input field detection checkbox text."
     },
     "optionsUseObserverHelpText": {
-        "message": "Полезно для страниц, использующих всплывающие окна или динамические диалоговые окна. Отключите эту функцию, чтобы снизить нагрузку процессора на медленных устройствах. Когда отключено, учётные данные можно вставлять только с помощью сочетаний клавиш, контекстного меню или всплывающего окна расширения.",
+        "message": "Полезно для страниц, использующих всплывающие окна или динамические диалоговые окна. Отключите эту функцию, чтобы снизить нагрузку процессора на медленных устройствах. Когда отключено, учётные данные можно вставлять только с помощью комбинаций клавиш, контекстного меню или всплывающего окна расширения.",
         "description": "Use dynamic input field detection help text."
     },
     "optionsCheckboxOTPIcons": {
-        "message": "Включить значки полей 2FA/OTP",
+        "message": "Показывать значки в полях 2FA/OTP",
         "description": "Activate OTP field icons textbox text."
     },
     "optionsCheckboxAutoRetrieveCredentials": {
@@ -823,7 +835,7 @@
         "description": "Auto-reconnect warning message."
     },
     "optionsCheckboxAutoFillSingleEntry": {
-        "message": "Автозаполнение элементов с единственными учётными данными",
+        "message": "Автоматически заполнять записи с единственными учётными данными",
         "description": "Automatically fill-in single credential entry checkbox text."
     },
     "optionsCheckboxAutoFillRelevantCredential": {
@@ -835,23 +847,23 @@
         "description": "Automatically fill-in single TOTP entries checkbox text."
     },
     "optionsCheckboxAutoCompleteUsernames": {
-        "message": "Включить автозаполнение для полей логина",
+        "message": "Предлагать автодополнение в полях имени пользователя",
         "description": "Activate autocomplete for username fields checkbox text."
     },
     "optionsCheckboxShowGroupNameInAutocomplete": {
-        "message": "Отображать имя группы в списке автозаполнения, когда учётные данные принадлежат к различным группам.",
+        "message": "Показывать имя группы в списке автодополнения, если учётные данные из разных групп",
         "description": "Show group name in autocomplete checkbox text."
     },
     "optionsCheckboxAutoSubmit": {
-        "message": "Автоотправка форм входа",
+        "message": "Автоматически отправлять формы входа",
         "description": "Auto-submit checkbox text."
     },
     "optionsAutoSubmitHelpText": {
-        "message": "Автоматически отправлять выбранные учётные данные. Для автозаполнения одиночных записей отключено.",
+        "message": "Автоматически отправляет выбранные учётные данные. При автозаполнении единственной записи не используется.",
         "description": "Auto-submit help text."
     },
     "optionsCheckboxShowNotifications": {
-        "message": "Показывать уведомления.",
+        "message": "Показывать уведомления",
         "description": "Show notifications checkbox text."
     },
     "optionsCheckboxUseMonochromeToolbarIcon": {
@@ -859,7 +871,7 @@
         "description": "Use monochrome toolbar icon checkbox text."
     },
     "optionsCheckboxUseCompactMode": {
-        "message": "Компактный режим",
+        "message": "Использовать компактный режим",
         "description": "Whether the compact mode (legacy dropdown) should be enabled."
     },
     "optionsSaveDomainOnly": {
@@ -883,7 +895,7 @@
         "description": "Redirect allowance range input text."
     },
     "optionsRedirectAllowanceHelpText": {
-        "message": "Количество разрешённых перенаправлений до исчезновения баннера. Значение по умолчанию - 3. Максимальное - бесконечность.",
+        "message": "Количество разрешённых перенаправлений до исчезновения баннера. Значение по умолчанию — 3. Максимум — без ограничения.",
         "description": "Redirect allowance help text."
     },
     "optionsCheckboxAutoFillAndSend": {
@@ -907,7 +919,7 @@
         "description": "WebSocket option for Connection method."
     },
     "optionsDebugLogging": {
-        "message": "Ведение журнала отладки",
+        "message": "Журнал отладки",
         "description": "Debug logging checkbox text."
     },
     "optionsDebugLoggingHelpText": {
@@ -959,7 +971,7 @@
         "description": "Light theme text."
     },
     "optionsKeyboardShortcutsHeader": {
-        "message": "Сочетания клавиш",
+        "message": "Комбинации клавиш",
         "description": "Keyboard shortcut header text."
     },
     "optionsUsePasswordGeneratorHelpText": {
@@ -979,19 +991,27 @@
         "description": "Use predefined sites checkbox text."
     },
     "optionsUsePredefinedSitesHelpText": {
-        "message": "Добавляет сайты, которые имеют формы входа только для логина, в настройки сайта.",
+        "message": "Добавляет в параметры сайта распространённые сайты с формами входа только по имени пользователя.",
         "description": "Use predefined sites option help text."
     },
     "optionsShowLoginFormIconHelpText": {
-        "message": "Добавляет значок в поля логина для заполнения учётных данных одним щелчком мыши.",
+        "message": "Добавляет значок в поля имени пользователя для заполнения учётных данных одним щелчком мыши.",
         "description": "Username field icon option help text."
     },
     "optionsShowOTPIconHelpText": {
         "message": "Добавляет значок в поля ввода, которые распознаются как OTP/2FA.",
         "description": "OTP field icon option help text."
     },
+    "optionsCheckboxHideTOTPIconsWithoutCredentials": {
+        "message": "Скрывать значки TOTP при отсутствии учётных данных",
+        "description": "Hide TOTP icons without credentials checkbox text."
+    },
+    "optionsHideTOTPIconsWithoutCredentialsHelpText": {
+        "message": "Если учётные данные с TOTP не найдены, значок скрывается. Если параметр отключён, значок показывается всегда.",
+        "description": "Hide TOTP icons without credentials help text."
+    },
     "optionsHideIconsAlertText": {
-        "message": "При необходимости также можно скрыть значки вручную, щёлкнув мышью при нажатой Shift.",
+        "message": "При необходимости значки можно скрыть вручную, щёлкнув по ним с нажатой клавишей Shift.",
         "description": "Hide icons alert text text."
     },
     "optionsAutoRetrieveCredentialsHelpText": {
@@ -999,7 +1019,7 @@
         "description": "Auto-Retrive Credentials option help text."
     },
     "optionsAutomaticReconnectHelpText": {
-        "message": "Автоматически переподключаться к KeePassXC при его обнаружении.",
+        "message": "Автоматически переподключается к KeePassXC при его обнаружении.",
         "description": "Auto-reconnect option help text."
     },
     "optionsAutoFillSingleEntryHelpText": {
@@ -1019,7 +1039,7 @@
         "description": "Auto-Fill Single TOTP field option help text."
     },
     "optionsAutocompleteUsernamesHelpText": {
-        "message": "Показывать выпадающий список с доступными учётными данными для всех полей логина на странице.",
+        "message": "Показывать раскрывающийся список доступных учётных данных во всех полях имени пользователя на странице.",
         "description": "Autocomplete Usernames option help text."
     },
     "optionsShowGroupNameInAutocompleteHelpText": {
@@ -1027,15 +1047,15 @@
         "description": "Show group name in autocomplete help text."
     },
     "optionsShowNotificationsHelpText": {
-        "message": "Уведомлять об ошибках, когда требуется вмешательство пользователя.",
+        "message": "Уведомлять об ошибках и о необходимости действий пользователя.",
         "description": "Show notifications option help text."
     },
     "optionsUseMonochromeToolbarIconHelpText": {
-        "message": "Использовать монохромный значок с цветными бейджами на панели инструментов, для адаптации к светлой/тёмной теме браузера.",
+        "message": "Использовать монохромный значок с цветными метками на панели инструментов, подстраивающийся под светлую или тёмную тему браузера.",
         "description": "Use monochrome toolbar icon option help text."
     },
     "optionsUseCompactModeHelpText": {
-        "message": "Компактная версия выпадающего списка для выбора учётных данных.",
+        "message": "Использовать компактную версию раскрывающегося списка для выбора учётных данных.",
         "description": "Use compact (legacy) mode help text."
     },
     "optionsSaveDomainOnlyHelpText": {
@@ -1043,19 +1063,19 @@
         "description": "Save domain only option help text."
     },
     "optionsSaveDomainOnlyCustomLoginHelpText": {
-        "message": "При сохранении новых пользовательских полей входа, сохранять только домен, а не весь URL.",
+        "message": "При сохранении новых пользовательских полей входа сохранять только домен, а не весь URL.",
         "description": "Save domain only option help text."
     },
     "optionsDownloadFaviconAfterSave": {
-        "message": "Загрузить значок сайта после сохранения",
+        "message": "Загружать значок сайта после сохранения",
         "description": "Download favicon after save checkbox label text."
     },
     "optionsDownloadFaviconAfterSaveHelpText": {
-        "message": "Значок сайта будет создан автоматически для новой записи",
+        "message": "Значок сайта будет автоматически загружен для новой записи.",
         "description": "Download favicon after save help text."
     },
     "optionsAutoFillAndSendHelpText": {
-        "message": "Если для страницы найдены учётные данные, а тип входа - запрос базовой HTTP-аутентификации, KeePassXC-Browser пытается автоматически войти в систему с первыми указанными учётными данными. При наличии нескольких учётных данных можно использовать всплывающее окно расширения для выбора нужных учётных данных. Даже если эта функция включена, всё равно можно ввести данные для входа базовой HTTP-аутентификации вручную.",
+        "message": "Если для страницы найдены учётные данные, а тип входа — запрос базовой HTTP-аутентификации, KeePassXC-Browser пытается автоматически войти в систему с первыми указанными учётными данными. При наличии нескольких учётных данных можно использовать всплывающее окно расширения для выбора нужных учётных данных. Даже если эта функция включена, всё равно можно ввести данные для входа базовой HTTP-аутентификации вручную.",
         "description": "Auto-Fill And Send option help text."
     },
     "optionsAutoFillAndSendHelpTextSecond": {
@@ -1069,6 +1089,14 @@
     "optionsClearCredentialsTimeoutHelpText": {
         "message": "Учётные данные очищаются на фоновых вкладках через определённое время. Разрешения для этих страниц будут запрошены вновь.",
         "description": "Clear credentials timeout help text."
+    },
+    "optionsWebSocketPort": {
+        "message": "Порт WebSocket (по умолчанию: 7580)",
+        "description": "WebSocket port"
+    },
+    "optionsIncorrectWebSocketPort": {
+        "message": "Неверный порт WebSocket.",
+        "description": "Incorrect WebSocket port text."
     },
     "optionsVersionInfoText": {
         "message": "KeePassXC-Browser требуется KeePassXC для получения учётных данных.",
@@ -1087,7 +1115,7 @@
         "description": "Settings page info text about the latest KeePassXC version."
     },
     "optionsKeePassXCVersionRequired": {
-        "message": "Требуемая версия KeePassXC:  $1",
+        "message": "Требуемая версия KeePassXC: $1",
         "description": "KeePassXC version requirement text."
     },
     "optionsMinimumKeePassXCVersionRequired": {
@@ -1099,39 +1127,39 @@
         "description": "Default setting text."
     },
     "optionsInfinite": {
-        "message": "Неопределённый: $1",
+        "message": "Без ограничения: $1",
         "description": "Infinite setting text."
     },
     "optionsRecommended": {
-        "message": "Желательно: $1",
+        "message": "Рекомендуется: $1",
         "description": "Recommended setting text."
     },
     "optionsShortcutsSuccess": {
-        "message": "Горячая клавиша для $1 была успешно изменена.",
+        "message": "Комбинация клавиш для $1 успешно изменена.",
         "description": "Message for successful keyboard shortcut change."
     },
     "optionsShortcutsInfo": {
-        "message": "Горячая клавиша для $1 была сброшена.",
+        "message": "Комбинация клавиш для $1 сброшена.",
         "description": "Info message for changing keyboard shortcuts."
     },
     "optionsShortcutsDanger": {
-        "message": "Ошибка: горячая клавиша для $1 не была изменена!",
+        "message": "Ошибка: комбинация клавиш для $1 не изменена!",
         "description": "Error message for changing keyboard shortcuts."
     },
     "optionsImportExportSettings": {
-        "message": "Импорт/экспорт настроек",
+        "message": "Импорт и экспорт параметров",
         "description": "Settings page header text for import/export."
     },
     "optionsImportSettingsDialogTitle": {
-        "message": "Импортировать настройки из внешнего файла?",
+        "message": "Импортировать параметры из внешнего файла?",
         "description": "Import settings confirmation dialog title text."
     },
     "optionsImportSettingsDialogText": {
-        "message": "Текущие настройки будут переопределены. Вы действительно хотите импортировать файл настроек?",
+        "message": "Текущие параметры будут перезаписаны. Импортировать файл параметров?",
         "description": "Import settings confirmation dialog help text."
     },
     "optionsResetSettingsDialogText": {
-        "message": "Все настройки будут сброшены в значения по умолчанию. Вы уверены?",
+        "message": "Все параметры будут сброшены к значениям по умолчанию. Продолжить?",
         "description": "Reset all settings dialog text."
     },
     "optionsConnectedDatabasesText": {
@@ -1147,7 +1175,7 @@
         "description": "Confirmation text when removing database from the list."
     },
     "optionsDatabasesRemoveIdentifierConfirmFirst": {
-        "message": "Вы действительно хотите удалить следующий идентификатор из списка базы данных: $1?",
+        "message": "Удалить этот идентификатор из списка баз данных: $1?",
         "description": "Confirmation text when removing database from the list."
     },
     "optionsDatabasesRemoveIdentifierConfirmSecond": {
@@ -1183,7 +1211,7 @@
         "description": "Site Preferences list column title."
     },
     "optionsColumnUsernameOnly": {
-        "message": "Определение только по логину",
+        "message": "Определение только по имени пользователя",
         "description": "Site Preferences list column title."
     },
     "optionsColumnImprovedInputFieldDetection": {
@@ -1191,7 +1219,7 @@
         "description": "Improved Input Field Detection column text."
     },
     "optionsColumnAllowIframes": {
-        "message": "Разрешить Cross-Origin iframes",
+        "message": "Разрешить Cross-Origin iframe",
         "description": "Allow iframes column text."
     },
     "optionsColumnDelete": {
@@ -1203,11 +1231,11 @@
         "description": "Site Preferences option selection."
     },
     "optionsSelectionNormal": {
-        "message": "Отключить новые/изменённые учётные данные",
+        "message": "Не предлагать сохранять учётные данные",
         "description": "Site Preferences option selection."
     },
     "optionsSelectionAutoSubmit": {
-        "message": "Выключить автоподстановку",
+        "message": "Отключить автоотправку",
         "description": "Site Preferences option selection."
     },
     "optionsSelectionPasskeys": {
@@ -1223,7 +1251,7 @@
         "description": "Sort matching credentials by title option selection."
     },
     "optionsSortByUsername": {
-        "message": "Логину",
+        "message": "Имени пользователя",
         "description": "Sort matching credentials by username option selection."
     },
     "optionsSortByGroupAndTitle": {
@@ -1231,7 +1259,7 @@
         "description": "Sort matching credentials by group and title option selection."
     },
     "optionsSortByGroupAndUsername": {
-        "message": "Группе и логину",
+        "message": "Группе и имени пользователя",
         "description": "Sort matching credentials by group and username option selection."
     },
     "optionsFillSortPriority": {
@@ -1239,7 +1267,7 @@
         "description": ""
     },
     "optionsFillSortPriorityHelpText": {
-        "message": "Если выбрана опция «Сначала соответствующие учётные данные», учётные данные для ранее заполненного входа в систему устанавливаются первыми в списке меню автозаполнения.",
+        "message": "Если выбран вариант «Сначала соответствующие учётные данные», учётные данные ранее заполненного входа ставятся первыми в списке меню автодополнения.",
         "description": "Help text for Sort credentials after fill."
     },
     "optionsFillSortPriorityTotp": {
@@ -1247,11 +1275,11 @@
         "description": ""
     },
     "optionsFillSortPriorityTotpHelpText": {
-        "message": "Если выбрана опция \"Сначала соответствующие учётные данные\", то TOTP для ранее заполненного логина устанавливается первым в списке меню автозаполнения.",
+        "message": "Если выбран вариант «Сначала соответствующие учётные данные», TOTP ранее заполненного входа ставится первым в списке меню автодополнения.",
         "description": "Help text for Sort credentials after fill for TOTP."
     },
     "optionsFillSortByMatchingCredentials": {
-        "message": "Настройка соответствия учётных данных",
+        "message": "Как в параметре сортировки учётных данных",
         "description": "Default option for Sort after fill. Respects the Matching Credentials sorting setting."
     },
     "optionsFillSortByRelevantEntry": {
@@ -1283,15 +1311,15 @@
         "description": "Confirmation text when removing saved Custom Login Fields."
     },
     "optionsCustomFieldsConfirmation": {
-        "message": "Удалить сохраненные пользовательские поля входа на странице: $1",
+        "message": "Удалить сохранённые пользовательские поля входа на странице: $1",
         "description": "Confirmation text when removing saved Custom Login Fields."
     },
     "optionsCustomFieldsConfirmationHelpText": {
-        "message": "KeePassXC-Browser будет автоматически обнаруживать поля логина при следующем посещении этой страницы.",
+        "message": "KeePassXC-Browser будет автоматически обнаруживать поля входа при следующем посещении этой страницы.",
         "description": "Part of confirmation text when removing saved Custom Login Fields."
     },
     "optionsSitePreferencesNotFound": {
-        "message": "Настройки сайта не найдены.",
+        "message": "Параметры сайта не найдены.",
         "description": "Shown when no Site Preferences are saved."
     },
     "optionsSitePreferencesRemove": {
@@ -1303,7 +1331,7 @@
         "description": "Site Preferences info text, first part."
     },
     "optionsSitePreferencesTabHelpTextSecond": {
-        "message": "Для игнорирования новых/изменённых учётных данных на определённом сайте, добавьте их ниже или используя баннер на странице, выберите <em>Не спрашивать для этого сайта</em>.",
+        "message": "Чтобы игнорировать новые/изменённые учётные данные на определённом сайте, добавьте его ниже или выберите в баннере на странице <em>Не спрашивать для этого сайта</em>.",
         "description": "Site Preferences info text, second part."
     },
     "optionsSitePreferencesTabHelpTextThird": {
@@ -1311,7 +1339,7 @@
         "description": "Site Preferences info text, third part."
     },
     "optionsSitePreferencesTabHelpTextFourth": {
-        "message": "Определение только по логину позволяет KeePassXC-Browser заполнять данные для входа на сайтах, где логин и пароль находятся на разных страницах.",
+        "message": "Определение только по имени пользователя позволяет KeePassXC-Browser заполнять данные для входа на сайтах, где имя пользователя и пароль находятся на разных страницах.",
         "description": "Site Preferences info text, fourth part."
     },
     "optionsSitePreferencesImprovedInputFieldDetectionHelpText": {
@@ -1319,7 +1347,7 @@
         "description": "Improved Input Field Detection help text."
     },
     "optionsSitePreferencesAllowIframesHelpText": {
-        "message": "Разрешение Cross-Origin iframes позволит получать учётные данные для iframe из другого домена. Используйте на свой страх и риск.",
+        "message": "Разрешение Cross-Origin iframe позволит получать учётные данные для iframe из другого домена. Используйте на свой страх и риск.",
         "description": "Allow Cross-Origin iframes help text."
     },
     "optionsSitePreferencesManualAddText": {
@@ -1335,15 +1363,15 @@
         "description": "Confirmation text when removing site from Site Preferences."
     },
     "optionsSitePreferencesConfirmationHelpText": {
-        "message": "KeePassXC-Browser включит все функции для этого сайта и удалит определение только по логину.",
+        "message": "KeePassXC-Browser включит все функции для этого сайта и отключит определение только по имени пользователя.",
         "description": "Part of confirmation text when removing Site Preferences."
     },
     "optionsSitePreferencesTableCaption": {
-        "message": "Вы можете управлять сохранёнными настройками сайта с помощью таблицы.",
+        "message": "Сохранёнными параметрами сайтов можно управлять с помощью таблицы.",
         "description": "Table caption of Site Preferences page."
     },
     "optionsSitePreferencesSelect": {
-        "message": "Опция, позволяющая игнорировать функции расширения для данной страницы.",
+        "message": "Позволяет отключить функции расширения для этой страницы.",
         "description": "Title text of select element in Site Preferences."
     },
     "optionsAboutChrome": {
@@ -1355,7 +1383,7 @@
         "description": "About page link to AMO."
     },
     "optionsAboutEdge": {
-        "message": "Посетите KeePassXC-Browser на странице дополнений Edge.",
+        "message": "KeePassXC-Browser на странице дополнений Edge.",
         "description": "About page link to Edge Add-ons page."
     },
     "optionsAboutGitHub": {
@@ -1371,7 +1399,7 @@
         "description": "About page text of KeePassXC version."
     },
     "optionsAboutContributors": {
-        "message": "Авторы",
+        "message": "Соавторы",
         "description": "About page text of contributors."
     },
     "optionsAboutLicenses": {
@@ -1391,7 +1419,7 @@
         "description": "Debug info text."
     },
     "optionsAboutSupporters": {
-        "message": "Поддержка",
+        "message": "Спонсоры",
         "description": "Supporters label text."
     },
     "optionsErrorInvalidValue": {
@@ -1423,7 +1451,7 @@
         "description": "Updates title in settings page"
     },
     "optionsAdvancedSettingsTitle": {
-        "message": "Расширенные настройки",
+        "message": "Дополнительные параметры",
         "description": "Advanced settings title in settings page"
     },
     "optionsExtensionTitle": {
@@ -1442,16 +1470,24 @@
         "message": "Включить поддержку веб-аутентификации.",
         "description": "Passkeys option help text."
     },
+    "optionsPermissionsPolicyObjectWarning": {
+        "message": "В браузере отключён Permissions Policy object API. На некоторых сайтах ключи доступа не будут работать.",
+        "description": "Passkeys settings warning text. \"Permissions Policy object API\" probably better not to translate (for unambiguous identification)"
+    },
+    "optionsPermissionsPolicyObjectWarningLink": {
+        "message": "Как изменить параметры браузера.",
+        "description": "\"Settings change information\" link to website"
+    },
     "optionsPasskeysEnableFallback": {
         "message": "Включить резервный вариант ключей доступа",
         "description": "Enabled passkeys fallback option text."
     },
     "optionsPasskeysEnableFallbackHelpText": {
-        "message": "Если эта опция включена, то при неудачном или отменённом запросе к KeePassXC будет срабатывать собственный внутренний запрос ключей доступа. Если этот параметр отключён, то будет требоваться подключение к KeePassXC, и отменённый запрос не будет выполнен. По умолчанию: включено.",
+        "message": "Если включено, при неудачном или отменённом запросе к KeePassXC будет выполняться собственный запрос ключей доступа браузера. Если отключено, требуется подключение к KeePassXC, а отменённый запрос завершится ошибкой. По умолчанию: включено.",
         "description": "Passkeys fallback option help text."
     },
     "openNewTab": {
-        "message": "Открывает новую закладку",
+        "message": "Открывает новую вкладку",
         "description": "Title attribute text."
     },
     "httpAuthDialog": {
@@ -1487,7 +1523,7 @@
         "description": "Welcome to KeePassXC-Browser, the official browser extension for KeePassXC."
     },
     "gettingStartedSecondWelcomeText": {
-        "message": "Проверьте настройки по умолчанию и выберите все предпочтительные параметры.",
+        "message": "Проверьте параметры по умолчанию и выберите предпочтительные.",
         "description": "Please go through the default settings and check all your preferred options."
     },
     "gettingStartedNewUser": {

@@ -252,8 +252,8 @@
         "description": "Context is not secure."
     },
     "errorMessageCannotUseReferences": {
-        "message": "Username or password cannot contain references.",
-        "description": "Username or password cannot contain references."
+        "message": "Username, password or URL cannot contain references.",
+        "description": "Username, password or URL cannot contain references."
     },
     "errorNotConnected": {
         "message": "Ikke koblet til KeePassXC.",
@@ -726,6 +726,18 @@
         "message": "Lagre",
         "description": "Save button text."
     },
+    "optionsButtonReconnect": {
+        "message": "Reconnect",
+        "description": "Reconnect button text."
+    },
+    "optionsWebSocketError": {
+        "message": "Cannot connect to WebSocket port.",
+        "description": "Cannot connect to WebSocket port text."
+    },
+    "optionsNativeMessagingError": {
+        "message": "Cannot connect to keepassxc-proxy using native messaging.",
+        "description": "Cannot connect to keepassxc-proxy using native messaging text."
+    },
     "optionsButtonConnect": {
         "message": "Koble til",
         "description": "Connect button text."
@@ -990,6 +1002,14 @@
         "message": "Legger til et ikon i innputtfelt som er gjenkjent som OTP/2FA.",
         "description": "OTP field icon option help text."
     },
+    "optionsCheckboxHideTOTPIconsWithoutCredentials": {
+        "message": "Hide TOTP icons without credentials",
+        "description": "Hide TOTP icons without credentials checkbox text."
+    },
+    "optionsHideTOTPIconsWithoutCredentialsHelpText": {
+        "message": "If no credentials with TOTP are found, the icon is hidden. Disabling the option will always show the icon.",
+        "description": "Hide TOTP icons without credentials help text."
+    },
     "optionsHideIconsAlertText": {
         "message": "You can also hide icons manually when needed with shift+click.",
         "description": "Hide icons alert text text."
@@ -1069,6 +1089,14 @@
     "optionsClearCredentialsTimeoutHelpText": {
         "message": "Identifikasjon fjernes fra bakgrunnsfaner etter tidsavbruddet, og tillatelser for disse sidene blir bedt om på nytt.",
         "description": "Clear credentials timeout help text."
+    },
+    "optionsWebSocketPort": {
+        "message": "WebSocket port (default: 7580)",
+        "description": "WebSocket port"
+    },
+    "optionsIncorrectWebSocketPort": {
+        "message": "Incorrect WebSocket port.",
+        "description": "Incorrect WebSocket port text."
     },
     "optionsVersionInfoText": {
         "message": "KeePassXC–Browser trenger KeePassXC for å hente identifikasjon.",
@@ -1441,6 +1469,14 @@
     "optionsPasskeysEnableHelpText": {
         "message": "Aktiver støtte for web-autentisering.",
         "description": "Passkeys option help text."
+    },
+    "optionsPermissionsPolicyObjectWarning": {
+        "message": "Permissions Policy object API is disabled in your browser. Passkeys will not work on some websites.",
+        "description": "Passkeys settings warning text. \"Permissions Policy object API\" probably better not to translate (for unambiguous identification)"
+    },
+    "optionsPermissionsPolicyObjectWarningLink": {
+        "message": "Settings change information.",
+        "description": "\"Settings change information\" link to website"
     },
     "optionsPasskeysEnableFallback": {
         "message": "Enable passkeys fallback",

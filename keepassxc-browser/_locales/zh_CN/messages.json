@@ -252,8 +252,8 @@
         "description": "Context is not secure."
     },
     "errorMessageCannotUseReferences": {
-        "message": "用户名或密码不能包含引用。",
-        "description": "Username or password cannot contain references."
+        "message": "用户名、密码或 URL 不能包含引用。",
+        "description": "Username, password or URL cannot contain references."
     },
     "errorNotConnected": {
         "message": "未连接到 KeePassXC。",
@@ -726,6 +726,18 @@
         "message": "保存",
         "description": "Save button text."
     },
+    "optionsButtonReconnect": {
+        "message": "重新连接",
+        "description": "Reconnect button text."
+    },
+    "optionsWebSocketError": {
+        "message": "无法连接到 WebSocket 端口。",
+        "description": "Cannot connect to WebSocket port text."
+    },
+    "optionsNativeMessagingError": {
+        "message": "无法使用原生消息传递连接到 keepassxc-proxy。",
+        "description": "Cannot connect to keepassxc-proxy using native messaging text."
+    },
     "optionsButtonConnect": {
         "message": "连接",
         "description": "Connect button text."
@@ -990,6 +1002,14 @@
         "message": "当识别到 OTP/2FA 字段时添加输入图标。",
         "description": "OTP field icon option help text."
     },
+    "optionsCheckboxHideTOTPIconsWithoutCredentials": {
+        "message": "隐藏没有凭据的 TOTP 图标",
+        "description": "Hide TOTP icons without credentials checkbox text."
+    },
+    "optionsHideTOTPIconsWithoutCredentialsHelpText": {
+        "message": "如果未找到带有 TOTP 的凭据，则隐藏该图标。禁用该选项将始终显示该图标。",
+        "description": "Hide TOTP icons without credentials help text."
+    },
     "optionsHideIconsAlertText": {
         "message": "如果需要，您也可以通过 Shift+单击 手动隐藏图标。",
         "description": "Hide icons alert text text."
@@ -1069,6 +1089,14 @@
     "optionsClearCredentialsTimeoutHelpText": {
         "message": "超时后，凭据将从后台选项卡中清除，并且将再次询问这些页面的权限。",
         "description": "Clear credentials timeout help text."
+    },
+    "optionsWebSocketPort": {
+        "message": "WebSocket 端口（默认值：7580）",
+        "description": "WebSocket port"
+    },
+    "optionsIncorrectWebSocketPort": {
+        "message": "WebSocket 端口不正确。",
+        "description": "Incorrect WebSocket port text."
     },
     "optionsVersionInfoText": {
         "message": "KeePassXC-Browser 需要 KeePassXC 来检索凭据。",
@@ -1441,6 +1469,14 @@
     "optionsPasskeysEnableHelpText": {
         "message": "启用对 Web 身份认证的支持。",
         "description": "Passkeys option help text."
+    },
+    "optionsPermissionsPolicyObjectWarning": {
+        "message": "您的浏览器中已禁用权限策略对象 API。在某些网站上，通行密钥将无法使用。",
+        "description": "Passkeys settings warning text. \"Permissions Policy object API\" probably better not to translate (for unambiguous identification)"
+    },
+    "optionsPermissionsPolicyObjectWarningLink": {
+        "message": "设置更改信息。",
+        "description": "\"Settings change information\" link to website"
     },
     "optionsPasskeysEnableFallback": {
         "message": "启用通行密钥备用方案",

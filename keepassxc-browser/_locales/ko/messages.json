@@ -252,8 +252,8 @@
         "description": "Context is not secure."
     },
     "errorMessageCannotUseReferences": {
-        "message": "사용자 이름 또는 비밀번호에는 참조를 포함할 수 없습니다.",
-        "description": "Username or password cannot contain references."
+        "message": "사용자 이름, 비밀번호 또는 URL에 참조가 포함될 수 없습니다.",
+        "description": "Username, password or URL cannot contain references."
     },
     "errorNotConnected": {
         "message": "KeePassXC에 연결되지 않았습니다.",
@@ -726,6 +726,18 @@
         "message": "저장",
         "description": "Save button text."
     },
+    "optionsButtonReconnect": {
+        "message": "다시 연결",
+        "description": "Reconnect button text."
+    },
+    "optionsWebSocketError": {
+        "message": "WebSocket 포트에 연결할 수 없습니다.",
+        "description": "Cannot connect to WebSocket port text."
+    },
+    "optionsNativeMessagingError": {
+        "message": "네이티브 메시징을 사용하여 keepassxc-proxy에 연결할 수 없습니다.",
+        "description": "Cannot connect to keepassxc-proxy using native messaging text."
+    },
     "optionsButtonConnect": {
         "message": "연결",
         "description": "Connect button text."
@@ -990,6 +1002,14 @@
         "message": "OTP/2FA 필드로 감지된 입력 필드에 아이콘을 추가합니다.",
         "description": "OTP field icon option help text."
     },
+    "optionsCheckboxHideTOTPIconsWithoutCredentials": {
+        "message": "자격 증명 없이 TOTP 아이콘 숨기기",
+        "description": "Hide TOTP icons without credentials checkbox text."
+    },
+    "optionsHideTOTPIconsWithoutCredentialsHelpText": {
+        "message": "TOTP 자격 증명이 없으면 아이콘이 숨겨집니다. 이 옵션을 비활성화하면 항상 아이콘이 표시됩니다.",
+        "description": "Hide TOTP icons without credentials help text."
+    },
     "optionsHideIconsAlertText": {
         "message": "필요할 때는 shift+click으로 아이콘을 수동으로 숨길 수도 있습니다.",
         "description": "Hide icons alert text text."
@@ -1069,6 +1089,14 @@
     "optionsClearCredentialsTimeoutHelpText": {
         "message": "제한 시간이 초과한 후 배경 탭의 자격 증명을 삭제하고 해당 페이지의 권한을 다시 물어 봅니다.",
         "description": "Clear credentials timeout help text."
+    },
+    "optionsWebSocketPort": {
+        "message": "WebSocket 포트 (기본값: 7580)",
+        "description": "WebSocket port"
+    },
+    "optionsIncorrectWebSocketPort": {
+        "message": "잘못된 WebSocket 포트입니다.",
+        "description": "Incorrect WebSocket port text."
     },
     "optionsVersionInfoText": {
         "message": "KeePassXC-브라우저에서 자격 증명을 가져오려면 KeePassXC가 필요합니다.",
@@ -1441,6 +1469,14 @@
     "optionsPasskeysEnableHelpText": {
         "message": "Web Authentication 지원을 활성화합니다.",
         "description": "Passkeys option help text."
+    },
+    "optionsPermissionsPolicyObjectWarning": {
+        "message": "권한 정책 객체 API가 브라우저에서 비활성화되어 있습니다. 일부 웹사이트에서는 패스키가 작동하지 않습니다.",
+        "description": "Passkeys settings warning text. \"Permissions Policy object API\" probably better not to translate (for unambiguous identification)"
+    },
+    "optionsPermissionsPolicyObjectWarningLink": {
+        "message": "설정이 정보를 변경합니다.",
+        "description": "\"Settings change information\" link to website"
     },
     "optionsPasskeysEnableFallback": {
         "message": "Enable passkeys fallback",

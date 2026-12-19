@@ -4,15 +4,15 @@
         "description": "Name of the extension."
     },
     "addSitePreferenceButtonTitle": {
-        "message": "Lägg till webbplatsinställningar för den här URL:en.",
+        "message": "Lägg till webbplatsinställningar för den här webbadressen.",
         "description": "Add button title text on Site Preferences tab."
     },
     "editSitePreferenceButtonTitle": {
-        "message": "Redigera URL:en för den här webbplatsinställningen.",
+        "message": "Ändra webbadressen i de här webbplatsinställningarna.",
         "description": "Edit button title text on Site Preferences tab."
     },
     "allowIframeButtonTitle": {
-        "message": "Tillåt iframes från andra ursprung på den här sidan.",
+        "message": "Tillåt iframe-element från andra ursprung på den här sidan.",
         "description": "Allow Cross-Origin iframes button title text."
     },
     "connectButtonTitle": {
@@ -24,7 +24,7 @@
         "description": "Copy debug info button title text on About tab."
     },
     "dismissHttpAuthButtonTitle": {
-        "message": "Avfärda grundläggande HTTP-autentisering.",
+        "message": "Stäng dialogrutan för grundläggande HTTP-autentisering.",
         "description": "Dismiss HTTP Auth button title text."
     },
     "reconnectButtonTitle": {
@@ -44,11 +44,11 @@
         "description": "Remove button title on Connected Databases tab."
     },
     "removeCustomLoginFieldsButtonTitle": {
-        "message": "Ta bort anpassade inloggningsfält för den här URL:en.",
+        "message": "Ta bort anpassade inloggningsfält för den här webbadressen.",
         "description": "Remove button title on Custom Login Fields tab."
     },
     "removeSitePreferencesButtonTitle": {
-        "message": "Ta bort webbplatsinställningar för den här URL:en.",
+        "message": "Ta bort webbplatsinställningarna för den här webbadressen.",
         "description": "Remove button title on Site Preferences tab."
     },
     "reopenDatabaseButtonTitle": {
@@ -56,7 +56,7 @@
         "description": "Reopen database button title text."
     },
     "usernameButtonTitle": {
-        "message": "Lägg till identifiering av ”Endast användarnamn” på den här sidan.",
+        "message": "Aktivera ”Endast användarnamn” på den här sidan.",
         "description": "Add Username-only detection button title text."
     },
     "contextMenuFillUsernameAndPassword": {
@@ -68,11 +68,11 @@
         "description": "Context menu item for filling password."
     },
     "contextMenuFillTOTP": {
-        "message": "Fyll i TOTP",
+        "message": "Fyll i TOTP-koden",
         "description": "Context menu item for filling Time-based One Time Password."
     },
     "contextMenuShowPasswordGeneratorIcons": {
-        "message": "Visa ikoner för lösenordsgeneratorn",
+        "message": "Visa lösenordsgeneratorns ikoner",
         "description": "Show password generator icon on every password input field."
     },
     "contextMenuSaveCredentials": {
@@ -88,11 +88,11 @@
         "description": "Context menu parent item for filling a custom attribute."
     },
     "contextMenuRequestGlobalAutoType": {
-        "message": "Begär global autoskriv",
+        "message": "Begär globalt autoskriv",
         "description": "Global Auto-Type shortcut text."
     },
     "multipleCredentialsDetected": {
-        "message": "Flera inloggningsuppgifter för HTTP-autentisering hittades. Klicka på tilläggsikonen och välj rätt inloggningsuppgift.",
+        "message": "Flera inloggningar hittades för HTTP-autentisering. Klicka på tilläggets ikon och välj den du vill använda.",
         "description": "Notification when HTTP Authentication has multiple credentials detected."
     },
     "errorMessageUnknown": {
@@ -152,7 +152,7 @@
         "description": "Empty message received."
     },
     "errorMessageNoURL": {
-        "message": "Ingen URL angavs.",
+        "message": "Ingen webbadress angavs.",
         "description": "No URL provided."
     },
     "errorMessageNoLogins": {
@@ -160,7 +160,7 @@
         "description": "No logins found."
     },
     "errorMessagePaswordLengthExceeded": {
-        "message": "Det angivna lösenordet är längre än fältets maximala längd.",
+        "message": "Lösenordet är längre än vad som tillåts i fältet.",
         "description": "Error notification text shown when filled password is longer than defined maxLength of the input field."
     },
     "errorMessageNoGroupsFound": {
@@ -176,7 +176,7 @@
         "description": "No valid UUID provided."
     },
     "errorMessageAccessToAllEntriesDenied": {
-        "message": "Åtkomst till alla poster nekades.",
+        "message": "Åtkomst nekades till samtliga poster.",
         "description": "Access to all entries denied."
     },
     "errorMessagePasskeysAttestationNotSupported": {
@@ -200,7 +200,7 @@
         "description": "Empty public key."
     },
     "errorMessagePasskeysInvalidUrlProvided": {
-        "message": "En ogiltig URL angavs.",
+        "message": "En ogiltig webbadress angavs.",
         "description": "Invalid URL provided."
     },
     "errorMessagePasskeysOriginNotAllowed": {
@@ -208,7 +208,7 @@
         "description": "Origin is empty or not allowed."
     },
     "errorMessagePasskeysDomainNotValid": {
-        "message": "Den effektiva domänen är inte giltig.",
+        "message": "Den effektiva domänen är ogiltig.",
         "description": "Effective domain is not a valid domain."
     },
     "errorMessagePasskeysDomainRpIdMismatch": {
@@ -216,7 +216,7 @@
         "description": "Origin and RP ID do not match."
     },
     "errorMessagePasskeysNoSupportedAlgorithms": {
-        "message": "Inga stödda algoritmer angavs.",
+        "message": "Inga algoritmer som stöds angavs.",
         "description": "No supported algorithms were provided."
     },
     "errorMessagePasskeysWaitforLifeTimer": {
@@ -244,7 +244,7 @@
         "description": "evalByCredential is not empty, but allowedCredentials is."
     },
     "errorMessagePasskeysEvalByCredentialNotFound": {
-        "message": "ID:t för autentiseringsuppgiften som angavs i evalByCredential hittades inte.",
+        "message": "Det gick inte att hitta det ID som angavs för autentiseringsuppgiften i evalByCredential.",
         "description": "Credential ID provided in evalByCredential not found."
     },
     "errorMessagePasskeysContextIsNotSecure": {
@@ -252,8 +252,8 @@
         "description": "Context is not secure."
     },
     "errorMessageCannotUseReferences": {
-        "message": "Användarnamn eller lösenord kan inte innehålla referenser.",
-        "description": "Username or password cannot contain references."
+        "message": "Varken användarnamnet, lösenordet eller webbadressen får innehålla referenser.",
+        "description": "Username, password or URL cannot contain references."
     },
     "errorNotConnected": {
         "message": "Inte ansluten till KeePassXC.",
@@ -264,11 +264,11 @@
         "description": "Error notification shown when current database is not connected during action."
     },
     "passwordGeneratorErrorTooLong": {
-        "message": "Fel: Det genererade lösenordet är längre än den tillåtna längden!",
+        "message": "Fel: Det genererade lösenordet är för långt!",
         "description": "A warning text shown in the password generator."
     },
     "passwordGeneratorErrorTooLongCut": {
-        "message": "Lösenordet har kortats ned för att passa den tillåtna längden.",
+        "message": "Lösenordet har kortats av för att få plats i fältet.",
         "description": "A warning text shown in the password generator."
     },
     "passwordGeneratorErrorTooLongRemember": {
@@ -303,7 +303,7 @@
         "description": "TOTP text."
     },
     "totpFieldText": {
-        "message": "Fyll i TOTP från KeePassXC",
+        "message": "Fyll i TOTP-koden från KeePassXC",
         "description": "OTP field icon hover text."
     },
     "defineClose": {
@@ -327,7 +327,7 @@
         "description": "Confirm button text when choosing Custom Login Fields."
     },
     "defineAlreadySelected": {
-        "message": "Inloggningsfälten för den här sidan är redan valda och kommer att skrivas över.",
+        "message": "Du har redan valt inloggningsfält för den här sidan. De nya valen ersätter de tidigare.",
         "description": "A text shown when custom credentials fields are already set for the page."
     },
     "defineClearData": {
@@ -359,7 +359,7 @@
         "description": "Choose String Fields a selection text when choosing Custom Login Fields."
     },
     "defineChooseSubmitButton": {
-        "message": "Välj en skicka-knapp",
+        "message": "Välj den knapp som skickar formuläret",
         "description": "Choose submit button selection text when choosing Custom Login Fields."
     },
     "defineHelpText": {
@@ -399,15 +399,15 @@
         "description": "Shown when no credentials are found for the current page."
     },
     "credentialsBlockedInIframe": {
-        "message": "Ifyllning av inloggningsuppgifter har blockerats i en otillförlitlig iframe.",
+        "message": "Ifyllningen av inloggningsuppgifter blockerades i ett iframe-element som inte är betrott.",
         "description": "Alert message when filling credentials is blocked due to iframe restrictions."
     },
     "credentialsMultipleFound": {
-        "message": "Flera inloggningsuppgifter hittades i KeePassXC!",
+        "message": "Flera inloggningar hittades i KeePassXC!",
         "description": "Alert message when trying to fill username and/or password when multiple credentials are found."
     },
     "credentialsMultipleFoundSecondLine": {
-        "message": "Klicka på KeePassXC-Browser-ikonen för fler alternativ.",
+        "message": "Klicka på ikonen för KeePassXC-Browser för fler alternativ.",
         "description": "Alert message when trying to fill username and/or password when multiple credentials are found."
     },
     "credentialsNoUsernameFound": {
@@ -415,7 +415,7 @@
         "description": "Alert message when no credentials are found for the given username."
     },
     "credentialsNoTOTPFound": {
-        "message": "Ingen TOTP hittades.",
+        "message": "Ingen TOTP-kod hittades.",
         "description": "Alert message when no TOTP is found."
     },
     "credentialExpired": {
@@ -435,7 +435,7 @@
         "description": "Message shown when no password fields are found."
     },
     "fieldsPasswordFillNotAccepted": {
-        "message": "Det går inte att fylla i lösenord i ett vanligt textfält.",
+        "message": "Lösenordet fylldes inte i eftersom det skulle visas i klartext.",
         "description": "Message shown when password fill to a plain text field is prevented."
     },
     "rememberNothingChanged": {
@@ -475,11 +475,11 @@
         "description": "Popup reopen database button text."
     },
     "popupUsernameButton": {
-        "message": "Lägg till alternativet ”Endast användarnamn” för den här webbplatsen",
+        "message": "Aktivera ”Endast användarnamn” för den här webbplatsen",
         "description": "Button text for adding Username-only option."
     },
     "popupAllowIframeButton": {
-        "message": "Tillåt iframes från andra ursprung på den här webbplatsen",
+        "message": "Tillåt iframe-element från andra ursprung på den här webbplatsen",
         "description": "Button text for allowing Cross-Origin iframes option."
     },
     "popupErrorEncountered": {
@@ -495,11 +495,11 @@
         "description": "Popup warning message link when KeePassXC version is not up-to-date."
     },
     "popupGettingStartedText": {
-        "message": "Är du ny användare? Läs vår guide för att komma igång.",
+        "message": "Är du ny användare? Läs vår introduktionsguide.",
         "description": "Popup information message about Getting Started Guide."
     },
     "popupGettingStartedLinkText": {
-        "message": "Guide för att komma igång – konfigurera webbläsarintegrationen",
+        "message": "Introduktionsguide – konfigurera webbläsarintegrationen",
         "description": "Popup Getting Started Guide link text."
     },
     "popupAlertHide": {
@@ -507,7 +507,7 @@
         "description": "Hide alert close button title."
     },
     "popupTroubleshootingText": {
-        "message": "Kan du inte ansluta till KeePassXC? Kanske kan vår wikisida hjälpa dig.",
+        "message": "Går det inte att ansluta till KeePassXC? På vår wiki finns tips om felsökning.",
         "description": "Popup information message about Troubleshooting Guide."
     },
     "popupTroubleshootingLinkText": {
@@ -539,11 +539,11 @@
         "description": "A popup message when a connection to KeePassXC is successful."
     },
     "popupUsernameFieldDetected": {
-        "message": "Endast ett användarnamnsfält identifierades. Vill du lägga till URL:en i webbplatsinställningarna med alternativet ”Endast användarnamn” aktiverat?",
+        "message": "Bara ett användarnamnsfält hittades. Vill du lägga till webbadressen i webbplatsinställningarna och aktivera ”Endast användarnamn”?",
         "description": "Text shown when page can be added to Site Preferences with Username-only option enabled."
     },
     "popupIframeDetected": {
-        "message": "En iframe från ett annat ursprung identifierades. Vill du lägga till URL:en i webbplatsinställningarna med alternativet ”Tillåt iframes från andra ursprung” aktiverat?",
+        "message": "Ett iframe-element från ett annat ursprung hittades. Vill du lägga till webbadressen i webbplatsinställningarna och aktivera ”Tillåt iframe-element från andra ursprung”?",
         "description": "Text shown when page can be added to Site Preferences with Allow Cross-Origin iframes option enabled."
     },
     "rememberInfoText": {
@@ -551,7 +551,7 @@
         "description": "Message when username or password has changed."
     },
     "rememberSaving": {
-        "message": "Inloggningsuppgifterna sparas i den anslutna databasen med identifieraren $1",
+        "message": "Inloggningsuppgifterna sparas i den anslutna databasen med identifieraren $1.",
         "description": "A message when saving or updating credentials."
     },
     "rememberNewUsername": {
@@ -623,11 +623,11 @@
         "description": "Text for login credentials quick filter."
     },
     "popupAuthText": {
-        "message": "Välj de inloggningsuppgifter som du vill logga in med.",
+        "message": "Välj de inloggningsuppgifter som du vill använda för att logga in.",
         "description": "A popup message shown when doing HTTP Authentication with multiple credentials present."
     },
     "popupMultiplePasswordFields": {
-        "message": "Fler än ett lösenordsfält hittades på den här sidan. Högerklicka på ett av lösenordsfälten och välj något av följande:",
+        "message": "Flera lösenordsfält hittades på sidan. Högerklicka på ett av dem och välj något av följande:",
         "description": "A popup message shown when web page has multiple password fields."
     },
     "popupUsername": {
@@ -651,7 +651,7 @@
         "description": "Back button text in popup when updating credentials."
     },
     "popupButtonIgnore": {
-        "message": "Fråga inte igen om den här webbplatsen",
+        "message": "Fråga inte igen för den här webbplatsen",
         "description": "Ignore button text in popup or in notification when updating credentials."
     },
     "popupButtonClose": {
@@ -707,7 +707,7 @@
         "description": "Custom Login Fields page header."
     },
     "optionsMenuSitePreferences": {
-        "message": "Webbplatsinställningar",
+        "message": "Webbplatser",
         "description": "Site Preferences page header."
     },
     "optionsSitePreferencesSettings": {
@@ -719,12 +719,24 @@
         "description": "About page header."
     },
     "optionsConfigureShortcuts": {
-        "message": "Konfigurera tangentbordsgenvägar",
+        "message": " Konfigurera tangentbordsgenvägar",
         "description": "Keyboard shortcut button and title text."
     },
     "optionsButtonSave": {
         "message": "Spara",
         "description": "Save button text."
+    },
+    "optionsButtonReconnect": {
+        "message": "Återanslut",
+        "description": "Reconnect button text."
+    },
+    "optionsWebSocketError": {
+        "message": "Det går inte att ansluta till WebSocket-porten.",
+        "description": "Cannot connect to WebSocket port text."
+    },
+    "optionsNativeMessagingError": {
+        "message": "Det går inte att ansluta till keepassxc-proxy via den inbyggda meddelandefunktionen.",
+        "description": "Cannot connect to keepassxc-proxy using native messaging text."
     },
     "optionsButtonConnect": {
         "message": "Anslut",
@@ -771,7 +783,7 @@
         "description": "Reset all settings button text."
     },
     "optionsLabelDefaultGroup": {
-        "message": "Standardgrupp för att spara nya lösenord:",
+        "message": "Standardgrupp för nya lösenord:",
         "description": "Default group options text."
     },
     "optionsDefaultGroupHelpText": {
@@ -779,7 +791,7 @@
         "description": "Default group help text."
     },
     "optionsLabelDefaultPasskeyGroup": {
-        "message": "Standardgrupp för att spara nya passnycklar:",
+        "message": "Standardgrupp för nya passnycklar:",
         "description": "Default passkey group options text."
     },
     "optionsLabelDefaultGroupCheckboxText": {
@@ -799,7 +811,7 @@
         "description": "Activate username field icons textbox text."
     },
     "optionsUseObserver": {
-        "message": "Använd dynamisk identifiering av inmatningsfält",
+        "message": "Identifiera inmatningsfält dynamiskt",
         "description": "Use dynamic input field detection checkbox text."
     },
     "optionsUseObserverHelpText": {
@@ -823,7 +835,7 @@
         "description": "Auto-reconnect warning message."
     },
     "optionsCheckboxAutoFillSingleEntry": {
-        "message": "Fyll automatiskt i när endast en inloggningsuppgift matchar",
+        "message": "Fyll i inloggningsuppgifter automatiskt när bara en post matchar",
         "description": "Automatically fill-in single credential entry checkbox text."
     },
     "optionsCheckboxAutoFillRelevantCredential": {
@@ -831,7 +843,7 @@
         "description": "Automatically fill-in relevant credential entry checkbox text."
     },
     "optionsCheckboxAutoFillSingleTotp": {
-        "message": "Fyll automatiskt i TOTP när endast en post matchar",
+        "message": "Fyll i TOTP-koden automatiskt när bara en post matchar",
         "description": "Automatically fill-in single TOTP entries checkbox text."
     },
     "optionsCheckboxAutoCompleteUsernames": {
@@ -847,7 +859,7 @@
         "description": "Auto-submit checkbox text."
     },
     "optionsAutoSubmitHelpText": {
-        "message": "Skickar automatiskt in formuläret med de valda inloggningsuppgifterna. Funktionen är inaktiverad vid automatisk ifyllning av en enstaka post.",
+        "message": "Skickar automatiskt formuläret med de valda inloggningsuppgifterna. Detta gäller inte när en enda matchande post fylls i automatiskt.",
         "description": "Auto-submit help text."
     },
     "optionsCheckboxShowNotifications": {
@@ -895,11 +907,11 @@
         "description": "Connection method selection text."
     },
     "optionsConnectionMethodHelpText": {
-        "message": "Om inbyggd meddelandehantering blockeras i webbläsaren kan du byta till en direkt WebSocket-anslutning. Funktionen måste aktiveras i KeePassXC för att fungera. Webbläsaren måste startas om.",
+        "message": "Om webbläsaren blockerar den inbyggda meddelandekanalen kan du byta till en direkt WebSocket-anslutning. Aktivera även funktionen i KeePassXC och starta om webbläsaren.",
         "description": "Connection method help text."
     },
     "optionsConnectionMethodNativeMessaging": {
-        "message": "Inbyggd meddelandehantering",
+        "message": "Inbyggd kanal",
         "description": "Native messaging option for Connection method."
     },
     "optionsConnectionMethodWebSocket": {
@@ -947,7 +959,7 @@
         "description": "Theme selection title text."
     },
     "optionsThemeSystem": {
-        "message": "System",
+        "message": "Auto",
         "description": "System theme text."
     },
     "optionsThemeDark": {
@@ -979,7 +991,7 @@
         "description": "Use predefined sites checkbox text."
     },
     "optionsUsePredefinedSitesHelpText": {
-        "message": "Lägger till vanliga webbplatser med inloggningsformulär som endast innehåller ett användarnamnsfält i webbplatsinställningarna.",
+        "message": "Lägger till vanliga webbplatser i webbplatsinställningarna om inloggningsformuläret bara har ett fält för användarnamn.",
         "description": "Use predefined sites option help text."
     },
     "optionsShowLoginFormIconHelpText": {
@@ -990,8 +1002,16 @@
         "message": "Lägger till en ikon i inmatningsfält som identifieras som fält för engångslösenord eller tvåfaktorsautentisering.",
         "description": "OTP field icon option help text."
     },
+    "optionsCheckboxHideTOTPIconsWithoutCredentials": {
+        "message": "Dölj TOTP-ikoner när det saknas matchande inloggningsuppgifter",
+        "description": "Hide TOTP icons without credentials checkbox text."
+    },
+    "optionsHideTOTPIconsWithoutCredentialsHelpText": {
+        "message": "Ikonen döljs om inga inloggningsuppgifter med TOTP hittas. Om du inaktiverar alternativet visas ikonen alltid.",
+        "description": "Hide TOTP icons without credentials help text."
+    },
     "optionsHideIconsAlertText": {
-        "message": "Du kan också dölja ikoner manuellt vid behov med Skift+klick.",
+        "message": "Du kan också dölja ikoner manuellt genom att hålla ned Skift och klicka på dem.",
         "description": "Hide icons alert text text."
     },
     "optionsAutoRetrieveCredentialsHelpText": {
@@ -1007,7 +1027,7 @@
         "description": "Auto-Fill Single Entry option help text."
     },
     "optionsAutoFillRelevantCredentialHelpText": {
-        "message": "Fyll automatiskt i relevanta inloggningsuppgifter om en andra ifyllning behövs.",
+        "message": "Fyll automatiskt i rätt inloggningsuppgifter om de behöver fyllas i en gång till.",
         "description": "Auto-Fill Relevant Credential option help text."
     },
     "optionsAutoFillSingleEntryWarning": {
@@ -1031,7 +1051,7 @@
         "description": "Show notifications option help text."
     },
     "optionsUseMonochromeToolbarIconHelpText": {
-        "message": "Använd en monokrom ikon med färgade markeringar i verktygsfältet som anpassar sig till webbläsarens ljusa eller mörka tema.",
+        "message": "Använd en enfärgad ikon med färgade markeringar i verktygsfältet. Ikonen anpassas till webbläsarens ljusa eller mörka tema.",
         "description": "Use monochrome toolbar icon option help text."
     },
     "optionsUseCompactModeHelpText": {
@@ -1039,23 +1059,23 @@
         "description": "Use compact (legacy) mode help text."
     },
     "optionsSaveDomainOnlyHelpText": {
-        "message": "Spara endast domänen i stället för hela URL:en när nya inloggningsuppgifter sparas.",
+        "message": "Spara endast domänen i stället för hela webbadressen när nya inloggningsuppgifter sparas.",
         "description": "Save domain only option help text."
     },
     "optionsSaveDomainOnlyCustomLoginHelpText": {
-        "message": "Spara endast domänen i stället för hela URL:en när nya anpassade inloggningsfält sparas.",
+        "message": "Spara endast domänen i stället för hela webbadressen när nya anpassade inloggningsfält sparas.",
         "description": "Save domain only option help text."
     },
     "optionsDownloadFaviconAfterSave": {
-        "message": "Hämta favikon efter att uppgifterna har sparats",
+        "message": "Hämta favikon när uppgifterna har sparats",
         "description": "Download favicon after save checkbox label text."
     },
     "optionsDownloadFaviconAfterSaveHelpText": {
-        "message": "En favikon hämtas automatiskt för den nya inloggningsuppgiften.",
+        "message": "En favikon hämtas automatiskt för den nya posten.",
         "description": "Download favicon after save help text."
     },
     "optionsAutoFillAndSendHelpText": {
-        "message": "Om inloggningsuppgifter hittas för en sida och inloggningen använder grundläggande HTTP-autentisering försöker KeePassXC-Browser logga in automatiskt med den första uppsättningen inloggningsuppgifter. Om flera uppsättningar finns kan du välja rätt inloggningsuppgifter i tilläggets popupfönster. Även när funktionen är aktiverad kan du ange inloggningsuppgifter för grundläggande HTTP-autentisering manuellt.",
+        "message": "Vid grundläggande HTTP-autentisering försöker KeePassXC-Browser logga in automatiskt med den första matchande posten. Om flera poster matchar kan du välja rätt inloggningsuppgifter i tilläggets popupfönster. Du kan fortfarande ange uppgifterna manuellt när funktionen är aktiverad.",
         "description": "Auto-Fill And Send option help text."
     },
     "optionsAutoFillAndSendHelpTextSecond": {
@@ -1063,12 +1083,20 @@
         "description": "HTTP Basic Auth image help text."
     },
     "optionsClearCredentialsTimeout": {
-        "message": "Rensa inloggningsuppgifter från inaktiva flikar efter följande antal sekunder (0–3 600):",
+        "message": "Tid innan inloggningsuppgifter rensas från inaktiva flikar (0–3600 sekunder).",
         "description": "Clear credentials label text."
     },
     "optionsClearCredentialsTimeoutHelpText": {
-        "message": "När tidsgränsen löper ut tas inloggningsuppgifterna bort från bakgrundsflikar, och åtkomst till sidorna begärs på nytt.",
+        "message": "När tiden har gått ut rensas inloggningsuppgifterna från bakgrundsflikarna. Du får då godkänna åtkomst till sidorna på nytt.",
         "description": "Clear credentials timeout help text."
+    },
+    "optionsWebSocketPort": {
+        "message": "WebSocket-port (standard: 7580)",
+        "description": "WebSocket port"
+    },
+    "optionsIncorrectWebSocketPort": {
+        "message": "Ogiltig WebSocket-port.",
+        "description": "Incorrect WebSocket port text."
     },
     "optionsVersionInfoText": {
         "message": "KeePassXC-Browser behöver KeePassXC för att hämta inloggningsuppgifter.",
@@ -1079,7 +1107,7 @@
         "description": "Settings page download link."
     },
     "optionsVersionRunning": {
-        "message": "Du använder KeePassXC-version $1",
+        "message": "Du använder KeePassXC version $1",
         "description": "Settings page info text of user's KeePassXC version."
     },
     "optionsLatestVersion": {
@@ -1091,7 +1119,7 @@
         "description": "KeePassXC version requirement text."
     },
     "optionsMinimumKeePassXCVersionRequired": {
-        "message": "Tillägget kräver KeePassXC-version $1. Tidigare versioner kan orsaka oönskat beteende.",
+        "message": "Tillägget kräver KeePassXC version $1. Äldre versioner kan ge oväntade resultat.",
         "description": "KeePassXC minimum version requirement text."
     },
     "optionsDefault": {
@@ -1131,7 +1159,7 @@
         "description": "Import settings confirmation dialog help text."
     },
     "optionsResetSettingsDialogText": {
-        "message": "Alla inställningar återställs till standardvärdena. Vill du fortsätta?",
+        "message": "Alla inställningar återställs till standardvärdena. Är du säker?",
         "description": "Reset all settings dialog text."
     },
     "optionsConnectedDatabasesText": {
@@ -1147,7 +1175,7 @@
         "description": "Confirmation text when removing database from the list."
     },
     "optionsDatabasesRemoveIdentifierConfirmFirst": {
-        "message": "Vill du verkligen ta bort identifieraren $1 från listan över databaser?",
+        "message": "Vill du verkligen ta bort följande identifierare från databaslistan: $1?",
         "description": "Confirmation text when removing database from the list."
     },
     "optionsDatabasesRemoveIdentifierConfirmSecond": {
@@ -1175,7 +1203,7 @@
         "description": "Database list column title."
     },
     "optionsColumnPageURL": {
-        "message": "Sidans URL",
+        "message": "Sidans webbadress",
         "description": "Site Preferences list column title."
     },
     "optionsColumnFeatures": {
@@ -1183,7 +1211,7 @@
         "description": "Site Preferences list column title."
     },
     "optionsColumnUsernameOnly": {
-        "message": "Identifiering med enbart användarnamn",
+        "message": "Endast användarnamn",
         "description": "Site Preferences list column title."
     },
     "optionsColumnImprovedInputFieldDetection": {
@@ -1191,7 +1219,7 @@
         "description": "Improved Input Field Detection column text."
     },
     "optionsColumnAllowIframes": {
-        "message": "Tillåt iframes från andra ursprung",
+        "message": "Tillåt iframe-element från andra ursprung",
         "description": "Allow iframes column text."
     },
     "optionsColumnDelete": {
@@ -1199,15 +1227,15 @@
         "description": "Site Preferences list column title."
     },
     "optionsSelectionNothing": {
-        "message": "Aktivera alla funktioner",
+        "message": "Aktivera allt",
         "description": "Site Preferences option selection."
     },
     "optionsSelectionNormal": {
-        "message": "Ignorera nya och ändrade inloggningsuppgifter",
+        "message": "Dölj sparfrågor",
         "description": "Site Preferences option selection."
     },
     "optionsSelectionAutoSubmit": {
-        "message": "Inaktivera automatisk formulärsändning",
+        "message": "Ingen autosändning",
         "description": "Site Preferences option selection."
     },
     "optionsSelectionPasskeys": {
@@ -1215,7 +1243,7 @@
         "description": "Site Preferences option selection."
     },
     "optionsSelectionFull": {
-        "message": "Inaktivera alla funktioner",
+        "message": "Inaktivera allt",
         "description": "Site Preferences option selection."
     },
     "optionsSortByTitle": {
@@ -1227,35 +1255,35 @@
         "description": "Sort matching credentials by username option selection."
     },
     "optionsSortByGroupAndTitle": {
-        "message": "Grupp och titel",
+        "message": "Grupp/titel",
         "description": "Sort matching credentials by group and title option selection."
     },
     "optionsSortByGroupAndUsername": {
-        "message": "Grupp och användarnamn",
+        "message": "Grupp/användare",
         "description": "Sort matching credentials by group and username option selection."
     },
     "optionsFillSortPriority": {
-        "message": "Sortera inloggningsuppgifter efter ifyllning:",
+        "message": "Sorteringsordning efter ifyllning",
         "description": ""
     },
     "optionsFillSortPriorityHelpText": {
-        "message": "När alternativet ”Relevant inloggningsuppgift först” är valt placeras uppgifterna för den senast använda inloggningen överst i autokompletteringslistan.",
+        "message": "”Grundsortering” följer den valda ordningen för matchande inloggningsuppgifter. Med ”Senast ifylld först” visas den senast ifyllda posten överst i autokompletteringslistan.",
         "description": "Help text for Sort credentials after fill."
     },
     "optionsFillSortPriorityTotp": {
-        "message": "Sortera inloggningsuppgifter efter TOTP-ifyllning:",
+        "message": "Sorteringsordning för TOTP efter ifyllning",
         "description": ""
     },
     "optionsFillSortPriorityTotpHelpText": {
-        "message": "När alternativet ”Relevant inloggningsuppgift först” är valt placeras TOTP-koden för den senast använda inloggningen överst i autokompletteringslistan.",
+        "message": "”Grundsortering” följer den valda ordningen för matchande inloggningsuppgifter. Med ”Senast ifylld först” visas TOTP-koden för den senast ifyllda posten överst i autokompletteringslistan.",
         "description": "Help text for Sort credentials after fill for TOTP."
     },
     "optionsFillSortByMatchingCredentials": {
-        "message": "Använd sorteringen för matchande inloggningsuppgifter",
+        "message": "Grundsortering",
         "description": "Default option for Sort after fill. Respects the Matching Credentials sorting setting."
     },
     "optionsFillSortByRelevantEntry": {
-        "message": "Relevant inloggningsuppgift först",
+        "message": "Senast ifylld först",
         "description": "Relevant credential first option for Sort after fill."
     },
     "optionsCustomFieldsNotFound": {
@@ -1283,7 +1311,7 @@
         "description": "Confirmation text when removing saved Custom Login Fields."
     },
     "optionsCustomFieldsConfirmation": {
-        "message": "Vill du verkligen ta bort de sparade anpassade inloggningsfälten på sidan $1?",
+        "message": "Vill du verkligen ta bort de sparade anpassade inloggningsfälten på sidan: $1?",
         "description": "Confirmation text when removing saved Custom Login Fields."
     },
     "optionsCustomFieldsConfirmationHelpText": {
@@ -1303,15 +1331,15 @@
         "description": "Site Preferences info text, first part."
     },
     "optionsSitePreferencesTabHelpTextSecond": {
-        "message": "Om du vill ignorera nya eller ändrade inloggningsuppgifter på en viss webbplats lägger du till webbplatsen nedan eller markerar alternativet <em>Fråga inte igen för den här webbplatsen</em> i banderollen för inloggningsuppgifter på sidan.",
+        "message": "Om du vill slippa frågor om att spara nya eller ändrade inloggningsuppgifter kan du lägga till webbplatsen nedan och välja ”Dölj sparfrågor”. Du kan också välja <em>Fråga inte igen för den här webbplatsen</em> i banderollen på sidan.",
         "description": "Site Preferences info text, second part."
     },
     "optionsSitePreferencesTabHelpTextThird": {
-        "message": "Om en webbplats ignoreras helt (<em>Inaktivera alla funktioner</em> är markerat) utför tillägget inga åtgärder när du besöker webbplatsen.",
+        "message": "Om du väljer <em>Inaktivera allt</em> för en webbplats gör tillägget ingenting när du besöker den.",
         "description": "Site Preferences info text, third part."
     },
     "optionsSitePreferencesTabHelpTextFourth": {
-        "message": "Med identifiering av enbart användarnamn kan KeePassXC-Browser fylla i inloggningsuppgifter på webbplatser med separata sidor för användarnamn och lösenord.",
+        "message": "Med alternativet ”Endast användarnamn” kan KeePassXC-Browser fylla i inloggningsuppgifter på webbplatser där användarnamn och lösenord anges på olika sidor.",
         "description": "Site Preferences info text, fourth part."
     },
     "optionsSitePreferencesImprovedInputFieldDetectionHelpText": {
@@ -1319,23 +1347,23 @@
         "description": "Improved Input Field Detection help text."
     },
     "optionsSitePreferencesAllowIframesHelpText": {
-        "message": "Om du tillåter iframes från andra ursprung kan inloggningsuppgifter hämtas för iframes från en annan domän. Använd funktionen på egen risk.",
+        "message": "Om du tillåter iframe-element från andra ursprung kan inloggningsuppgifter hämtas för iframe-element från en annan domän. Använd funktionen på egen risk.",
         "description": "Allow Cross-Origin iframes help text."
     },
     "optionsSitePreferencesManualAddText": {
-        "message": "Lägg till en URL manuellt",
+        "message": "Lägg till en webbadress manuellt",
         "description": "Label for adding site manually on Site Preferences tab."
     },
     "optionsSitePreferencesManualAddHelp": {
-        "message": "URL:en måste börja med antingen <code>https://</code>, <code>http://</code>, <code>file://</code> eller <code>ftp://</code> och vara minst 5 tecken lång.",
+        "message": "Webbadressen måste börja med <code>https://</code>, <code>http://</code>, <code>file://</code> eller <code>ftp://</code> och innehålla minst 5 tecken.",
         "description": "Help text for adding site manually on Site Preferences tab."
     },
     "optionsSitePreferencesConfirmation": {
-        "message": "Vill du verkligen ta bort webbplatsen $1 från listan?",
+        "message": "Vill du verkligen ta bort den angivna webbplatsen från listan: $1?",
         "description": "Confirmation text when removing site from Site Preferences."
     },
     "optionsSitePreferencesConfirmationHelpText": {
-        "message": "KeePassXC-Browser aktiverar alla funktioner för den här webbplatsen och tar bort identifiering som bygger på enbart användarnamn.",
+        "message": "KeePassXC-Browser aktiverar alla funktioner för webbplatsen och tar bort inställningen ”Endast användarnamn”.",
         "description": "Part of confirmation text when removing Site Preferences."
     },
     "optionsSitePreferencesTableCaption": {
@@ -1371,7 +1399,7 @@
         "description": "About page text of KeePassXC version."
     },
     "optionsAboutContributors": {
-        "message": "Bidragsgivare",
+        "message": "Medverkande",
         "description": "About page text of contributors."
     },
     "optionsAboutLicenses": {
@@ -1383,7 +1411,7 @@
         "description": "About page text of reporting bugs."
     },
     "optionsAboutCreateNewIssue": {
-        "message": "Skapa ett nytt ärende på GitHub",
+        "message": "Skapa ett nytt ärende på GitHub.",
         "description": "Link text for creating a new issue."
     },
     "optionsAboutDebugInfo": {
@@ -1399,7 +1427,7 @@
         "description": "Error shown when input field has an incorrect value."
     },
     "optionsErrorInvalidURL": {
-        "message": "Ogiltig URL. Kontrollera inmatningen.",
+        "message": "Ogiltig webbadress. Kontrollera inmatningen.",
         "description": "Error shown when input field has an incorrect URL."
     },
     "optionsErrorValueExists": {
@@ -1415,7 +1443,7 @@
         "description": "Filling credentials title in settings page"
     },
     "optionsSavingCredentialsTitle": {
-        "message": "Spara inloggningsuppgifter",
+        "message": "Lagring av inloggningsuppgifter",
         "description": "Saving credentials title in settings page"
     },
     "optionsUpdatesTitle": {
@@ -1442,16 +1470,24 @@
         "message": "Aktivera stöd för webbautentisering.",
         "description": "Passkeys option help text."
     },
+    "optionsPermissionsPolicyObjectWarning": {
+        "message": "Permissions Policy object API är inaktiverat i webbläsaren. Passnycklar fungerar inte på vissa webbplatser.",
+        "description": "Passkeys settings warning text. \"Permissions Policy object API\" probably better not to translate (for unambiguous identification)"
+    },
+    "optionsPermissionsPolicyObjectWarningLink": {
+        "message": "Information om inställningsändringen.",
+        "description": "\"Settings change information\" link to website"
+    },
     "optionsPasskeysEnableFallback": {
-        "message": "Aktivera reservlösning för passnycklar",
+        "message": "Använd webbläsaren som reserv för passnycklar",
         "description": "Enabled passkeys fallback option text."
     },
     "optionsPasskeysEnableFallbackHelpText": {
-        "message": "När alternativet är aktiverat utlöser en misslyckad eller avbruten begäran till KeePassXC webbläsarens egen inbyggda begäran om passnyckel. När alternativet är inaktiverat krävs en anslutning till KeePassXC, och en avbruten begäran misslyckas. Standardvärdet är aktiverat.",
+        "message": "Om en begäran om en passnyckel i KeePassXC misslyckas eller avbryts tar webbläsarens egen funktion för passnycklar över. Om du stänger av alternativet krävs en anslutning till KeePassXC och en avbruten begäran misslyckas. Alternativet är aktiverat som standard.",
         "description": "Passkeys fallback option help text."
     },
     "openNewTab": {
-        "message": "Öppna en ny flik",
+        "message": "Öppnar en ny flik",
         "description": "Title attribute text."
     },
     "httpAuthDialog": {

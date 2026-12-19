@@ -20,7 +20,7 @@
         "description": "Connect button title text."
     },
     "copyDebugInfoButtonTitle": {
-        "message": "Копира информацията за отстраняване на дефекти.",
+        "message": "Копира информацията за отстраняване на грешки.",
         "description": "Copy debug info button title text on About tab."
     },
     "dismissHttpAuthButtonTitle": {
@@ -108,7 +108,7 @@
         "description": "Database hash not received."
     },
     "errorMessageClientPublicKey": {
-        "message": "Не е получен публичния ключ на клиента.",
+        "message": "Не е получен публичният ключ на клиента.",
         "description": "Client public key not received."
     },
     "errorMessageDecrypt": {
@@ -140,7 +140,7 @@
         "description": "Encryption key is not recognized."
     },
     "errorMessageSavedDatabases": {
-        "message": "Не са намерени запазени хранилища",
+        "message": "Не са намерени запазени хранилища.",
         "description": "No saved databases found."
     },
     "errorMessageIncorrectAction": {
@@ -236,15 +236,15 @@
         "description": "user.id does not match the required length."
     },
     "errorMessagePasskeysEvalByCredentialNotSupported": {
-        "message": "evalByCredential is not supported at registration.",
+        "message": "evalByCredential не се поддържа при регистрация.",
         "description": "evalByCredential is not supported at registration."
     },
     "errorMessagePasskeysEvalByCredentialNotEmpty": {
-        "message": "evalByCredential is not empty, but allowedCredentials is.",
+        "message": "evalByCredential не е празно, но allowedCredentials е празно.",
         "description": "evalByCredential is not empty, but allowedCredentials is."
     },
     "errorMessagePasskeysEvalByCredentialNotFound": {
-        "message": "Credential ID provided in evalByCredential not found.",
+        "message": "Идентификаторът на регистрацията, предоставен в evalByCredential, не е намерен.",
         "description": "Credential ID provided in evalByCredential not found."
     },
     "errorMessagePasskeysContextIsNotSecure": {
@@ -252,8 +252,8 @@
         "description": "Context is not secure."
     },
     "errorMessageCannotUseReferences": {
-        "message": "Потребителското име и парола не трябва да съдържат референция.",
-        "description": "Username or password cannot contain references."
+        "message": "Потребителското име, паролата или адресът не могат да съдържат препратки.",
+        "description": "Username, password or URL cannot contain references."
     },
     "errorNotConnected": {
         "message": "Няма връзка с KeePassXC.",
@@ -443,7 +443,7 @@
         "description": "Message shown when trying to save credentials that haven't changed."
     },
     "popupTitle": {
-        "message": "KeePassXC - изкачащ прозорец",
+        "message": "KeePassXC - изскачащ прозорец",
         "description": "Popup window title."
     },
     "popupSettingsText": {
@@ -543,7 +543,7 @@
         "description": "Text shown when page can be added to Site Preferences with Username-only option enabled."
     },
     "popupIframeDetected": {
-        "message": "Установена е рамка с ограничение по Cross-Origin. Желаете ли адресът да бъде добавен към предпочитанията на сайтове с отметнато поле за Cross-Origin?",
+        "message": "Установена е рамка с ограничение по Cross-Origin. Желаете ли адресът да бъде добавен към Предпочитанията за сайтове с отметнато поле за Cross-Origin?",
         "description": "Text shown when page can be added to Site Preferences with Allow Cross-Origin iframes option enabled."
     },
     "rememberInfoText": {
@@ -595,7 +595,7 @@
         "description": "Message shown when saving operation was cancelled."
     },
     "rememberCredentialsSaved": {
-        "message": "Запазена е нова регистрация с потребителско име $1. ",
+        "message": "Запазена е нова регистрация с потребителско име $1.",
         "description": "Message shown when new credentials are saved."
     },
     "rememberCredentialsUpdated": {
@@ -725,6 +725,18 @@
     "optionsButtonSave": {
         "message": "Запазване",
         "description": "Save button text."
+    },
+    "optionsButtonReconnect": {
+        "message": "Повторно свързване",
+        "description": "Reconnect button text."
+    },
+    "optionsWebSocketError": {
+        "message": "Cannot connect to WebSocket port.",
+        "description": "Cannot connect to WebSocket port text."
+    },
+    "optionsNativeMessagingError": {
+        "message": "Cannot connect to keepassxc-proxy using native messaging.",
+        "description": "Cannot connect to keepassxc-proxy using native messaging text."
     },
     "optionsButtonConnect": {
         "message": "Свързване",
@@ -895,7 +907,7 @@
         "description": "Connection method selection text."
     },
     "optionsConnectionMethodHelpText": {
-        "message": "Ако присъщата обмяна на съобщения е забранена в мрежовия четец можете да използвате директна връзка през WebSocket. За да работи тази възможност трябва да бъде разрешена от страната на KeePassXC. Необходимо е рестарт на мрежовия четец.",
+        "message": "Ако присъщата обмяна на съобщения е забранена в мрежовия четец можете да използвате директна връзка през WebSocket. За да работи тази възможност трябва да бъде разрешена от страната на KeePassXC. Необходим е рестарт на мрежовия четец.",
         "description": "Connection method help text."
     },
     "optionsConnectionMethodNativeMessaging": {
@@ -911,7 +923,7 @@
         "description": "Debug logging checkbox text."
     },
     "optionsDebugLoggingHelpText": {
-        "message": "Включва зсписване в дневника за отстраняване на грешки. В конзолата ще има допълнителни съобщения от скрипта във фонов режим и скрипта за съдържание.",
+        "message": "Включва записване в дневника за отстраняване на грешки. В конзолата ще има допълнителни съобщения от скрипта във фонов режим и скрипта за съдържание.",
         "description": "Debug logging help text."
     },
     "optionsRadioText": {
@@ -990,6 +1002,14 @@
         "message": "Добавя се пиктограма към полета, които са разпознати като OTP/2FA.",
         "description": "OTP field icon option help text."
     },
+    "optionsCheckboxHideTOTPIconsWithoutCredentials": {
+        "message": "Скриване на пиктограмите за TOTP без регистрации",
+        "description": "Hide TOTP icons without credentials checkbox text."
+    },
+    "optionsHideTOTPIconsWithoutCredentialsHelpText": {
+        "message": "Скрива пиктограмите за TOTP, когато няма налични регистрации.",
+        "description": "Hide TOTP icons without credentials help text."
+    },
     "optionsHideIconsAlertText": {
         "message": "Можете при необходимост ръчно да скриете пиктограмите с щракване на мишката с натиснат Shift.",
         "description": "Hide icons alert text text."
@@ -1043,7 +1063,7 @@
         "description": "Save domain only option help text."
     },
     "optionsSaveDomainOnlyCustomLoginHelpText": {
-        "message": "При добавяне на потребителски полета за вход да бъде запазен само домейна вместо целия адрес.",
+        "message": "При добавяне на потребителски полета за вход да бъде запазен само домейнът вместо целия адрес.",
         "description": "Save domain only option help text."
     },
     "optionsDownloadFaviconAfterSave": {
@@ -1055,7 +1075,7 @@
         "description": "Download favicon after save help text."
     },
     "optionsAutoFillAndSendHelpText": {
-        "message": "Ако има съвпадащи регистрации и вида на удостоверяване е HTTP Basic Auth, KeePassXC-Browser автоматично ще направи опит за вход с първата намерена. Ако има повече регистрации, необходимата може да бъде избрана от изскачащия прозорец на разширението. Дори и да е включена тази функция пак е възможно да въведете данните ръчно.",
+        "message": "Ако има съвпадащи регистрации и видът на удостоверяване е HTTP Basic Auth, KeePassXC-Browser автоматично ще направи опит за вход с първата намерена. Ако има повече регистрации, необходимата може да бъде избрана от изскачащия прозорец на разширението. Дори и да е включена тази функция пак е възможно да въведете данните ръчно.",
         "description": "Auto-Fill And Send option help text."
     },
     "optionsAutoFillAndSendHelpTextSecond": {
@@ -1069,6 +1089,14 @@
     "optionsClearCredentialsTimeoutHelpText": {
         "message": "Попълнените регистрации се изчистват от неактивните раздели след изтичане на времето и отново ще бъде поискано разрешение за тези раздели.",
         "description": "Clear credentials timeout help text."
+    },
+    "optionsWebSocketPort": {
+        "message": "WebSocket port (default: 7580)",
+        "description": "WebSocket port"
+    },
+    "optionsIncorrectWebSocketPort": {
+        "message": "Incorrect WebSocket port.",
+        "description": "Incorrect WebSocket port text."
     },
     "optionsVersionInfoText": {
         "message": "KeePassXC-Browser се нуждае от KeePassXC за достъп до регистрации.",
@@ -1147,7 +1175,7 @@
         "description": "Confirmation text when removing database from the list."
     },
     "optionsDatabasesRemoveIdentifierConfirmFirst": {
-        "message": "Желаете следния идентификатор да премахнат от списъка: $1?",
+        "message": "Желаете ли следният идентификатор да бъде премахнат от списъка: $1?",
         "description": "Confirmation text when removing database from the list."
     },
     "optionsDatabasesRemoveIdentifierConfirmSecond": {
@@ -1163,11 +1191,11 @@
         "description": "Database list column title."
     },
     "optionsDatabaseLastUsed": {
-        "message": "Последно използвана",
+        "message": "Последно използвано",
         "description": "Database list column title."
     },
     "optionsDatabaseCreated": {
-        "message": "Създадена",
+        "message": "Създадено",
         "description": "Database list column title."
     },
     "optionsDatabaseDelete": {
@@ -1203,7 +1231,7 @@
         "description": "Site Preferences option selection."
     },
     "optionsSelectionNormal": {
-        "message": " Пренебрегване на нови и променени регистрации",
+        "message": "Пренебрегване на нови и променени регистрации",
         "description": "Site Preferences option selection."
     },
     "optionsSelectionAutoSubmit": {
@@ -1271,11 +1299,11 @@
         "description": "Saved Custom Login Fields info text, first part."
     },
     "optionsCustomFieldsTabHelpTextSecond": {
-        "message": "Отидете на страницата и щракнете върху пиктограмата на KeePassXC-Browser, след което да изберете ",
+        "message": "Отидете на страницата и щракнете върху пиктограмата на KeePassXC-Browser, след което изберете ",
         "description": "Saved Custom Login Fields info text, second part."
     },
     "optionsCustomFieldsTabHelpTextThird": {
-        "message": "На тази страница  управлявате запазените потребителски полета за вход.",
+        "message": "На тази страница управлявате запазените потребителски полета за вход.",
         "description": "Saved Custom Login Fields info text, third part."
     },
     "optionsCustomFieldsRemove": {
@@ -1367,7 +1395,7 @@
         "description": "About page text of extension version."
     },
     "optionsAboutKeePassXCVersion": {
-        "message": "KeePassXC издание: $1",
+        "message": "Издание на KeePassXC: $1",
         "description": "About page text of KeePassXC version."
     },
     "optionsAboutContributors": {
@@ -1441,6 +1469,14 @@
     "optionsPasskeysEnableHelpText": {
         "message": "Поддържане на Web Authentication.",
         "description": "Passkeys option help text."
+    },
+    "optionsPermissionsPolicyObjectWarning": {
+        "message": "Permissions Policy object API is disabled in your browser. Passkeys will not work on some websites.",
+        "description": "Passkeys settings warning text. \"Permissions Policy object API\" probably better not to translate (for unambiguous identification)"
+    },
+    "optionsPermissionsPolicyObjectWarningLink": {
+        "message": "Settings change information.",
+        "description": "\"Settings change information\" link to website"
     },
     "optionsPasskeysEnableFallback": {
         "message": "Резервен вариант на ключ за достъп",

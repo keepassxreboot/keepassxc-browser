@@ -1,0 +1,1533 @@
+{
+    "extensionDescription": {
+        "message": "Integrácia KeePassXC pre moderné webové prehliadače",
+        "description": "Name of the extension."
+    },
+    "addSitePreferenceButtonTitle": {
+        "message": "Pridať predvoľby stránky pre túto URL adresu.",
+        "description": "Add button title text on Site Preferences tab."
+    },
+    "editSitePreferenceButtonTitle": {
+        "message": "Upraviť URL pre túto predvoľbu stránky.",
+        "description": "Edit button title text on Site Preferences tab."
+    },
+    "allowIframeButtonTitle": {
+        "message": "Povoľuje cross-origin iframy pre aktuálnu stránku.",
+        "description": "Allow Cross-Origin iframes button title text."
+    },
+    "connectButtonTitle": {
+        "message": "Pripojiť aktuálnu aktívnu databázu k KeePassXC-Browser.",
+        "description": "Connect button title text."
+    },
+    "copyDebugInfoButtonTitle": {
+        "message": "Kopírovať informácie o ladení do schránky",
+        "description": "Copy debug info button title text on About tab."
+    },
+    "dismissHttpAuthButtonTitle": {
+        "message": "Zruší základnú HTTP autentifikáciu.",
+        "description": "Dismiss HTTP Auth button title text."
+    },
+    "reconnectButtonTitle": {
+        "message": "Znovu pripojiť aktuálnu aktívnu databázu k KeePassXC-Browser.",
+        "description": "Reconnect button title text."
+    },
+    "redetectButtonTitle": {
+        "message": "Znovu rozpozná všetky vstupné polia na stránke.",
+        "description": "Redetect login fields button title text."
+    },
+    "reloadButtonTitle": {
+        "message": "Znovu načíta rozšírenie a znovu sa pripojí k KeePassXC.",
+        "description": "Reload button title text."
+    },
+    "removeConnectedDatabaseButtonTitle": {
+        "message": "Odstrániť pripojenú databázu z KeePassXC-Browser.",
+        "description": "Remove button title on Connected Databases tab."
+    },
+    "removeCustomLoginFieldsButtonTitle": {
+        "message": "Odstrániť vlastné prihlasovacie polia pre túto URL.",
+        "description": "Remove button title on Custom Login Fields tab."
+    },
+    "removeSitePreferencesButtonTitle": {
+        "message": "Odstrániť predvoľby stránky pre túto URL.",
+        "description": "Remove button title on Site Preferences tab."
+    },
+    "reopenDatabaseButtonTitle": {
+        "message": "Znovu otvoriť aktuálnu aktívnu databázu.",
+        "description": "Reopen database button title text."
+    },
+    "usernameButtonTitle": {
+        "message": "Pridá rozpoznávanie iba používateľského mena na aktuálnu stránku.",
+        "description": "Add Username-only detection button title text."
+    },
+    "contextMenuFillUsernameAndPassword": {
+        "message": "Vyplniť používateľské meno a heslo",
+        "description": "Context menu item for filling both username and password."
+    },
+    "contextMenuFillPassword": {
+        "message": "Vyplniť iba heslo",
+        "description": "Context menu item for filling password."
+    },
+    "contextMenuFillTOTP": {
+        "message": "Vyplniť TOTP",
+        "description": "Context menu item for filling Time-based One Time Password."
+    },
+    "contextMenuShowPasswordGeneratorIcons": {
+        "message": "Zobraziť ikony generátora hesiel",
+        "description": "Show password generator icon on every password input field."
+    },
+    "contextMenuSaveCredentials": {
+        "message": "Uložiť prihlasovacie údaje",
+        "description": "Save credentials using the credential banner."
+    },
+    "contextMenuShowPasswordGenerator": {
+        "message": "Zobraziť generátor hesiel",
+        "description": "Show password generator text."
+    },
+    "contextMenuFillAttribute": {
+        "message": "Vyplniť atribút…",
+        "description": "Context menu parent item for filling a custom attribute."
+    },
+    "contextMenuRequestGlobalAutoType": {
+        "message": "Požiadať o globálne automatické vyplnenie",
+        "description": "Global Auto-Type shortcut text."
+    },
+    "multipleCredentialsDetected": {
+        "message": "Zistená HTTP autentifikácia s viacerými prihlasovacími údajmi. Kliknutím na ikonu rozšírenia vyberte správne údaje.",
+        "description": "Notification when HTTP Authentication has multiple credentials detected."
+    },
+    "errorMessageUnknown": {
+        "message": "Neznáma chyba.",
+        "description": "Unknown error."
+    },
+    "errorMessageDatabaseNotOpened": {
+        "message": "Databáza nie je otvorená.",
+        "description": "Database not opened."
+    },
+    "errorMessageDatabaseHash": {
+        "message": "Hash databázy nebol prijatý.",
+        "description": "Database hash not received."
+    },
+    "errorMessageClientPublicKey": {
+        "message": "Verejný kľúč klienta nebol prijatý.",
+        "description": "Client public key not received."
+    },
+    "errorMessageDecrypt": {
+        "message": "Správu nie je možné dešifrovať.",
+        "description": "Cannot decrypt message."
+    },
+    "errorMessageTimeout": {
+        "message": "Nie je možné pripojiť sa ku KeePassXC. Skontrolujte, či je v nastaveniach KeePassXC povolená integrácia s prehliadačom.",
+        "description": "Cannot connect to KeePassXC. Check that browser integration is enabled in KeePassXC settings."
+    },
+    "errorMessageCanceled": {
+        "message": "Akcia bola zrušená alebo zamietnutá.",
+        "description": "Action canceled or denied."
+    },
+    "errorMessageEncrypt": {
+        "message": "Šifrovanie správy zlyhalo. Je KeePassXC spustené?",
+        "description": "Message encryption failed. Is KeePassXC running?"
+    },
+    "errorMessageAssociate": {
+        "message": "Priradenie ku KeePassXC zlyhalo, skúste to znova.",
+        "description": "KeePassXC association failed, try again."
+    },
+    "errorMessageKeyExchange": {
+        "message": "Výmena kľúčov nebola úspešná.",
+        "description": "Key exchange was not successful."
+    },
+    "errorMessageEncryptionKey": {
+        "message": "Šifrovací kľúč nie je rozpoznaný.",
+        "description": "Encryption key is not recognized."
+    },
+    "errorMessageSavedDatabases": {
+        "message": "Nenašli sa žiadne uložené databázy.",
+        "description": "No saved databases found."
+    },
+    "errorMessageIncorrectAction": {
+        "message": "Nesprávna akcia.",
+        "description": "Incorrect action."
+    },
+    "errorMessageEmptyMessage": {
+        "message": "Prijatá prázdna správa.",
+        "description": "Empty message received."
+    },
+    "errorMessageNoURL": {
+        "message": "Nebola poskytnutá žiadna URL.",
+        "description": "No URL provided."
+    },
+    "errorMessageNoLogins": {
+        "message": "Nenašli sa žiadne prihlásenia.",
+        "description": "No logins found."
+    },
+    "errorMessagePaswordLengthExceeded": {
+        "message": "Vyplnené heslo je dlhšie ako maximálna povolená dĺžka poľa.",
+        "description": "Error notification text shown when filled password is longer than defined maxLength of the input field."
+    },
+    "errorMessageNoGroupsFound": {
+        "message": "Nenašli sa žiadne skupiny.",
+        "description": "No groups found."
+    },
+    "errorMessageCannotCreateNewGroup": {
+        "message": "Nie je možné vytvoriť novú skupinu.",
+        "description": "Cannot create new group."
+    },
+    "errorMessageNoValidUuidProvided": {
+        "message": "Nebolo poskytnuté platné UUID.",
+        "description": "No valid UUID provided."
+    },
+    "errorMessageAccessToAllEntriesDenied": {
+        "message": "Prístup ku všetkým položkám zamietnutý.",
+        "description": "Access to all entries denied."
+    },
+    "errorMessagePasskeysAttestationNotSupported": {
+        "message": "Atestácia nie je podporovaná.",
+        "description": "Attestation not supported."
+    },
+    "errorMessagePasskeysCredentialIsExcluded": {
+        "message": "Prístupový kľúč nebol zaregistrovaný kvôli existujúcim prihlasovacím údajom. Ak chcete pokračovať, odstráňte existujúce prihlasovacie údaje.",
+        "description": "Passkey not registered due to an existing credential. Remove the existing credential to continue."
+    },
+    "errorMessagePasskeysRequestCanceled": {
+        "message": "Požiadavka na prístupový kľúč bola zrušená.",
+        "description": "Passkeys request canceled."
+    },
+    "errorMessagePasskeysInvalidUserVerification": {
+        "message": "Neplatné overenie používateľa.",
+        "description": "Invalid user verification."
+    },
+    "errorMessagePasskeysEmptyPublicKey": {
+        "message": "Prázdny verejný kľúč.",
+        "description": "Empty public key."
+    },
+    "errorMessagePasskeysInvalidUrlProvided": {
+        "message": "Bola poskytnutá neplatná URL.",
+        "description": "Invalid URL provided."
+    },
+    "errorMessagePasskeysOriginNotAllowed": {
+        "message": "Pôvod je prázdny alebo nie je povolený.",
+        "description": "Origin is empty or not allowed."
+    },
+    "errorMessagePasskeysDomainNotValid": {
+        "message": "Efektívna doména nie je platná doména.",
+        "description": "Effective domain is not a valid domain."
+    },
+    "errorMessagePasskeysDomainRpIdMismatch": {
+        "message": "Pôvod a RP ID sa nezhodujú.",
+        "description": "Origin and RP ID do not match."
+    },
+    "errorMessagePasskeysNoSupportedAlgorithms": {
+        "message": "Neboli poskytnuté žiadne podporované algoritmy.",
+        "description": "No supported algorithms were provided."
+    },
+    "errorMessagePasskeysWaitforLifeTimer": {
+        "message": "Počkajte, kým vyprší časovač.",
+        "description": "Wait for timer to expire."
+    },
+    "errorMessagePasskeysUnknownError": {
+        "message": "Neznáma chyba prístupových kľúčov.",
+        "description": "Unknown passkeys error."
+    },
+    "errorMessagePasskeysInvalidChallenge": {
+        "message": "Výzva je kratšia ako požadovaná minimálna dĺžka.",
+        "description": "Challenge is shorter than required minimum length."
+    },
+    "errorMessagePasskeysInvalidUserId": {
+        "message": "user.id nezodpovedá požadovanej dĺžke.",
+        "description": "user.id does not match the required length."
+    },
+    "errorMessagePasskeysEvalByCredentialNotSupported": {
+        "message": "evalByCredential nie je pri registrácii podporované.",
+        "description": "evalByCredential is not supported at registration."
+    },
+    "errorMessagePasskeysEvalByCredentialNotEmpty": {
+        "message": "evalByCredential nie je prázdne, ale allowedCredentials je.",
+        "description": "evalByCredential is not empty, but allowedCredentials is."
+    },
+    "errorMessagePasskeysEvalByCredentialNotFound": {
+        "message": "ID prihlasovacích údajov uvedené v evalByCredential sa nenašlo.",
+        "description": "Credential ID provided in evalByCredential not found."
+    },
+    "errorMessagePasskeysContextIsNotSecure": {
+        "message": "Kontext nie je zabezpečený.",
+        "description": "Context is not secure."
+    },
+    "errorMessageCannotUseReferences": {
+        "message": "Používateľské meno alebo heslo nemôže obsahovať odkazy.",
+        "description": "Username, password or URL cannot contain references."
+    },
+    "errorNotConnected": {
+        "message": "Nie je pripojené ku KeePassXC.",
+        "description": "Error notification shown when not connected to KeePassXC."
+    },
+    "errorCurrentDatabaseNotConnected": {
+        "message": "Aktuálna databáza nie je pripojená.",
+        "description": "Error notification shown when current database is not connected during action."
+    },
+    "passwordGeneratorErrorTooLong": {
+        "message": "Chyba: Vygenerované heslo je dlhšie ako povolená dĺžka!",
+        "description": "A warning text shown in the password generator."
+    },
+    "passwordGeneratorErrorTooLongCut": {
+        "message": "Bolo skrátené, aby sa zmestilo do dĺžky.",
+        "description": "A warning text shown in the password generator."
+    },
+    "passwordGeneratorErrorTooLongRemember": {
+        "message": "Prosím, zapamätajte si nové heslo!",
+        "description": "A warning text shown in the password generator."
+    },
+    "passwordGeneratorGenerateText": {
+        "message": "Vygenerovať heslo.",
+        "description": "Password icon title text."
+    },
+    "passwordGeneratorNotSupported": {
+        "message": "Spustenie generátora hesiel nie je v tejto verzii KeePassXC podporované. Aktualizujte prosím KeePassXC na novšiu verziu."
+    },
+    "usernameFieldText": {
+        "message": "Vyplniť prihlasovacie údaje z KeePassXC.",
+        "description": "Username field icon hover text."
+    },
+    "usernameFieldTextNoCredentials": {
+        "message": "Žiadne prihlasovacie údaje na vyplnenie.",
+        "description": "Username field icon hover text when no credentials are."
+    },
+    "usernameLockedFieldText": {
+        "message": "Databáza je uzamknutá.",
+        "description": "Username field icon hover text when database is locked."
+    },
+    "usernameDisconnectedFieldText": {
+        "message": "KeePassXC je odpojené.",
+        "description": "Username field icon hover text when KeePassXC is disconnected."
+    },
+    "totp": {
+        "message": "TOTP",
+        "description": "TOTP text."
+    },
+    "totpFieldText": {
+        "message": "Vyplniť TOTP z KeePassXC",
+        "description": "OTP field icon hover text."
+    },
+    "defineClose": {
+        "message": "Zavrieť",
+        "description": "Close button text when choosing Custom Login Fields."
+    },
+    "defineSkip": {
+        "message": "Preskočiť",
+        "description": "Skip button text when choosing Custom Login Fields."
+    },
+    "defineMore": {
+        "message": "Zobraziť viac",
+        "description": "More button text when choosing Custom Login Fields."
+    },
+    "defineReset": {
+        "message": "Obnoviť",
+        "description": "Reset button text when choosing Custom Login Fields."
+    },
+    "defineConfirm": {
+        "message": "Potvrdiť",
+        "description": "Confirm button text when choosing Custom Login Fields."
+    },
+    "defineAlreadySelected": {
+        "message": "Prihlasovacie polia pre túto stránku sú už vybrané a budú prepísané.",
+        "description": "A text shown when custom credentials fields are already set for the page."
+    },
+    "defineClearData": {
+        "message": "Vymazať uložené údaje",
+        "description": "Clear save data button text when choosing Custom Login Fields."
+    },
+    "defineStringField": {
+        "message": "Textové pole",
+        "description": "Text for string field."
+    },
+    "defineSubmitButton": {
+        "message": "Tlačidlo odoslania",
+        "description": "Text for Submit Button."
+    },
+    "defineChooseUsername": {
+        "message": "Vyberte pole pre meno používateľa",
+        "description": "Choosing a username field text when choosing Custom Login Fields."
+    },
+    "defineChoosePassword": {
+        "message": "Vyberte pole pre heslo",
+        "description": "Choosing a password field text when choosing Custom Login Fields."
+    },
+    "defineChooseTOTP": {
+        "message": "Vyberte pole pre TOTP",
+        "description": "Choosing a TOTP field text when choosing Custom Login Fields."
+    },
+    "defineChooseStringFields": {
+        "message": "Vyberte textové polia",
+        "description": "Choose String Fields a selection text when choosing Custom Login Fields."
+    },
+    "defineChooseSubmitButton": {
+        "message": "Vyberte tlačidlo odoslania",
+        "description": "Choose submit button selection text when choosing Custom Login Fields."
+    },
+    "defineHelpText": {
+        "message": "Potvrďte svoj výber alebo vyberte ďalšie polia ako textové polia.",
+        "description": "Confirm a selection text when choosing Custom Login Fields which contains String Fields."
+    },
+    "defineKeyboardText": {
+        "message": "Vstupné polia môžete vybrať aj pomocou čísel na klávesnici.",
+        "description": "Help text when choosing Custom Login Fields."
+    },
+    "defineChooseCustomLoginFieldText": {
+        "message": "Vyberte vlastné prihlasovacie pole",
+        "description": "Help text for Custom Login Field banner."
+    },
+    "username": {
+        "message": "Používateľské meno",
+        "description": "General text for username."
+    },
+    "password": {
+        "message": "Heslo",
+        "description": "General text for password."
+    },
+    "stringFields": {
+        "message": "Textové polia",
+        "description": "General text for a String Fields."
+    },
+    "submitButton": {
+        "message": "Tlačidlo odoslania",
+        "description": "Custom Submit Button text."
+    },
+    "credentialsNoUsername": {
+        "message": "- žiadne používateľské meno -",
+        "description": "Shown when no username is set in the credentials."
+    },
+    "credentialsNoLoginsFound": {
+        "message": "Nenašli sa žiadne prihlásenia.",
+        "description": "Shown when no credentials are found for the current page."
+    },
+    "credentialsBlockedInIframe": {
+        "message": "Vyplnenie prihlasovacích údajov zablokované v nedôveryhodnom iframe.",
+        "description": "Alert message when filling credentials is blocked due to iframe restrictions."
+    },
+    "credentialsMultipleFound": {
+        "message": "V KeePassXC sa našlo viac ako jedno prihlásenie!",
+        "description": "Alert message when trying to fill username and/or password when multiple credentials are found."
+    },
+    "credentialsMultipleFoundSecondLine": {
+        "message": "Kliknutím na ikonu KeePassXC-Browser zobrazíte ďalšie možnosti.",
+        "description": "Alert message when trying to fill username and/or password when multiple credentials are found."
+    },
+    "credentialsNoUsernameFound": {
+        "message": "Pre zadané používateľské meno sa nenašli žiadne prihlasovacie údaje.",
+        "description": "Alert message when no credentials are found for the given username."
+    },
+    "credentialsNoTOTPFound": {
+        "message": "Nenašlo sa žiadne TOTP.",
+        "description": "Alert message when no TOTP is found."
+    },
+    "credentialExpired": {
+        "message": "Vypršané",
+        "description": "If a credential is expired, this is appended to the title label."
+    },
+    "credentialsRetrieveButton": {
+        "message": "Získať prihlasovacie údaje",
+        "description": "Manual retrieve credentials button text."
+    },
+    "fieldsFill": {
+        "message": "Chyba: Nie je možné nájsť polia na vyplnenie.",
+        "description": "Alert message when no fields are found to fill in."
+    },
+    "fieldsNoPasswordField": {
+        "message": "Chyba: Nie je možné nájsť pole hesla.",
+        "description": "Message shown when no password fields are found."
+    },
+    "fieldsPasswordFillNotAccepted": {
+        "message": "Vyplnenie hesla do obyčajného textového poľa je zablokované.",
+        "description": "Message shown when password fill to a plain text field is prevented."
+    },
+    "rememberNothingChanged": {
+        "message": "Chyba: Nepodarilo sa zistiť zmenené prihlasovacie údaje.",
+        "description": "Message shown when trying to save credentials that haven't changed."
+    },
+    "popupTitle": {
+        "message": "KeePassXC - vyskakovacie okno",
+        "description": "Popup window title."
+    },
+    "popupSettingsText": {
+        "message": "Nastavenia",
+        "description": "Popup Settings button text."
+    },
+    "popupChooseCredentialsText": {
+        "message": "Vybrať vlastné prihlasovacie polia",
+        "description": "Popup credential choosing button text."
+    },
+    "popupConnectButton": {
+        "message": "Pripojiť",
+        "description": "Popup Connect button text."
+    },
+    "popupReconnectButton": {
+        "message": "Znovu pripojiť",
+        "description": "Popup Reconnect button text."
+    },
+    "popupRedetectButton": {
+        "message": "Znovu rozpoznať prihlasovacie polia",
+        "description": "Popup Redetect login fields button text."
+    },
+    "popupReloadButton": {
+        "message": "Znovu načítať",
+        "description": "Popup Reload button text."
+    },
+    "popupReopenButton": {
+        "message": "Znovu otvoriť databázu",
+        "description": "Popup reopen database button text."
+    },
+    "popupUsernameButton": {
+        "message": "Pridať možnosť iba používateľského mena pre stránku",
+        "description": "Button text for adding Username-only option."
+    },
+    "popupAllowIframeButton": {
+        "message": "Povoliť cross-origin iframy pre stránku",
+        "description": "Button text for allowing Cross-Origin iframes option."
+    },
+    "popupErrorEncountered": {
+        "message": "KeePassXC-Browser zaznamenal chybu:",
+        "description": "A text shown above error message in the popup."
+    },
+    "popupUpdateAvailable": {
+        "message": "Používate starú verziu KeePassXC.",
+        "description": "Popup warning message about old version of KeePassXC."
+    },
+    "popupDownloadNewVersion": {
+        "message": "Stiahnite si prosím najnovšiu verziu z keepassxc.org",
+        "description": "Popup warning message link when KeePassXC version is not up-to-date."
+    },
+    "popupGettingStartedText": {
+        "message": "Ste nový používateľ? Pozrite si našu príručku Začíname.",
+        "description": "Popup information message about Getting Started Guide."
+    },
+    "popupGettingStartedLinkText": {
+        "message": "Príručka Začíname – Nastavenie integrácie s prehliadačom",
+        "description": "Popup Getting Started Guide link text."
+    },
+    "popupAlertHide": {
+        "message": "Skryť a viac nezobrazovať.",
+        "description": "Hide alert close button title."
+    },
+    "popupTroubleshootingText": {
+        "message": "Nemôžete sa pripojiť ku KeePassXC? Možno vám pomôže naša wiki stránka.",
+        "description": "Popup information message about Troubleshooting Guide."
+    },
+    "popupTroubleshootingLinkText": {
+        "message": "Príručka riešenia problémov",
+        "description": "Popup Troubleshooting Guide link text."
+    },
+    "popupCheckingStatus": {
+        "message": "Kontrola stavu...",
+        "description": "Checking status message in popup."
+    },
+    "popupNotConfigured": {
+        "message": "KeePassXC-Browser nie je nakonfigurovaný. Kliknutím na tlačidlo pripojenia spárujte s KeePassXC.",
+        "description": "A popup message shown when the extension has not been connected to KeePassXC."
+    },
+    "popupNeedReconfigure": {
+        "message": "KeePassXC-Browser bol odpojený od KeePassXC.",
+        "description": "A popup message shown when the extension has been disconnected from KeePassXC."
+    },
+    "popupNeedReconfigureMessage": {
+        "message": "Kliknutím na tlačidlo znovu pripojenia vytvorte nové pripojenie.",
+        "description": "A popup message shown when reconnect is needed."
+    },
+    "popupConfiguredNotAssociated": {
+        "message": "KeePassXC-Browser sa ešte nepripojil ku KeePassXC, ale bol nakonfigurovaný pomocou identifikátora: $1",
+        "description": "A popup message shown when KeePassXC is not connected but configured."
+    },
+    "popupConfiguredAndAssociated": {
+        "message": "KeePassXC-Browser je pripojený ku KeePassXC a bol nakonfigurovaný pomocou nasledujúceho identifikátora: $1",
+        "description": "A popup message when a connection to KeePassXC is successful."
+    },
+    "popupUsernameFieldDetected": {
+        "message": "Zistilo sa iba jediné pole používateľského mena. Pridať URL do predvolieb stránky s povolenou možnosťou iba používateľského mena?",
+        "description": "Text shown when page can be added to Site Preferences with Username-only option enabled."
+    },
+    "popupIframeDetected": {
+        "message": "Zistil sa cross-origin iframe. Pridať URL do predvolieb stránky s povolenou možnosťou cross-origin iframov?",
+        "description": "Text shown when page can be added to Site Preferences with Allow Cross-Origin iframes option enabled."
+    },
+    "rememberInfoText": {
+        "message": "Používateľské meno alebo heslo sa zmenilo! Uložiť?",
+        "description": "Message when username or password has changed."
+    },
+    "rememberSaving": {
+        "message": "Prihlasovacie údaje budú uložené v pripojenej databáze s identifikátorom $1",
+        "description": "A message when saving or updating credentials."
+    },
+    "rememberNewUsername": {
+        "message": "Nasledujúce používateľské meno momentálne nie je uložené: $1",
+        "description": "A message shown when a new username is detected when saving credentials."
+    },
+    "rememberUsernameExists": {
+        "message": "Prihlasovacie údaje s použitým používateľským menom sú zvýraznené tučne: $1",
+        "description": "A message shown when an existing username is detected when saving credentials."
+    },
+    "rememberChooseCredentials": {
+        "message": "Vyberte prihlasovacie údaje, ktoré chcete aktualizovať.",
+        "description": "A message shown choosing what credentials user wants to update."
+    },
+    "rememberChooseGroup": {
+        "message": "Vyberte skupinu, v ktorej chcete uložiť nové prihlasovacie údaje.",
+        "description": "A message shown choosing what group user wants to use for new credentials."
+    },
+    "rememberInfoDefaultGroupNotFound": {
+        "message": "Predvolená skupina bola vytvorená v pripojenej databáze.",
+        "description": "Info message shown when default group set cannot be found."
+    },
+    "rememberErrorCreatingNewGroup": {
+        "message": "Nové skupiny nie je možné vytvoriť.",
+        "description": "Error message shown when new groups cannot be created."
+    },
+    "rememberErrorPasswordNotChanged": {
+        "message": "Prihlasovacie údaje neboli aktualizované. Heslo sa nezmenilo.",
+        "description": "Error message shown when credential password is not changed."
+    },
+    "rememberErrorCannotSaveCredentials": {
+        "message": "Prihlasovacie údaje nie je možné uložiť ani aktualizovať.",
+        "description": "Error message shown when credentials cannot be saved or updated."
+    },
+    "rememberErrorDatabaseClosed": {
+        "message": "Prihlasovacie údaje nie je možné uložiť ani aktualizovať v zatvorenej databáze.",
+        "description": "Error message shown when credentials cannot be saved or updated and the database is closed."
+    },
+    "rememberCredentialsNotSaved": {
+        "message": "Operácia zrušená. Prihlasovacie údaje neboli aktualizované.",
+        "description": "Message shown when saving operation was cancelled."
+    },
+    "rememberCredentialsSaved": {
+        "message": "Nové prihlasovacie údaje s používateľským menom $1 boli uložené.",
+        "description": "Message shown when new credentials are saved."
+    },
+    "rememberCredentialsUpdated": {
+        "message": "Prihlasovacie údaje s používateľským menom $1 boli aktualizované.",
+        "description": "Message shown when new credentials are successfully updated."
+    },
+    "rememberCredentialsExists": {
+        "message": "Identické prihlasovacie údaje už existujú. Nie je čo aktualizovať.",
+        "description": "Message shown when new credentials already found in database."
+    },
+    "rememberEmptyUsername": {
+        "message": "(prázdne)",
+        "description": "Means an empty username."
+    },
+    "rememberNoPassword": {
+        "message": "Pred uložením prihlasovacích údajov vyplňte pole hesla.",
+        "description": "Message shown when no password is set when saving credentials."
+    },
+    "popupLoginText": {
+        "message": "Vyberte prihlasovacie údaje, ktoré chcete vložiť na stránku.",
+        "description": "A popup message shown when one or multiple credentials are present."
+    },
+    "popupFilterText": {
+        "message": "Filter:",
+        "description": "Text for login credentials quick filter."
+    },
+    "popupAuthText": {
+        "message": "Vyberte prihlasovacie údaje, s ktorými sa chcete prihlásiť.",
+        "description": "A popup message shown when doing HTTP Authentication with multiple credentials present."
+    },
+    "popupMultiplePasswordFields": {
+        "message": "Na tejto stránke sa našlo viac ako jedno pole hesla. Kliknite pravým tlačidlom na jedno z polí hesla a vyberte jednu z možností:",
+        "description": "A popup message shown when web page has multiple password fields."
+    },
+    "popupUsername": {
+        "message": "Používateľské meno:",
+        "description": "A username field name shown on credential update."
+    },
+    "popupButtonNew": {
+        "message": "Nové",
+        "description": "New button text in popup when updating credentials."
+    },
+    "popupButtonUpdate": {
+        "message": "Aktualizovať",
+        "description": "Update button text in popup when updating credentials."
+    },
+    "popupButtonCancel": {
+        "message": "Zrušiť",
+        "description": "Cancel button text in popup when updating credentials."
+    },
+    "popupButtonBack": {
+        "message": "Späť",
+        "description": "Back button text in popup when updating credentials."
+    },
+    "popupButtonIgnore": {
+        "message": "Pre túto stránku sa už nepýtať",
+        "description": "Ignore button text in popup or in notification when updating credentials."
+    },
+    "popupButtonClose": {
+        "message": "Zatvoriť",
+        "description": "Close button text in popup or in notification."
+    },
+    "popupButtonDismissHttpAuth": {
+        "message": "Zrušiť a zobraziť predvolené okno overenia",
+        "description": "Dismiss button text when in HTTP Authentication popup."
+    },
+    "optionsDefaultSettingsTitle": {
+        "message": "Predvolené nastavenia",
+        "description": "Default settings title for Getting Started page."
+    },
+    "optionsWelcomeTitle": {
+        "message": "KeePassXC-Browser",
+        "description": "Main card title for Getting Started page."
+    },
+    "optionsTitle": {
+        "message": "Nastavenia | KeePassXC-Browser",
+        "description": "Options page title."
+    },
+    "optionsGeneralSettingsTab": {
+        "message": "Všeobecné nastavenia",
+        "description": "General Settings tab text."
+    },
+    "optionsConnectedDatabasesTab": {
+        "message": "Pripojené databázy",
+        "description": "Connected Databases tab text."
+    },
+    "optionsCustomFieldsTab": {
+        "message": "Vlastné prihlasovacie polia",
+        "description": "Saved Custom Login Fields tab text."
+    },
+    "optionsSitePreferencesTab": {
+        "message": "Predvoľby stránok",
+        "description": "Site Preferences fields tab text."
+    },
+    "optionsAboutTab": {
+        "message": "O aplikácii",
+        "description": "About tab text."
+    },
+    "optionsMenuGeneral": {
+        "message": "Všeobecné",
+        "description": "General settings page header."
+    },
+    "optionsMenuConnectedDatabases": {
+        "message": "Pripojené databázy",
+        "description": "Connected Databases page header."
+    },
+    "optionsMenuCustomFields": {
+        "message": "Vlastné prihlasovacie polia",
+        "description": "Custom Login Fields page header."
+    },
+    "optionsMenuSitePreferences": {
+        "message": "Predvoľby stránok",
+        "description": "Site Preferences page header."
+    },
+    "optionsSitePreferencesSettings": {
+        "message": "Nastavenia",
+        "description": "Site Preferences settings button text."
+    },
+    "optionsMenuAbout": {
+        "message": "O aplikácii",
+        "description": "About page header."
+    },
+    "optionsConfigureShortcuts": {
+        "message": " Nastaviť klávesové skratky",
+        "description": "Keyboard shortcut button and title text."
+    },
+    "optionsButtonSave": {
+        "message": "Uložiť",
+        "description": "Save button text."
+    },
+    "optionsButtonReconnect": {
+        "message": "Znova pripojené",
+        "description": "Reconnect button text."
+    },
+    "optionsWebSocketError": {
+        "message": "Nemožno sa pripojiť k portu WebSocket",
+        "description": "Cannot connect to WebSocket port text."
+    },
+    "optionsNativeMessagingError": {
+        "message": "Nemožno sa pripojiť k keepassxc-proxy pomocou natívnych správ.",
+        "description": "Cannot connect to keepassxc-proxy using native messaging text."
+    },
+    "optionsButtonConnect": {
+        "message": "Pripojiť",
+        "description": "Connect button text."
+    },
+    "optionsButtonRemove": {
+        "message": "Odstrániť",
+        "description": "Remove button text."
+    },
+    "optionsButtonAdd": {
+        "message": "Pridať",
+        "description": "Add button text."
+    },
+    "optionsButtonEdit": {
+        "message": "Upraviť",
+        "description": "Edit button text."
+    },
+    "optionsButtonUpdate": {
+        "message": "Skontrolovať aktualizácie",
+        "description": "Check for updates button text."
+    },
+    "optionsButtonRemoveNow": {
+        "message": "Áno, odstrániť teraz",
+        "description": "Confirm button text when removing database key or Custom Login Fields."
+    },
+    "optionsButtonCancel": {
+        "message": "Zrušiť",
+        "description": "Cancel button text when removing database key or Custom Login Fields."
+    },
+    "optionsButtonReset": {
+        "message": "Obnoviť",
+        "description": "Reset button text for keyboard shortcuts."
+    },
+    "optionsButtonImport": {
+        "message": "Importovať nastavenia",
+        "description": "Import settings button text."
+    },
+    "optionsButtonExport": {
+        "message": "Exportovať nastavenia",
+        "description": "Export settings button text."
+    },
+    "optionsButtonResetSettings": {
+        "message": "Obnoviť všetky nastavenia",
+        "description": "Reset all settings button text."
+    },
+    "optionsLabelDefaultGroup": {
+        "message": "Predvolená skupina pre ukladanie nových hesiel:",
+        "description": "Default group options text."
+    },
+    "optionsDefaultGroupHelpText": {
+        "message": "Skupinu oddeľte lomkami, napríklad: Skupina/Podskupina.",
+        "description": "Default group help text."
+    },
+    "optionsLabelDefaultPasskeyGroup": {
+        "message": "Predvolená skupina pre ukladanie nových prístupových kľúčov:",
+        "description": "Default passkey group options text."
+    },
+    "optionsLabelDefaultGroupCheckboxText": {
+        "message": "Vždy sa opýtať, kam uložiť nové prihlasovacie údaje",
+        "description": "Default group checkbox help text."
+    },
+    "optionsLabelDefaultGroupCheckboxHelpText": {
+        "message": "Keď je povolené, vo vyskakovacom okne sa zobrazí zoznam skupín.",
+        "description": "Default checkbox explanation help text."
+    },
+    "optionsCheckboxUsePasswordGenerator": {
+        "message": "Aktivovať ikony generátora hesiel",
+        "description": "Activate password generator icons checkbox text."
+    },
+    "optionsCheckboxUsernameIcons": {
+        "message": "Aktivovať ikony polí používateľského mena",
+        "description": "Activate username field icons textbox text."
+    },
+    "optionsUseObserver": {
+        "message": "Použiť dynamickú detekciu vstupných polí",
+        "description": "Use dynamic input field detection checkbox text."
+    },
+    "optionsUseObserverHelpText": {
+        "message": "Užitočné pre stránky, ktoré používajú vyskakovacie okná alebo dynamické dialógy. Zakázaním tejto funkcie znížite zaťaženie CPU na pomalších počítačoch. Po zakázaní je možné prihlasovacie údaje vkladať iba pomocou klávesových skratiek, kontextového menu alebo vyskakovacieho okna rozšírenia.",
+        "description": "Use dynamic input field detection help text."
+    },
+    "optionsCheckboxOTPIcons": {
+        "message": "Aktivovať ikony polí 2FA/OTP",
+        "description": "Activate OTP field icons textbox text."
+    },
+    "optionsCheckboxAutoRetrieveCredentials": {
+        "message": "Automaticky získať prihlasovacie údaje",
+        "description": "Automatically retrieve credentials checkbox text."
+    },
+    "optionsCheckboxAutomaticReconnect": {
+        "message": "Automaticky sa znovu pripojiť ku KeePassXC",
+        "description": "Auto-reconnect checkbox text."
+    },
+    "optionsAutomaticReconnectWarning": {
+        "message": "Upozornenie! Táto funkcia je experimentálna. Používajte na vlastné riziko.",
+        "description": "Auto-reconnect warning message."
+    },
+    "optionsCheckboxAutoFillSingleEntry": {
+        "message": "Automaticky vyplniť položky s jedinými prihlasovacími údajmi",
+        "description": "Automatically fill-in single credential entry checkbox text."
+    },
+    "optionsCheckboxAutoFillRelevantCredential": {
+        "message": "Automaticky vyplniť relevantné položky prihlasovacích údajov",
+        "description": "Automatically fill-in relevant credential entry checkbox text."
+    },
+    "optionsCheckboxAutoFillSingleTotp": {
+        "message": "Automaticky vyplniť položky s jediným TOTP",
+        "description": "Automatically fill-in single TOTP entries checkbox text."
+    },
+    "optionsCheckboxAutoCompleteUsernames": {
+        "message": "Aktivovať automatické dopĺňanie pre polia používateľského mena",
+        "description": "Activate autocomplete for username fields checkbox text."
+    },
+    "optionsCheckboxShowGroupNameInAutocomplete": {
+        "message": "Zobraziť názov skupiny v zozname automatického dopĺňania, keď sú prihlasovacie údaje z rôznych skupín",
+        "description": "Show group name in autocomplete checkbox text."
+    },
+    "optionsCheckboxAutoSubmit": {
+        "message": "Automaticky odosielať prihlasovacie formuláre",
+        "description": "Auto-submit checkbox text."
+    },
+    "optionsAutoSubmitHelpText": {
+        "message": "Automaticky odošle vybrané prihlasovacie údaje. Toto je zakázané pri automatickom vyplnení jedinej položky.",
+        "description": "Auto-submit help text."
+    },
+    "optionsCheckboxShowNotifications": {
+        "message": "Zobrazovať oznámenia",
+        "description": "Show notifications checkbox text."
+    },
+    "optionsCheckboxUseMonochromeToolbarIcon": {
+        "message": "Použiť monochromatickú ikonu na paneli nástrojov",
+        "description": "Use monochrome toolbar icon checkbox text."
+    },
+    "optionsCheckboxUseCompactMode": {
+        "message": "Použiť kompaktný režim",
+        "description": "Whether the compact mode (legacy dropdown) should be enabled."
+    },
+    "optionsSaveDomainOnly": {
+        "message": "Uložiť iba doménu",
+        "description": "Save domain only checkbox text."
+    },
+    "optionsCheckboxShowLoginNotifications": {
+        "message": "Zobraziť na stránke banner, keď sa dajú do databázy uložiť nové prihlasovacie údaje",
+        "description": "Show login notifications checkbox text."
+    },
+    "optionsDefaultPasswordManager": {
+        "message": "Nastaviť ako predvoleného správcu hesiel",
+        "description": "Default password manager checkbox text."
+    },
+    "optionsDefaultPasswordManagerHelpText": {
+        "message": "Nastaví KeePassXC-Browser ako predvoleného správcu hesiel pre prehliadač.",
+        "description": "Default password manager help text."
+    },
+    "optionsRedirectAllowance": {
+        "message": "Počet povolených presmerovaní: $1",
+        "description": "Redirect allowance range input text."
+    },
+    "optionsRedirectAllowanceHelpText": {
+        "message": "Koľko presmerovaní je povolených, kým banner zmizne. Predvolená hodnota je 3. Maximum je nekonečno.",
+        "description": "Redirect allowance help text."
+    },
+    "optionsCheckboxAutoFillAndSend": {
+        "message": "Povoliť vyplnenie prihlasovacích údajov HTTP Basic Auth",
+        "description": "Allow filling HTTP Basic Auth credentials checkbox text."
+    },
+    "optionsConnectionMethod": {
+        "message": "Spôsob pripojenia",
+        "description": "Connection method selection text."
+    },
+    "optionsConnectionMethodHelpText": {
+        "message": "Ak je vo vašom prehliadači zablokovaná natívna komunikácia, môžete prepnúť na priame pripojenie WebSocket. Táto funkcia musí byť povolená na strane KeePassXC, aby fungovala. Vyžaduje to reštart prehliadača.",
+        "description": "Connection method help text."
+    },
+    "optionsConnectionMethodNativeMessaging": {
+        "message": "Natívna komunikácia",
+        "description": "Native messaging option for Connection method."
+    },
+    "optionsConnectionMethodWebSocket": {
+        "message": "WebSocket",
+        "description": "WebSocket option for Connection method."
+    },
+    "optionsDebugLogging": {
+        "message": "Ladenie",
+        "description": "Debug logging checkbox text."
+    },
+    "optionsDebugLoggingHelpText": {
+        "message": "Povoliť ladenie. Ďalšie správy konzoly budú viditeľné v skriptoch na pozadí aj v skriptoch obsahu.",
+        "description": "Debug logging help text."
+    },
+    "optionsRadioText": {
+        "message": "Skontrolovať aktualizácie KeePassXC:",
+        "description": "Text above radio buttons in the settings page."
+    },
+    "optionsRadioThreeDays": {
+        "message": "každé tri dni",
+        "description": "Radio button text."
+    },
+    "optionsRadioWeek": {
+        "message": "každý týždeň",
+        "description": "Radio button text."
+    },
+    "optionsRadioMonth": {
+        "message": "každý mesiac",
+        "description": "Radio button text."
+    },
+    "optionsRadioNever": {
+        "message": "nikdy",
+        "description": "Radio button text."
+    },
+    "optionsThemeSelectionHeader": {
+        "message": "Farebná téma",
+        "description": "Theme selection header text."
+    },
+    "optionsCredentialSortSelectionHeader": {
+        "message": "Zoradiť zodpovedajúce prihlasovacie údaje podľa",
+        "description": "Credential sort option header text."
+    },
+    "optionsThemeSelection": {
+        "message": "Vyberte farebnú tému",
+        "description": "Theme selection title text."
+    },
+    "optionsThemeSystem": {
+        "message": "Systémová",
+        "description": "System theme text."
+    },
+    "optionsThemeDark": {
+        "message": "Tmavá",
+        "description": "Dark theme text."
+    },
+    "optionsThemeLight": {
+        "message": "Svetlá",
+        "description": "Light theme text."
+    },
+    "optionsKeyboardShortcutsHeader": {
+        "message": "Klávesové skratky",
+        "description": "Keyboard shortcut header text."
+    },
+    "optionsUsePasswordGeneratorHelpText": {
+        "message": "Pridá ikonu do polí hesla na vygenerovanie nového hesla.",
+        "description": "Password Generator option help text."
+    },
+    "optionsUsePasswordGeneratorHelpTextSecond": {
+        "message": "Heslá generuje KeePassXC pomocou vášho profilu generovania hesiel.",
+        "description": "Password Generator option help text, second part."
+    },
+    "optionsPredefinedSiteList": {
+        "message": "Preddefinované stránky",
+        "description": "Predefined site list details button text."
+    },
+    "optionsUsePredefinedSites": {
+        "message": "Použiť preddefinované stránky pre kompatibilitu",
+        "description": "Use predefined sites checkbox text."
+    },
+    "optionsUsePredefinedSitesHelpText": {
+        "message": "Pridá bežné stránky s prihlasovacími formulármi iba s používateľským menom do predvolieb stránok.",
+        "description": "Use predefined sites option help text."
+    },
+    "optionsShowLoginFormIconHelpText": {
+        "message": "Pridá ikonu do polí používateľského mena na vyplnenie prihlasovacích údajov jedným kliknutím.",
+        "description": "Username field icon option help text."
+    },
+    "optionsShowOTPIconHelpText": {
+        "message": "Pridá ikonu do vstupných polí, ktoré sú rozpoznané ako OTP/2FA.",
+        "description": "OTP field icon option help text."
+    },
+    "optionsCheckboxHideTOTPIconsWithoutCredentials": {
+        "message": "Skryť ikony TOTP bez prihlasovacích údajov",
+        "description": "Hide TOTP icons without credentials checkbox text."
+    },
+    "optionsHideTOTPIconsWithoutCredentialsHelpText": {
+        "message": "Ak nie sú nájdené prihlasovacie údaje s TOTP, ikony sú skryté. Vypnutie tejto voľby vždy zobrazí ikonu.",
+        "description": "Hide TOTP icons without credentials help text."
+    },
+    "optionsHideIconsAlertText": {
+        "message": "Ikony môžete v prípade potreby skryť aj ručne pomocou shift+kliknutie.",
+        "description": "Hide icons alert text text."
+    },
+    "optionsAutoRetrieveCredentialsHelpText": {
+        "message": "KeePassXC-Browser okamžite získa prihlasovacie údaje, keď sa aktivuje karta.",
+        "description": "Auto-Retrive Credentials option help text."
+    },
+    "optionsAutomaticReconnectHelpText": {
+        "message": "Automaticky sa znovu pripojí ku KeePassXC, keď je rozpoznané.",
+        "description": "Auto-reconnect option help text."
+    },
+    "optionsAutoFillSingleEntryHelpText": {
+        "message": "Nechať KeePassXC-Browser automaticky vyplniť prihlasovacie údaje, ak získa iba jeden záznam.",
+        "description": "Auto-Fill Single Entry option help text."
+    },
+    "optionsAutoFillRelevantCredentialHelpText": {
+        "message": "Automaticky vyplniť príslušné prihlasovacie údaje, ak je potrebné druhé vyplnenie.",
+        "description": "Auto-Fill Relevant Credential option help text."
+    },
+    "optionsAutoFillSingleEntryWarning": {
+        "message": "Upozornenie! Používanie automatického vyplnenia nie je bezpečné. Používajte na vlastné riziko. KeePassXC-Browser sa automaticky pokúša rozpoznať prihlasovacie polia. Môžu však byť rozpoznané nesprávne, čo môže viesť k vyplneniu citlivých údajov do nebezpečných vstupných polí.",
+        "description": "Auto-Fill Single Entry warning text."
+    },
+    "optionsAutoFillSingleTotpHelpText": {
+        "message": "Nechať KeePassXC-Browser automaticky vyplniť polia TOTP, ak získa iba jeden záznam.",
+        "description": "Auto-Fill Single TOTP field option help text."
+    },
+    "optionsAutocompleteUsernamesHelpText": {
+        "message": "Zobraziť rozbaľovací zoznam obsahujúci dostupné prihlasovacie údaje pre všetky polia používateľského mena na stránke.",
+        "description": "Autocomplete Usernames option help text."
+    },
+    "optionsShowGroupNameInAutocompleteHelpText": {
+        "message": "Keď sú prihlasovacie údaje získané z rôznych skupín, zobrazí sa názov skupiny. Ovplyvňuje iba kompaktný režim.",
+        "description": "Show group name in autocomplete help text."
+    },
+    "optionsShowNotificationsHelpText": {
+        "message": "Zobrazovať oznámenia o chybách a keď sa vyžaduje interakcia používateľa.",
+        "description": "Show notifications option help text."
+    },
+    "optionsUseMonochromeToolbarIconHelpText": {
+        "message": "Použiť monochromatickú ikonu s farebnými odznakmi na paneli nástrojov, ktorá sa prispôsobuje svetlej/tmavej téme prehliadača.",
+        "description": "Use monochrome toolbar icon option help text."
+    },
+    "optionsUseCompactModeHelpText": {
+        "message": "Použiť kompaktnú verziu rozbaľovacieho zoznamu na výber prihlasovacích údajov.",
+        "description": "Use compact (legacy) mode help text."
+    },
+    "optionsSaveDomainOnlyHelpText": {
+        "message": "Pri ukladaní nových prihlasovacích údajov uložiť iba doménu namiesto celej URL.",
+        "description": "Save domain only option help text."
+    },
+    "optionsSaveDomainOnlyCustomLoginHelpText": {
+        "message": "Pri ukladaní nových vlastných prihlasovacích polí uložiť iba doménu namiesto celej URL.",
+        "description": "Save domain only option help text."
+    },
+    "optionsDownloadFaviconAfterSave": {
+        "message": "Stiahnuť ikonu stránky po uložení",
+        "description": "Download favicon after save checkbox label text."
+    },
+    "optionsDownloadFaviconAfterSaveHelpText": {
+        "message": "Ikona stránky sa automaticky stiahne pre nové prihlasovacie údaje.",
+        "description": "Download favicon after save help text."
+    },
+    "optionsAutoFillAndSendHelpText": {
+        "message": "Ak sa nájdu prihlasovacie údaje pre stránku a typ prihlásenia je požiadavka HTTP Basic Auth, KeePassXC-Browser sa pokúsi automaticky prihlásiť pomocou prvých poskytnutých prihlasovacích údajov. Ak je k dispozícii viacero prihlasovacích údajov, na výber správnych môžete použiť vyskakovacie okno rozšírenia. Aj keď je táto funkcia povolená, stále je možné zadať prihlásenie HTTP Basic Auth ručne.",
+        "description": "Auto-Fill And Send option help text."
+    },
+    "optionsAutoFillAndSendHelpTextSecond": {
+        "message": "Dialóg HTTP Basic Auth vyzerá takto:",
+        "description": "HTTP Basic Auth image help text."
+    },
+    "optionsClearCredentialsTimeout": {
+        "message": "Vymazať prihlasovacie údaje z neaktívnych kariet po (sekundy, 0 – 3600).",
+        "description": "Clear credentials label text."
+    },
+    "optionsClearCredentialsTimeoutHelpText": {
+        "message": "Prihlasovacie údaje sa po uplynutí časového limitu vymažú z kariet na pozadí a oprávnenia pre tieto stránky sa budú vyžadovať znova.",
+        "description": "Clear credentials timeout help text."
+    },
+    "optionsWebSocketPort": {
+        "message": "Port WebSocket (predvolene: 7580)",
+        "description": "WebSocket port"
+    },
+    "optionsIncorrectWebSocketPort": {
+        "message": "Nesprávny port WebSocket",
+        "description": "Incorrect WebSocket port text."
+    },
+    "optionsVersionInfoText": {
+        "message": "KeePassXC-Browser potrebuje na získanie prihlasovacích údajov KeePassXC.",
+        "description": "Settings page version info text."
+    },
+    "optionsVersionDownload": {
+        "message": "Najnovšiu stabilnú verziu si môžete stiahnuť z $1",
+        "description": "Settings page download link."
+    },
+    "optionsVersionRunning": {
+        "message": "Používate verziu KeePassXC: $1",
+        "description": "Settings page info text of user's KeePassXC version."
+    },
+    "optionsLatestVersion": {
+        "message": "Najnovšia dostupná verzia KeePassXC: $1",
+        "description": "Settings page info text about the latest KeePassXC version."
+    },
+    "optionsKeePassXCVersionRequired": {
+        "message": "Vyžaduje verziu KeePassXC: $1",
+        "description": "KeePassXC version requirement text."
+    },
+    "optionsMinimumKeePassXCVersionRequired": {
+        "message": "Rozšírenie vyžaduje verziu KeePassXC: $1. Staršie verzie môžu spôsobiť nežiaduce správanie.",
+        "description": "KeePassXC minimum version requirement text."
+    },
+    "optionsDefault": {
+        "message": "Predvolené: $1",
+        "description": "Default setting text."
+    },
+    "optionsInfinite": {
+        "message": "Nekonečno: $1",
+        "description": "Infinite setting text."
+    },
+    "optionsRecommended": {
+        "message": "Odporúčané: $1",
+        "description": "Recommended setting text."
+    },
+    "optionsShortcutsSuccess": {
+        "message": "Skratka pre $1 bola úspešne zmenená.",
+        "description": "Message for successful keyboard shortcut change."
+    },
+    "optionsShortcutsInfo": {
+        "message": "Skratka pre $1 bola obnovená.",
+        "description": "Info message for changing keyboard shortcuts."
+    },
+    "optionsShortcutsDanger": {
+        "message": "Chyba: Skratka pre $1 nebola zmenená!",
+        "description": "Error message for changing keyboard shortcuts."
+    },
+    "optionsImportExportSettings": {
+        "message": "Import/Export nastavení",
+        "description": "Settings page header text for import/export."
+    },
+    "optionsImportSettingsDialogTitle": {
+        "message": "Importovať nastavenia z externého súboru?",
+        "description": "Import settings confirmation dialog title text."
+    },
+    "optionsImportSettingsDialogText": {
+        "message": "Aktuálne nastavenia budú prepísané. Naozaj chcete importovať súbor nastavení?",
+        "description": "Import settings confirmation dialog help text."
+    },
+    "optionsResetSettingsDialogText": {
+        "message": "Všetky nastavenia budú obnovené na predvolené hodnoty. Ste si istí?",
+        "description": "Reset all settings dialog text."
+    },
+    "optionsConnectedDatabasesText": {
+        "message": "Databázy pripojené ku KeePassXC-Browser.",
+        "description": "Info text about connected databases."
+    },
+    "optionsConnectedDatabasesNotFound": {
+        "message": "Nenašli sa žiadne pripojené databázy.",
+        "description": "Shown in the connected databases table when there is no connected databases."
+    },
+    "optionsDatabasesRemoveIdentifier": {
+        "message": "Odstrániť identifikátor zo zoznamu databáz?",
+        "description": "Confirmation text when removing database from the list."
+    },
+    "optionsDatabasesRemoveIdentifierConfirmFirst": {
+        "message": "Naozaj chcete odstrániť nasledujúci identifikátor zo zoznamu databáz: $1?",
+        "description": "Confirmation text when removing database from the list."
+    },
+    "optionsDatabasesRemoveIdentifierConfirmSecond": {
+        "message": "Svoju databázu môžete kedykoľvek znovu pripojiť.",
+        "description": "Confirmation text when removing database from the list, second part."
+    },
+    "optionsDatabaseIdentifier": {
+        "message": "Identifikátor",
+        "description": "Database list column title."
+    },
+    "optionsDatabaseKey": {
+        "message": "Kľúč",
+        "description": "Database list column title."
+    },
+    "optionsDatabaseLastUsed": {
+        "message": "Naposledy použité",
+        "description": "Database list column title."
+    },
+    "optionsDatabaseCreated": {
+        "message": "Vytvorené",
+        "description": "Database list column title."
+    },
+    "optionsDatabaseDelete": {
+        "message": "Vymazať",
+        "description": "Database list column title."
+    },
+    "optionsColumnPageURL": {
+        "message": "URL stránky",
+        "description": "Site Preferences list column title."
+    },
+    "optionsColumnFeatures": {
+        "message": "Funkcie",
+        "description": "Site Preferences list column title."
+    },
+    "optionsColumnUsernameOnly": {
+        "message": "Rozpoznávanie iba používateľského mena",
+        "description": "Site Preferences list column title."
+    },
+    "optionsColumnImprovedInputFieldDetection": {
+        "message": "Vylepšená detekcia vstupných polí",
+        "description": "Improved Input Field Detection column text."
+    },
+    "optionsColumnAllowIframes": {
+        "message": "Povoliť cross-origin iframy",
+        "description": "Allow iframes column text."
+    },
+    "optionsColumnDelete": {
+        "message": "Vymazať",
+        "description": "Site Preferences list column title."
+    },
+    "optionsSelectionNothing": {
+        "message": "Povoliť všetky funkcie",
+        "description": "Site Preferences option selection."
+    },
+    "optionsSelectionNormal": {
+        "message": "Zakázať nové/upravené prihlasovacie údaje",
+        "description": "Site Preferences option selection."
+    },
+    "optionsSelectionAutoSubmit": {
+        "message": "Zakázať automatické odoslanie",
+        "description": "Site Preferences option selection."
+    },
+    "optionsSelectionPasskeys": {
+        "message": "Zakázať prístupové kľúče",
+        "description": "Site Preferences option selection."
+    },
+    "optionsSelectionFull": {
+        "message": "Zakázať všetky funkcie",
+        "description": "Site Preferences option selection."
+    },
+    "optionsSortByTitle": {
+        "message": "Názov",
+        "description": "Sort matching credentials by title option selection."
+    },
+    "optionsSortByUsername": {
+        "message": "Používateľské meno",
+        "description": "Sort matching credentials by username option selection."
+    },
+    "optionsSortByGroupAndTitle": {
+        "message": "Skupina a názov",
+        "description": "Sort matching credentials by group and title option selection."
+    },
+    "optionsSortByGroupAndUsername": {
+        "message": "Skupina a používateľské meno",
+        "description": "Sort matching credentials by group and username option selection."
+    },
+    "optionsFillSortPriority": {
+        "message": "Zoradiť prihlasovacie údaje po vyplnení podľa",
+        "description": ""
+    },
+    "optionsFillSortPriorityHelpText": {
+        "message": "Keď je vybraná možnosť Najprv relevantné prihlasovacie údaje, prihlasovacie údaje pre predtým vyplnené prihlásenie sa nastavia ako prvé v zozname ponuky automatického dopĺňania.",
+        "description": "Help text for Sort credentials after fill."
+    },
+    "optionsFillSortPriorityTotp": {
+        "message": "Zoradiť prihlasovacie údaje po vyplnení pre TOTP podľa",
+        "description": ""
+    },
+    "optionsFillSortPriorityTotpHelpText": {
+        "message": "Keď je vybraná možnosť Najprv relevantné prihlasovacie údaje, TOTP pre predtým vyplnené prihlásenie sa nastaví ako prvé v zozname ponuky automatického dopĺňania.",
+        "description": "Help text for Sort credentials after fill for TOTP."
+    },
+    "optionsFillSortByMatchingCredentials": {
+        "message": "Nastavenie zodpovedajúcich prihlasovacích údajov",
+        "description": "Default option for Sort after fill. Respects the Matching Credentials sorting setting."
+    },
+    "optionsFillSortByRelevantEntry": {
+        "message": "Najprv relevantné prihlasovacie údaje",
+        "description": "Relevant credential first option for Sort after fill."
+    },
+    "optionsCustomFieldsNotFound": {
+        "message": "Nenašli sa žiadne uložené vlastné prihlasovacie polia.",
+        "description": "Shown when no saved custom credentials are saved."
+    },
+    "optionsCustomFieldsTableCaption": {
+        "message": "Uložené vlastné prihlasovacie polia môžete spravovať pomocou tabuľky.",
+        "description": "Table caption of Custom Login Fields page."
+    },
+    "optionsCustomFieldsTabHelpTextFirst": {
+        "message": "Ak KeePassXC-Browser rozpozná nesprávne prihlasovacie polia, môžete správne polia určiť sami.",
+        "description": "Saved Custom Login Fields info text, first part."
+    },
+    "optionsCustomFieldsTabHelpTextSecond": {
+        "message": "Prejdite na stránku a kliknite na ikonu KeePassXC-Browser, potom vyberte ",
+        "description": "Saved Custom Login Fields info text, second part."
+    },
+    "optionsCustomFieldsTabHelpTextThird": {
+        "message": "Na tejto stránke môžete spravovať uložené vlastné prihlasovacie polia.",
+        "description": "Saved Custom Login Fields info text, third part."
+    },
+    "optionsCustomFieldsRemove": {
+        "message": "Odstrániť uložené vlastné prihlasovacie polia?",
+        "description": "Confirmation text when removing saved Custom Login Fields."
+    },
+    "optionsCustomFieldsConfirmation": {
+        "message": "Naozaj chcete odstrániť uložené vlastné prihlasovacie polia na stránke: $1",
+        "description": "Confirmation text when removing saved Custom Login Fields."
+    },
+    "optionsCustomFieldsConfirmationHelpText": {
+        "message": "KeePassXC-Browser pri ďalšej návšteve tejto stránky automaticky rozpozná prihlasovacie polia.",
+        "description": "Part of confirmation text when removing saved Custom Login Fields."
+    },
+    "optionsSitePreferencesNotFound": {
+        "message": "Nenašli sa žiadne predvoľby stránok.",
+        "description": "Shown when no Site Preferences are saved."
+    },
+    "optionsSitePreferencesRemove": {
+        "message": "Odstrániť stránku?",
+        "description": "Confirmation text when removing ignored sites from the list."
+    },
+    "optionsSitePreferencesTabHelpTextFirst": {
+        "message": "So stránkami na tejto stránke sú spojené špeciálne metódy spracovania.",
+        "description": "Site Preferences info text, first part."
+    },
+    "optionsSitePreferencesTabHelpTextSecond": {
+        "message": "Ak chcete ignorovať nové/upravené prihlasovacie údaje na konkrétnej stránke, pridajte ich nižšie alebo pri použití banneru prihlasovacích údajov na stránke vyberte <em>Pre túto stránku sa už nepýtať</em>.",
+        "description": "Site Preferences info text, second part."
+    },
+    "optionsSitePreferencesTabHelpTextThird": {
+        "message": "Ak je stránka úplne ignorovaná (je vybraná možnosť <em>Zakázať všetky funkcie</em>), plugin pri návšteve tejto stránky nič neurobí.",
+        "description": "Site Preferences info text, third part."
+    },
+    "optionsSitePreferencesTabHelpTextFourth": {
+        "message": "Rozpoznávanie iba používateľského mena umožňuje KeePassXC-Browser vyplniť prihlasovacie údaje na webových stránkach so samostatnými stránkami pre používateľské meno a heslo.",
+        "description": "Site Preferences info text, fourth part."
+    },
+    "optionsSitePreferencesImprovedInputFieldDetectionHelpText": {
+        "message": "Vylepšená detekcia vstupných polí umožňuje podrobnejšiu dynamickú detekciu vstupných polí. Môže však ovplyvniť výkon stránky. Používajte opatrne.",
+        "description": "Improved Input Field Detection help text."
+    },
+    "optionsSitePreferencesAllowIframesHelpText": {
+        "message": "Povolenie cross-origin iframov umožní získavanie prihlasovacích údajov pre iframy z inej domény. Používajte na vlastné riziko.",
+        "description": "Allow Cross-Origin iframes help text."
+    },
+    "optionsSitePreferencesManualAddText": {
+        "message": "Pridať URL manuálne",
+        "description": "Label for adding site manually on Site Preferences tab."
+    },
+    "optionsSitePreferencesManualAddHelp": {
+        "message": "URL musí začínať buď <code>https://</code>, <code>http://</code>, <code>file://</code> alebo <code>ftp://</code> a musí mať aspoň 5 znakov.",
+        "description": "Help text for adding site manually on Site Preferences tab."
+    },
+    "optionsSitePreferencesConfirmation": {
+        "message": "Naozaj chcete odstrániť zadanú stránku zo zoznamu: $1",
+        "description": "Confirmation text when removing site from Site Preferences."
+    },
+    "optionsSitePreferencesConfirmationHelpText": {
+        "message": "KeePassXC-Browser povolí pre túto stránku všetky funkcie a odstráni rozpoznávanie iba používateľského mena.",
+        "description": "Part of confirmation text when removing Site Preferences."
+    },
+    "optionsSitePreferencesTableCaption": {
+        "message": "Uložené predvoľby stránok môžete spravovať pomocou tabuľky.",
+        "description": "Table caption of Site Preferences page."
+    },
+    "optionsSitePreferencesSelect": {
+        "message": "Možnosť ignorovať funkcie rozšírenia pre stránku.",
+        "description": "Title text of select element in Site Preferences."
+    },
+    "optionsAboutChrome": {
+        "message": "Navštívte KeePassXC-Browser v obchode Chrome Web Store.",
+        "description": "About page link to Chrome Web Store."
+    },
+    "optionsAboutMozilla": {
+        "message": "Navštívte KeePassXC-Browser v adresári doplnkov Mozilla.",
+        "description": "About page link to AMO."
+    },
+    "optionsAboutEdge": {
+        "message": "Navštívte KeePassXC-Browser na stránke doplnkov Edge.",
+        "description": "About page link to Edge Add-ons page."
+    },
+    "optionsAboutGitHub": {
+        "message": "Navštívte KeePassXC-Browser na stránke GitHub.",
+        "description": "About page link to GitHub."
+    },
+    "optionsAboutExtensionVersion": {
+        "message": "Verzia KeePassXC-Browser: $1",
+        "description": "About page text of extension version."
+    },
+    "optionsAboutKeePassXCVersion": {
+        "message": "Verzia KeePassXC: $1",
+        "description": "About page text of KeePassXC version."
+    },
+    "optionsAboutContributors": {
+        "message": "Prispievatelia",
+        "description": "About page text of contributors."
+    },
+    "optionsAboutLicenses": {
+        "message": "Licencie",
+        "description": "About page text of licenses."
+    },
+    "optionsAboutReportBugs": {
+        "message": "Nahlásiť chyby",
+        "description": "About page text of reporting bugs."
+    },
+    "optionsAboutCreateNewIssue": {
+        "message": "Vytvoriť nový problém na stránke GitHub.",
+        "description": "Link text for creating a new issue."
+    },
+    "optionsAboutDebugInfo": {
+        "message": "Môžete použiť nasledujúce informácie o ladení",
+        "description": "Debug info text."
+    },
+    "optionsAboutSupporters": {
+        "message": "Podporovatelia",
+        "description": "Supporters label text."
+    },
+    "optionsErrorInvalidValue": {
+        "message": "Neplatná hodnota. Skontrolujte vstup.",
+        "description": "Error shown when input field has an incorrect value."
+    },
+    "optionsErrorInvalidURL": {
+        "message": "Neplatná URL. Skontrolujte vstup.",
+        "description": "Error shown when input field has an incorrect URL."
+    },
+    "optionsErrorValueExists": {
+        "message": "Hodnota už v zozname existuje.",
+        "description": "Error shown when trying to add a duplicate value to the list."
+    },
+    "optionsUserInterfaceTitle": {
+        "message": "Používateľské rozhranie",
+        "description": "User interface title in settings page"
+    },
+    "optionsFillingCredentialsTitle": {
+        "message": "Vyplňovanie prihlasovacích údajov",
+        "description": "Filling credentials title in settings page"
+    },
+    "optionsSavingCredentialsTitle": {
+        "message": "Ukladanie prihlasovacích údajov",
+        "description": "Saving credentials title in settings page"
+    },
+    "optionsUpdatesTitle": {
+        "message": "Aktualizácie",
+        "description": "Updates title in settings page"
+    },
+    "optionsAdvancedSettingsTitle": {
+        "message": "Rozšírené nastavenia",
+        "description": "Advanced settings title in settings page"
+    },
+    "optionsExtensionTitle": {
+        "message": "Rozšírenie",
+        "description": "Extension title in settings page"
+    },
+    "optionsPasskeysTitle": {
+        "message": "Prístupové kľúče",
+        "description": "Passkeys settings title in settings page."
+    },
+    "optionsPasskeysEnable": {
+        "message": "Povoliť prístupové kľúče",
+        "description": "Enabled passkeys option text."
+    },
+    "optionsPasskeysEnableHelpText": {
+        "message": "Povoliť podporu pre Web Authentication.",
+        "description": "Passkeys option help text."
+    },
+    "optionsPermissionsPolicyObjectWarning": {
+        "message": "API objektu Permissions Policy je v prehliadači zakázané. Passkeys nebudú na niektorých stránkach fungovať.",
+        "description": "Passkeys settings warning text. \"Permissions Policy object API\" probably better not to translate (for unambiguous identification)"
+    },
+    "optionsPermissionsPolicyObjectWarningLink": {
+        "message": "Informácia o zmenách nastavení.",
+        "description": "\"Settings change information\" link to website"
+    },
+    "optionsPasskeysEnableFallback": {
+        "message": "Povoliť záložné prístupové kľúče",
+        "description": "Enabled passkeys fallback option text."
+    },
+    "optionsPasskeysEnableFallbackHelpText": {
+        "message": "Keď je povolené, neúspešná alebo zrušená požiadavka na KeePassXC spustí internú požiadavku na prístupové kľúče prehliadača. Ak je zakázané, vyžaduje sa pripojenie ku KeePassXC a zrušená požiadavka zlyhá. Predvolené: povolené.",
+        "description": "Passkeys fallback option help text."
+    },
+    "openNewTab": {
+        "message": "Otvorí novú kartu",
+        "description": "Title attribute text."
+    },
+    "httpAuthDialog": {
+        "message": "Dialóg Základné HTTP overenie",
+        "description": "Options page HTTP Basic Auth dialog text"
+    },
+    "autocompleteSubmitMessage": {
+        "message": "Váš výber bude automaticky odoslaný",
+        "description": "Message shown at the bottom of autocomplete menu."
+    },
+    "lockDatabase": {
+        "message": "Uzamknúť databázu",
+        "description": "Lock database button title text."
+    },
+    "welcomeText": {
+        "message": "Vitajte v KeePassXC-Browser!",
+        "description": "Main title of Getting Started page."
+    },
+    "documentationGettingStarted": {
+        "message": "Naša príručka Začíname vám pomôže rýchlo začať.",
+        "description": "Getting Started document text."
+    },
+    "documentationUserGuide": {
+        "message": "Hľadáte podrobnejšiu dokumentáciu? Naša používateľská príručka vám pomôže.",
+        "description": "User Guide text."
+    },
+    "documentationTroubleshootingGuide": {
+        "message": "Potrebujete pomoc s riešením problémov s integráciou do prehliadača? Pozrite si príručku riešenia problémov.",
+        "description": "Troubleshooting Guide text."
+    },
+    "gettingStartedWelcomeText": {
+        "message": "Vitajte v KeePassXC-Browser, oficiálnom rozšírení prehliadača pre KeePassXC.",
+        "description": "Welcome to KeePassXC-Browser, the official browser extension for KeePassXC."
+    },
+    "gettingStartedSecondWelcomeText": {
+        "message": "Prejdite si predvolené nastavenia a skontrolujte všetky preferované možnosti.",
+        "description": "Please go through the default settings and check all your preferred options."
+    },
+    "gettingStartedNewUser": {
+        "message": "Ste nový používateľ? Pozrite si odkazy na našu dokumentáciu.",
+        "description": "Are you a new user? Check links to our documentation."
+    }
+}

@@ -252,8 +252,8 @@
         "description": "Context is not secure."
     },
     "errorMessageCannotUseReferences": {
-        "message": "Gebruikersnaam of wachtwoord mag geen referenties bevatten.",
-        "description": "Username or password cannot contain references."
+        "message": "Gebruikersnaam, wachtwoord of URL mogen geen verwijzingen bevatten.",
+        "description": "Username, password or URL cannot contain references."
     },
     "errorNotConnected": {
         "message": "Niet verbonden met KeePassXC.",
@@ -726,6 +726,18 @@
         "message": "Opslaan",
         "description": "Save button text."
     },
+    "optionsButtonReconnect": {
+        "message": "Opnieuw verbinding maken",
+        "description": "Reconnect button text."
+    },
+    "optionsWebSocketError": {
+        "message": "Kan geen verbinding maken met WebSocket-poort.",
+        "description": "Cannot connect to WebSocket port text."
+    },
+    "optionsNativeMessagingError": {
+        "message": "Kan geen verbinding maken met keepassxc-proxy met behulp van native messaging.",
+        "description": "Cannot connect to keepassxc-proxy using native messaging text."
+    },
     "optionsButtonConnect": {
         "message": "Verbinden",
         "description": "Connect button text."
@@ -990,6 +1002,14 @@
         "message": "Voegt een pictogram toe aan invoervelden die worden herkend als OTP/2FA",
         "description": "OTP field icon option help text."
     },
+    "optionsCheckboxHideTOTPIconsWithoutCredentials": {
+        "message": "TOTP-pictogrammen zonder inloggegevens verbergen",
+        "description": "Hide TOTP icons without credentials checkbox text."
+    },
+    "optionsHideTOTPIconsWithoutCredentialsHelpText": {
+        "message": "Als er geen inloggegevens met TOTP worden gevonden, wordt het pictogram verborgen. Als u de optie uitschakelt, wordt het pictogram altijd weergegeven.",
+        "description": "Hide TOTP icons without credentials help text."
+    },
     "optionsHideIconsAlertText": {
         "message": "Je kunt pictogrammen wanneer dat nodig is ook handmatig verbergen met shift + klik.",
         "description": "Hide icons alert text text."
@@ -1069,6 +1089,14 @@
     "optionsClearCredentialsTimeoutHelpText": {
         "message": "Inloggegevens worden na de time-out van de achtergrondtabbladen gewist en de rechten van die pagina's worden opnieuw gevraagd.",
         "description": "Clear credentials timeout help text."
+    },
+    "optionsWebSocketPort": {
+        "message": "WebSocket-poort (standaard: 7580)",
+        "description": "WebSocket port"
+    },
+    "optionsIncorrectWebSocketPort": {
+        "message": "Onjuiste WebSocket-poort.",
+        "description": "Incorrect WebSocket port text."
     },
     "optionsVersionInfoText": {
         "message": "KeePassXC-Browser heeft KeePassXC nodig om inloggegevens op te halen.",
@@ -1441,6 +1469,14 @@
     "optionsPasskeysEnableHelpText": {
         "message": "Ondersteuning voor Web Authentication inschakelen.",
         "description": "Passkeys option help text."
+    },
+    "optionsPermissionsPolicyObjectWarning": {
+        "message": "Permissions Policy object API is uitgeschakeld in uw browser. Passleutels zullen op sommige websites niet werken.",
+        "description": "Passkeys settings warning text. \"Permissions Policy object API\" probably better not to translate (for unambiguous identification)"
+    },
+    "optionsPermissionsPolicyObjectWarningLink": {
+        "message": "Informatie over wijzigingen in de instellingen.",
+        "description": "\"Settings change information\" link to website"
     },
     "optionsPasskeysEnableFallback": {
         "message": "Passkey-terugval inschakelen",

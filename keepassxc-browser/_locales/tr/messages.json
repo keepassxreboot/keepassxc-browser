@@ -252,8 +252,8 @@
         "description": "Context is not secure."
     },
     "errorMessageCannotUseReferences": {
-        "message": "Kullanıcı adında veya parolada başvurular bulunamaz.",
-        "description": "Username or password cannot contain references."
+        "message": "Kullanıcı adı, parola veya adres alanlarında ilişkili bilgi bulunamaz.",
+        "description": "Username, password or URL cannot contain references."
     },
     "errorNotConnected": {
         "message": "KeePassXC ile bağlantı kurulmamış.",
@@ -726,6 +726,18 @@
         "message": "Kaydet",
         "description": "Save button text."
     },
+    "optionsButtonReconnect": {
+        "message": "Yeniden bağlan",
+        "description": "Reconnect button text."
+    },
+    "optionsWebSocketError": {
+        "message": "WebSocket bağlantı noktasına bağlanılamadı.",
+        "description": "Cannot connect to WebSocket port text."
+    },
+    "optionsNativeMessagingError": {
+        "message": "Doğal iletişim ile keepasxc-proxy ile bağlantı kurulamadı.",
+        "description": "Cannot connect to keepassxc-proxy using native messaging text."
+    },
     "optionsButtonConnect": {
         "message": "Bağlan",
         "description": "Connect button text."
@@ -990,6 +1002,14 @@
         "message": "OTP/2FA olarak algılanan giriş alanlarına bir simge ekler.",
         "description": "OTP field icon option help text."
     },
+    "optionsCheckboxHideTOTPIconsWithoutCredentials": {
+        "message": "Kimlik doğrulama bilgileri yoksa tek kullanımlık parola simgesi gizlensin",
+        "description": "Hide TOTP icons without credentials checkbox text."
+    },
+    "optionsHideTOTPIconsWithoutCredentialsHelpText": {
+        "message": "Tek kullanımlık parola için herhangi bir kimlik doğrulama bilgisi bulunamazsa, simge gizlenir. Kapatıldığında simge her zaman görüntülenir.",
+        "description": "Hide TOTP icons without credentials help text."
+    },
     "optionsHideIconsAlertText": {
         "message": "Shift+Tıklama ile gerektiğinde simgeleri el ile de gizleyebilirsiniz.",
         "description": "Hide icons alert text text."
@@ -1069,6 +1089,14 @@
     "optionsClearCredentialsTimeoutHelpText": {
         "message": "Kimlik doğrulama bilgileri belirtilen sürenin sonunda| arka plandaki sekmelerden temizlenir ve bu sayfalar için yeniden sorulur.",
         "description": "Clear credentials timeout help text."
+    },
+    "optionsWebSocketPort": {
+        "message": "WebSocker bağlantı noktası (varsayılan: 7580)",
+        "description": "WebSocket port"
+    },
+    "optionsIncorrectWebSocketPort": {
+        "message": "WebSocket bağlantı noktası yanlış.",
+        "description": "Incorrect WebSocket port text."
     },
     "optionsVersionInfoText": {
         "message": "KeePassXC-Browser, kimlik doğrulama bilgilerini almak için KeePassXC uygulamasına gerek duyar.",
@@ -1441,6 +1469,14 @@
     "optionsPasskeysEnableHelpText": {
         "message": "İnternet kimlik doğrulaması desteği kullanılsın.",
         "description": "Passkeys option help text."
+    },
+    "optionsPermissionsPolicyObjectWarning": {
+        "message": "Tarayıcınızda Permissions Policy nesnesi API uygulaması kullanımdan kaldırılmış. Bazı sitelerde geçiş anahtarı özelliği çalışmayacak.",
+        "description": "Passkeys settings warning text. \"Permissions Policy object API\" probably better not to translate (for unambiguous identification)"
+    },
+    "optionsPermissionsPolicyObjectWarningLink": {
+        "message": "Ayar değişikliği bilgileri.",
+        "description": "\"Settings change information\" link to website"
     },
     "optionsPasskeysEnableFallback": {
         "message": "Varsayılan geçiş anahtarları kullanılsın",
