@@ -108,9 +108,9 @@ kpxcObserverHelper.initObserver = async function() {
             kpxcObserverHelper.cacheStyle(mut, styleMutations, mutations.length);
 
             if (mut.type === 'childList') {
-                if (mut.addedNodes.length > 0) {
-                    addedNodes.add(mut.target);
-                }
+                mut.addedNodes.forEach(function (node) {
+                    addedNodes.add(node);
+                });
                 nodesRemoved = mut.removedNodes?.length > 0;
             } else if (mut.type === 'attributes' && (mut.attributeName === 'class' || mut.attributeName === 'style')) {
                 // Only accept targets with forms
