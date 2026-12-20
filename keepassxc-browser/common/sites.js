@@ -182,7 +182,7 @@ kpxcSites.totpExceptionFound = function(field) {
             'https://login.microsoftonline.com',
             'https://outlook.live.com'
         ].includes(document.location.origin)
-        && field.getAttribute('aria-describedby').includes('validationMessage')) {
+        && field.getAttribute('aria-describedby')?.includes('validationMessage')) {
         return true;
     }
 
