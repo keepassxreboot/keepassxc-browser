@@ -1,3 +1,7 @@
+1.10.5.1 (2026-12-21)
+=========================
+- Fix performance issues [#3234]
+
 1.10.5 (2026-12-19)
 =========================
 - Add site exceptions for gmx.net and web.de [#3118]
