@@ -132,29 +132,23 @@ const matchWithRegex = function(sitePart, currentPart, hostnameUsed = false) {
         return true;
     }
 
-    // If second part is just host with wildcard at the start
+    const isSitePartEmpty = sitePart === '/';
+    const isCurrentPartEmpty = currentPart === '/';
+
+    // Compare hosts/paths directly if no wildcard is used
+    if (!sitePart.includes(URL_WILDCARD) && !isSitePartEmpty && sitePart !== currentPart) {
+        return false;
+    }
+
+    // If site part is just host with wildcard at the start: 
+    // '*.example.com' should be accepted if currentPart is 'example.com'
     if (sitePart === `${URL_WILDCARD}.${currentPart}`) {
         return true;
     }
 
-    // Handle empty paths as empty value
-    if (!hostnameUsed) {
-        if (sitePart === '/') {
-            sitePart = '';
-        }
-        if (currentPart === '/') {
-            currentPart = '';
-        }
-    }
-
-    // Compare hosts/paths directly if no wildcard is used
-    if (!sitePart.includes(URL_WILDCARD) && sitePart !== currentPart) {
-        return false;
-    }
-
     // 1. Allow any path if the entry URL has none
     // 2. Allow "/*" path with no path in site URL
-    if (!hostnameUsed && (sitePart === '' || (sitePart === `/${URL_WILDCARD}` && currentPart === ''))) {
+    if (!hostnameUsed && (isSitePartEmpty || (sitePart === `/${URL_WILDCARD}` && isCurrentPartEmpty))) {
         return true;
     }
 
@@ -163,6 +157,9 @@ const matchWithRegex = function(sitePart, currentPart, hostnameUsed = false) {
     
     // Regex must not allow anything before or after the wildcards
     re = '^' + re + '$';
+
+    // Replace dot metacharacters
+    re = re.replaceAll('.', '\\.');
 
     // Replace subdomain wildcards
     re = re.replaceAll(`${URL_WILDCARD}.`, '(.*?)\\.');
