@@ -38,6 +38,7 @@ test('Test matchesWithNodeName()', async ({ page }) => {
 });
 
 test('Test siteMatch()', async ({ page }) => {
+    expect(siteMatch('https://example.com/', 'https://example.com/login')).toBe(true);
     expect(siteMatch('https://example.com/*', 'https://example.com/login_page')).toBe(true);
     expect(siteMatch('https://*.lexample.com/*', 'https://example.com/login_page')).toBe(false);
     expect(siteMatch('https://example.com/*', 'https://example2.com/login_page')).toBe(false);
@@ -78,6 +79,19 @@ test('Test siteMatch()', async ({ page }) => {
     expect(siteMatch('abcdefgetc', 'https://example.com')).toBe(false);
     expect(siteMatch('{TOTP}\\no', 'https://example.com')).toBe(false);
     expect(siteMatch('https://320.320.320.320', 'https://example.com')).toBe(false);
+
+    // Subdomain wildcards
+    const url = 'https://*.example.com/*';
+    expect(siteMatch(url, 'https://login.example.com/')).toBe(true);
+    expect(siteMatch(url, 'https://example.com/')).toBe(true);
+    expect(siteMatch(url, 'https://deep.login.example.com/')).toBe(true);
+    expect(siteMatch(url, 'https://evilexample.com/')).toBe(false);
+    expect(siteMatch(url, 'https://example.com.evil.com/')).toBe(false);
+    expect(siteMatch(url, 'https://exampleXcom.evil.com/')).toBe(false);
+    expect(siteMatch(url, 'https://fooexample.com/')).toBe(false);
+    expect(siteMatch(url, 'https://unrelated.org/')).toBe(false);
+    expect(siteMatch(url, 'http://login.example.com/')).toBe(false);
+    expect(siteMatch(url, 'https://login.exampleXcom/')).toBe(false);
 });
 
 test('Test slashNeededForUrl()', async ({ page }) => {
