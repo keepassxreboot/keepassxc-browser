@@ -16,9 +16,10 @@
     const PASSKEYS_UNKNOWN_ERROR = 31;
     const PASSKEYS_INVALID_CHALLENGE = 32;
     const PASSKEYS_INVALID_USER_ID = 33;
-    const PASSKEYS_EVAL_BY_CREDENTIAL_NOT_SUPPORTED = 34;
-    const PASSKEYS_EVAL_BY_CREDENTIAL_NOT_EMPTY = 35;
-    const PASSKEYS_EVAL_BY_CREDENTIAL_NOT_FOUND = 36;
+    const CANNOT_USE_REFERENCES = 34;
+    const PASSKEYS_EVAL_BY_CREDENTIAL_NOT_SUPPORTED = 35;
+    const PASSKEYS_EVAL_BY_CREDENTIAL_NOT_EMPTY = 36;
+    const PASSKEYS_EVAL_BY_CREDENTIAL_NOT_FOUND = 37;
 
     const kpxcStringToArrayBuffer = function(str) {
         const arr = Uint8Array.from(str, c => c.charCodeAt(0));
@@ -256,6 +257,7 @@
                 PASSKEYS_EMPTY_PUBLIC_KEY,
                 PASSKEYS_UNKNOWN_ERROR,
                 PASSKEYS_ORIGIN_NOT_ALLOWED,
+                CANNOT_USE_REFERENCES
             ].includes(errorCode)
         ) {
             throw new DOMException(errorMessage, 'NotAllowedError');
