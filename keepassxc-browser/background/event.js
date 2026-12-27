@@ -3,7 +3,7 @@
 const kpxcEvent = {};
 
 kpxcEvent.onMessage = async function(request, sender) {
-    if (request.action in kpxcEvent.messageHandlers) {
+    if (request && typeof request.action === 'string' && Object.hasOwn(kpxcEvent.messageHandlers, request.action)) {
         if (!Object.hasOwn(sender, 'tab') || sender?.tab?.id < 1) {
             sender.tab = {};
             sender.tab.id = tabs.currentTabId;

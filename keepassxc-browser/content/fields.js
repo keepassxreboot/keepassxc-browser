@@ -564,15 +564,19 @@ kpxcFields.isVisible = function(elem) {
 
     // Check CSS visibility
     const elemStyle = getComputedStyle(elem);
-    if (elemStyle.visibility && (elemStyle.visibility === 'hidden' || elemStyle.visibility === 'collapse')
+    if (elemStyle.display === 'none'
+        || elemStyle.visibility && (elemStyle.visibility === 'hidden' || elemStyle.visibility === 'collapse')
         || !isOpacityAllowed(elemStyle.opacity)
         || parseInt(elemStyle.width, 10) <= MIN_INPUT_FIELD_WIDTH_PX
         || parseInt(elemStyle.height, 10) <= MIN_INPUT_FIELD_WIDTH_PX) {
         return false;
     }
 
-    // Check for parent opacity
-    if (kpxcFields.traverseParents(elem, f => !isOpacityAllowed(f.style.opacity))) {
+    // Check for parent opacity or hidden visibility (computed style prevents class-based stealth hiding)
+    if (kpxcFields.traverseParents(elem, (f) => {
+        const ps = getComputedStyle(f);
+        return !isOpacityAllowed(ps.opacity) || ps.visibility === 'hidden' || ps.display === 'none';
+    })) {
         return false;
     }
 

@@ -65,6 +65,12 @@ httpAuth.processPendingCallbacks = async function(details, resolve, reject) {
         return;
     }
 
+    // Refuse auto-handling non-main-frame direct HTTP Basic Auth requests to prevent cross-origin subresource leaks
+    if (!details.isProxy && details.type && details.type !== 'main_frame') {
+        reject({ cancel: false });
+        return;
+    }
+
     httpAuth.requests.push(details.requestId);
 
     if (details.challenger) {
@@ -72,7 +78,10 @@ httpAuth.processPendingCallbacks = async function(details, resolve, reject) {
         // Firefox provides info about the proxy protocol used [1].
         // [1] https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/webRequest/onAuthRequired
         const scheme = details.proxyInfo ? details.proxyInfo.type : 'http';
-        details.proxyUrl = scheme + '://' + details.challenger.host;
+        const host = String(details.challenger.host || '').trim();
+        if (host && !/[/@\s]/.test(host)) {
+            details.proxyUrl = scheme + '://' + host;
+        }
     }
 
     details.searchUrl = (details.isProxy && details.proxyUrl) ? details.proxyUrl : details.url;
