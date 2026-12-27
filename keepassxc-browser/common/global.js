@@ -127,27 +127,47 @@ const matchesWithNodeName = function(elem, name) {
 };
 
 // Match hostname or path with wildcards
-const matchWithRegex = function(firstUrlPart, secondUrlPart, hostnameUsed = false) {
-    if (firstUrlPart === secondUrlPart) {
+const matchWithRegex = function(sitePart, currentPart, hostnameUsed = false) {
+    if (sitePart === currentPart) {
         return true;
     }
 
-    // If there's no wildcard with hostname, just compare directly
-    if (hostnameUsed && !firstUrlPart.includes(URL_WILDCARD) && firstUrlPart !== secondUrlPart) {
+    const isSitePartEmpty = sitePart === '/';
+    const isCurrentPartEmpty = currentPart === '/';
+
+    // Compare hosts/paths directly if no wildcard is used
+    if (!sitePart.includes(URL_WILDCARD) && !isSitePartEmpty && sitePart !== currentPart) {
         return false;
     }
 
-    // Escape illegal characters
-    let re = firstUrlPart.replaceAll(/[!\^$\+\-\(\)@<>]/g, '\\$&');
-    if (hostnameUsed) {
-        // Replace all host parts with wildcards so e.g. https://*.example.com is accepted with https://example.com
-        re = re.replaceAll(`${URL_WILDCARD}.`, '(.*?)');
+    // If site part is just host with wildcard at the start: 
+    // '*.example.com' should be accepted if currentPart is 'example.com'
+    if (sitePart === `${URL_WILDCARD}.${currentPart}`) {
+        return true;
     }
 
-    // Replace any remaining wildcards for paths
+    // 1. Allow any path if the entry URL has none
+    // 2. Allow "/*" path with no path in site URL
+    if (!hostnameUsed && (isSitePartEmpty || (sitePart === `/${URL_WILDCARD}` && isCurrentPartEmpty))) {
+        return true;
+    }
+
+    // Escape illegal characters
+    let re = sitePart.replaceAll(/[!\^$\+\-\(\)@<>]/g, '\\$&');
+    
+    // Regex must not allow anything before or after the wildcards
+    re = '^' + re + '$';
+
+    // Replace dot metacharacters
+    re = re.replaceAll('.', '\\.');
+
+    // Replace subdomain wildcards
+    re = re.replaceAll(`${URL_WILDCARD}.`, '(.*?)\\.');
+
+    // Replace all remaining wildcards
     re = re.replaceAll(URL_WILDCARD, '(.*?)');
 
-    return secondUrlPart.match(new RegExp(re));
+    return currentPart.match(new RegExp(re));
 };
 
 // Matches URL in Site Preferences with the current URL
