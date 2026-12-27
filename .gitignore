@@ -11,3 +11,15 @@
 .xz
 node_modules
 test-results
+playwright-report
+blob-report
+.eslintcache
+
+# Environment, secrets, and key files
+.env
+.env.*
+*.pem
+*.key
+*.kdbx
+credentials*.json
+*.log

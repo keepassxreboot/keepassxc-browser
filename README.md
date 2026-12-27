@@ -60,3 +60,10 @@ See [wiki](https://github.com/keepassxreboot/keepassxc-browser/wiki/Loading-the-
 ## Help!
 
 See our [Troubleshooting Guide](https://github.com/keepassxreboot/keepassxc-browser/wiki/Troubleshooting-guide) for solving problems if previously listed issues and solutions are not working.
+
+## Security Hardening
+
+This fork includes additional defensive hardening in `background/httpauth.js`, `background/event.js`, and `content/fields.js`:
+* Restricts automatic HTTP Basic Auth handling to `main_frame` navigation (or authenticated proxy challenges) and validates challenger hostnames.
+* Uses `Object.hasOwn()` for background message handler dispatch to prevent prototype-chain lookup.
+* Enforces computed-style ancestor `opacity`, `visibility`, and `display` checks in `kpxcFields.isVisible()`.
