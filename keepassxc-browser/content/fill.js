@@ -84,7 +84,12 @@ kpxcFill.fillFromAutofill = async function() {
         return;
     }
 
+    // Check if the input fields are already filled
     const index = kpxc.combinations.length - 1;
+    if (isUsernameOrPasswordFilled(kpxc.combinations[index], kpxc.credentials[0])) {
+        return;
+    }
+
     await sendMessage('page_set_login_id', kpxc.credentials[0].uuid);
     kpxcFill.fillInCredentials(
         kpxc.combinations[index],
@@ -508,6 +513,13 @@ const areNamedNodeMapsEqual = function(currentNodeMap, newNodeMap) {
     }
 
     return true;
+};
+
+// Checks if username or password is already filled to the combination
+const isUsernameOrPasswordFilled = function (combination, credential) {
+    return combination && credential
+        && (combination?.username?.value === credential?.login
+            || combination?.password?.value === credential?.password);
 };
 
 const getPasswordFieldFromForm = function(combination) {
