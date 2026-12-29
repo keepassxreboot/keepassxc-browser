@@ -152,6 +152,11 @@ const enablePasskeys = async function() {
 };
 
 const initContent = async () => {
+    // Forbid opaque origins from sandboxed frames
+    if (self.origin === null || self.origin === 'null') {
+        return;
+    }
+
     if (document?.documentElement?.ownerDocument?.contentType !== 'text/html'
         && document?.documentElement?.ownerDocument?.contentType !== 'application/xhtml+xml'
     ) {
