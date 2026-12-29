@@ -86,7 +86,7 @@ kpxcFill.fillFromAutofill = async function() {
 
     // Check if the input fields are already filled
     const index = kpxc.combinations.length - 1;
-    if (isUsernameOrPasswordFilled(kpxc.combinations[index], kpxc.credentials[0])) {
+    if (_called.autoFilled && isUsernameOrPasswordFilled(kpxc.combinations[index], kpxc.credentials[0])) {
         return;
     }
 
@@ -103,6 +103,7 @@ kpxcFill.fillFromAutofill = async function() {
     sendMessage('popup_login', [
         { text: `${kpxc.credentials[0].login} (${kpxc.credentials[0].name})`, uuid: kpxc.credentials[0].uuid },
     ]);
+    _called.autoFilled = true;
 };
 
 // Fill requested by selecting credentials from the popup
