@@ -644,6 +644,13 @@ keepass.passkeysRegister = async function(tab, args = []) {
             keys: keepass.getCryptoKeys()
         };
 
+        if (containsPlaceholder(passkeyPublicKey?.user?.displayName)
+            || containsPlaceholder(passkeyPublicKey?.user?.name)
+            || containsPlaceholder(messageData.groupName)) {
+            logError('References are not allowed in display name, name or group name.');
+            return null;
+        }
+
         const response = await keepassClient.sendMessage(kpAction, tab, messageData, nonce);
         if (response) {
             return response;
