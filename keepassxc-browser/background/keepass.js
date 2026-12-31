@@ -931,15 +931,37 @@ keepass.getPasskeysRelatedOrigins = async function(rpId) {
         return [];
     }
 
+    let hostname;
+    try {
+        hostname = new URL(`https://${rpId}`).hostname;
+    } catch (_e) {
+        logError(`getPasskeysRelatedOrigins error: ${rpId} is incorrect rpId`);
+        return [];
+    }
+
+    if (hostname !== rpId) {
+        logError(`getPasskeysRelatedOrigins error: ${rpId} does not match with given rpId`);
+        return [];
+    }
+
     try {
         const response = await fetch(`https://${rpId}/.well-known/webauthn`, {
+            cache: 'no-store',
+            credentials: 'omit',
+            redirect: 'error',
+            referrerPolicy: 'no-referrer',
             signal: AbortSignal.timeout(DEFAULT_FETCH_TIMEOUT),
         });
+
+        if (response.status !== 200) {
+            logError(`getPasskeysRelatedOrigins error: HTTP status code is ${response.status}`);
+            return [];
+        }
 
         // Basic reply validation, see: https://www.w3.org/TR/webauthn-3/#sctn-validating-relation-origin
         const isJson = response?.headers?.get('content-type')?.includes('application/json');
         if (!isJson) {
-            logError('getRelatedOrigins error: Content-Type is not JSON');
+            logError('getPasskeysRelatedOrigins error: Content-Type is not JSON');
             return [];
         }
 
@@ -949,14 +971,14 @@ keepass.getPasskeysRelatedOrigins = async function(rpId) {
             || jsonData?.origins?.length > MAX_RELATED_ORIGIN_LABELS
             || !jsonData?.origins?.every((origin) => typeof origin === 'string')) {
             logError(
-                `getRelatedOrigins error: origins is not a list of strings, or it exceeds the maximum count of ${MAX_RELATED_ORIGIN_LABELS}`,
+                `getPasskeysRelatedOrigins error: origins is not a list of strings, or it exceeds the maximum count of ${MAX_RELATED_ORIGIN_LABELS}`,
             );
             return [];
         }
 
         return jsonData.origins;
     } catch (ex) {
-        logError(`getRelatedOrigins error: ${ex}`);
+        logError(`getPasskeysRelatedOrigins error: ${ex}`);
     }
 
     return [];
