@@ -2,6 +2,7 @@
 
 // Contains already called method names
 const _called = {};
+_called.autoFilled = false;
 _called.automaticRedetectCompleted = false;
 _called.retrieveCredentials = false;
 
