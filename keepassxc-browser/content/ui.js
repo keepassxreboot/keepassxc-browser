@@ -20,6 +20,7 @@ const ALLOWED_OBSERVER_NODETYPES = [
 ];
 
 const OBSERVER_OPTIONS = { attributes: true, attributeFilter: [ 'style' ] };
+const WRAPPER_OBSERVER_OPTIONS = { attributes: true, attributeFilter: [ 'style', 'inert' ] };
 
 const DatabaseState = {
     DISCONNECTED: 0,
@@ -242,20 +243,43 @@ kpxcUI.createButton = function(color, textContent, callback) {
     return button;
 };
 
+// A page can mark the wrapper inert, for example while a modal dialog is open.
+// The menu lives in the wrapper's shadow tree, so it stays visible as a popover
+// and ignores clicks. Drop inert from the wrapper only.
+const releaseWrapperInert = function(elem) {
+    if (!elem || (!elem.inert && !elem.hasAttribute('inert'))) {
+        return;
+    }
+
+    elem.inert = false;
+    elem.removeAttribute('inert');
+};
+
 // Observe and prevent style changes to wrapper div elements
 kpxcUI.createWrapperObserver = function() {
-    kpxcUI.wrapperObserver = new MutationObserver(function(mutations, obs) {
+    kpxcUI.wrapperObserver = new MutationObserver(function(mutations) {
         for (const mut of mutations) {
-            if (mut?.target && mut.target.style?.cssText !== 'all: unset;') {
-                mut.target.removeAttribute('style');
-                mut.target.style.all = 'unset';
+            const target = mut?.target;
+            if (!target) {
+                continue;
+            }
+
+            if (mut.attributeName === 'inert') {
+                releaseWrapperInert(target);
+                continue;
+            }
+
+            if (target.style?.cssText !== 'all: unset;') {
+                target.removeAttribute('style');
+                target.style.all = 'unset';
             }
         }
     });
 };
 
 kpxcUI.observeWrapper = function(elem) {
-    kpxcUI.wrapperObserver?.observe(elem, OBSERVER_OPTIONS);
+    releaseWrapperInert(elem);
+    kpxcUI.wrapperObserver?.observe(elem, WRAPPER_OBSERVER_OPTIONS);
 };
 
 // Observer <html> and <body> style changes
